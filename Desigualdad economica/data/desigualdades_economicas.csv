@@ -1,0 +1,2806 @@
+﻿fecha,trimestre,id_geo,region_mx,id_indicador,nombre_indicador,valor
+2025,,00,México,1002000001,total_poblacion,130911314.0
+2020,,00,México,1002000001,total_poblacion,126014024.0
+2015,,00,México,1002000001,total_poblacion,119938473.0
+2010,,00,México,1002000001,total_poblacion,112336538.0
+2005,,00,México,1002000001,total_poblacion,103263388.0
+2025,,00,México,1002000002,poblacion_total_hombres,62714487.0
+2020,,00,México,1002000002,poblacion_total_hombres,61473390.0
+2010,,00,México,1002000002,poblacion_total_hombres,54855231.0
+2005,,00,México,1002000002,poblacion_total_hombres,50249955.0
+2000,,00,México,1002000002,poblacion_total_hombres,47592253.0
+2025,,00,México,1002000003,poblacion_total_mujeres,67678902.0
+2020,,00,México,1002000003,poblacion_total_mujeres,64540634.0
+2010,,00,México,1002000003,poblacion_total_mujeres,57481307.0
+2005,,00,México,1002000003,poblacion_total_mujeres,53013433.0
+2000,,00,México,1002000003,poblacion_total_mujeres,49891159.0
+2024,,00,México,8999998738,poblacion_ingresoinf_linea_pobreza,46048.229
+2022,,00,México,8999998738,poblacion_ingresoinf_linea_pobreza,56104.063
+2020,,00,México,8999998738,poblacion_ingresoinf_linea_pobreza,66886.255
+2018,,00,México,8999998738,poblacion_ingresoinf_linea_pobreza,61770.338
+2016,,00,México,8999998738,poblacion_ingresoinf_linea_pobreza,61343.278
+2024,,00,México,8999998744,tt_personas_sin_servicios_salud,44501.218
+2022,,00,México,8999998744,tt_personas_sin_servicios_salud,50383.744
+2020,,00,México,8999998744,tt_personas_sin_servicios_salud,35678.985
+2018,,00,México,8999998744,tt_personas_sin_servicios_salud,20051.539
+2016,,00,México,8999998744,tt_personas_sin_servicios_salud,18786.574
+2024,,00,México,8999998746,tt_personas_tres_carencias_social,27046.423
+2022,,00,México,8999998746,tt_personas_tres_carencias_social,32056.073
+2020,,00,México,8999998746,tt_personas_tres_carencias_social,29160.678
+2018,,00,México,8999998746,tt_personas_tres_carencias_social,24962.31
+2016,,00,México,8999998746,tt_personas_tres_carencias_social,24150.929
+2024,,00,México,8999998747,tt_personas_una_carencias_social,80355.994
+2022,,00,México,8999998747,tt_personas_una_carencias_social,84715.674
+2020,,00,México,8999998747,tt_personas_una_carencias_social,85695.669
+2018,,00,México,8999998747,tt_personas_una_carencias_social,84624.699
+2016,,00,México,8999998747,tt_personas_una_carencias_social,82727.58
+2024,,00,México,8999998740,tt_personas_carencia_alimenticia,18751.682
+2022,,00,México,8999998740,tt_personas_carencia_alimenticia,23443.933
+2020,,00,México,8999998740,tt_personas_carencia_alimenticia,28570.256
+2018,,00,México,8999998740,tt_personas_carencia_alimenticia,27525.683
+2016,,00,México,8999998740,tt_personas_carencia_alimenticia,26460.298
+2024,,00,México,8999998742,tt_personas_carencia_vivienda,10309.182
+2022,,00,México,8999998742,tt_personas_carencia_vivienda,11665.755
+2020,,00,México,8999998742,tt_personas_carencia_vivienda,11813.699
+2018,,00,México,8999998742,tt_personas_carencia_vivienda,13620.959
+2016,,00,México,8999998742,tt_personas_carencia_vivienda,14468.42
+2024,,00,México,8999998750,poblacion_vulnerable_por_cs,41866.023
+2022,,00,México,8999998750,poblacion_vulnerable_por_cs,37911.164
+2020,,00,México,8999998750,poblacion_vulnerable_por_cs,30041.444
+2018,,00,México,8999998750,poblacion_vulnerable_por_cs,32733.819
+2016,,00,México,8999998750,poblacion_vulnerable_por_cs,30506.523
+2024,,00,México,8999998751,poblacion_situacion_pobreza,38489.971
+2022,,00,México,8999998751,poblacion_situacion_pobreza,46804.51
+2020,,00,México,8999998751,poblacion_situacion_pobreza,55654.225
+2018,,00,México,8999998751,poblacion_situacion_pobreza,51890.88
+2016,,00,México,8999998751,poblacion_situacion_pobreza,52221.057
+2024,,00,México,8999998752,poblacion_sit_pobreza_extre,6951.103
+2022,,00,México,8999998752,poblacion_sit_pobreza_extre,9103.513
+2020,,00,México,8999998752,poblacion_sit_pobreza_extre,10792.987
+2018,,00,México,8999998752,poblacion_sit_pobreza_extre,8696.408
+2016,,00,México,8999998752,poblacion_sit_pobreza_extre,8745.256
+2026,3,00,México,6200093709,poblacion_ocupada_sect_informal,18207852.0
+2025,4,00,México,6200093709,poblacion_ocupada_sect_informal,17624392.0
+2024,4,00,México,6200093709,poblacion_ocupada_sect_informal,17020710.0
+2023,4,00,México,6200093709,poblacion_ocupada_sect_informal,16789898.0
+2022,4,00,México,6200093709,poblacion_ocupada_sect_informal,16402184.0
+2026,3,00,México,6200093715,mujeres_ocupadas_sect_informal,7653228.0
+2025,4,00,México,6200093715,mujeres_ocupadas_sect_informal,7408630.0
+2024,4,00,México,6200093715,mujeres_ocupadas_sect_informal,7194844.0
+2023,4,00,México,6200093715,mujeres_ocupadas_sect_informal,7058987.0
+2022,4,00,México,6200093715,mujeres_ocupadas_sect_informal,6940483.0
+2026,3,00,México,6200093716,hombres_ocupados_sect_informal,10554624.0
+2025,4,00,México,6200093716,hombres_ocupados_sect_informal,10215762.0
+2024,4,00,México,6200093716,hombres_ocupados_sect_informal,9825866.0
+2023,4,00,México,6200093716,hombres_ocupados_sect_informal,9730911.0
+2022,4,00,México,6200093716,hombres_ocupados_sect_informal,9461701.0
+2026,3,00,México,6200093960,poblacion_econom_activa,61962522.0
+2025,4,00,México,6200093960,poblacion_econom_activa,61348202.0
+2024,4,00,México,6200093960,poblacion_econom_activa,61055321.0
+2023,4,00,México,6200093960,poblacion_econom_activa,61042968.0
+2022,4,00,México,6200093960,poblacion_econom_activa,60145456.0
+2026,3,00,México,6200032077,poblacion_econom_no_activa,43001504.0
+2025,4,00,México,6200032077,poblacion_econom_no_activa,42134747.0
+2024,4,00,México,6200032077,poblacion_econom_no_activa,40881192.0
+2023,4,00,México,6200032077,poblacion_econom_no_activa,39796775.0
+2022,4,00,México,6200032077,poblacion_econom_no_activa,39370339.0
+2025,,01,Aguascalientes,1002000001,total_poblacion,1539174.0
+2020,,01,Aguascalientes,1002000001,total_poblacion,1425607.0
+2015,,01,Aguascalientes,1002000001,total_poblacion,1316032.0
+2010,,01,Aguascalientes,1002000001,total_poblacion,1184996.0
+2005,,01,Aguascalientes,1002000001,total_poblacion,1065416.0
+2025,,01,Aguascalientes,1002000002,poblacion_total_hombres,736415.0
+2020,,01,Aguascalientes,1002000002,poblacion_total_hombres,696683.0
+2010,,01,Aguascalientes,1002000002,poblacion_total_hombres,576638.0
+2005,,01,Aguascalientes,1002000002,poblacion_total_hombres,515364.0
+2000,,01,Aguascalientes,1002000002,poblacion_total_hombres,456533.0
+2025,,01,Aguascalientes,1002000003,poblacion_total_mujeres,798001.0
+2020,,01,Aguascalientes,1002000003,poblacion_total_mujeres,728924.0
+2010,,01,Aguascalientes,1002000003,poblacion_total_mujeres,608358.0
+2005,,01,Aguascalientes,1002000003,poblacion_total_mujeres,550052.0
+2000,,01,Aguascalientes,1002000003,poblacion_total_mujeres,487752.0
+2024,,01,Aguascalientes,8999998738,poblacion_ingresoinf_linea_pobreza,371.566
+2022,,01,Aguascalientes,8999998738,poblacion_ingresoinf_linea_pobreza,489.316
+2020,,01,Aguascalientes,8999998738,poblacion_ingresoinf_linea_pobreza,555.399
+2018,,01,Aguascalientes,8999998738,poblacion_ingresoinf_linea_pobreza,525.447
+2016,,01,Aguascalientes,8999998738,poblacion_ingresoinf_linea_pobreza,533.389
+2024,,01,Aguascalientes,8999998744,tt_personas_sin_servicios_salud,377.19
+2022,,01,Aguascalientes,8999998744,tt_personas_sin_servicios_salud,388.672
+2020,,01,Aguascalientes,8999998744,tt_personas_sin_servicios_salud,289.916
+2018,,01,Aguascalientes,8999998744,tt_personas_sin_servicios_salud,156.667
+2016,,01,Aguascalientes,8999998744,tt_personas_sin_servicios_salud,159.965
+2024,,01,Aguascalientes,8999998746,tt_personas_tres_carencias_social,127.002
+2022,,01,Aguascalientes,8999998746,tt_personas_tres_carencias_social,167.644
+2020,,01,Aguascalientes,8999998746,tt_personas_tres_carencias_social,149.942
+2018,,01,Aguascalientes,8999998746,tt_personas_tres_carencias_social,91.535
+2016,,01,Aguascalientes,8999998746,tt_personas_tres_carencias_social,111.228
+2024,,01,Aguascalientes,8999998747,tt_personas_una_carencias_social,709.976
+2022,,01,Aguascalientes,8999998747,tt_personas_una_carencias_social,795.576
+2020,,01,Aguascalientes,8999998747,tt_personas_una_carencias_social,763.64
+2018,,01,Aguascalientes,8999998747,tt_personas_una_carencias_social,711.699
+2016,,01,Aguascalientes,8999998747,tt_personas_una_carencias_social,712.098
+2024,,01,Aguascalientes,8999998740,tt_personas_carencia_alimenticia,130.331
+2022,,01,Aguascalientes,8999998740,tt_personas_carencia_alimenticia,231.913
+2020,,01,Aguascalientes,8999998740,tt_personas_carencia_alimenticia,260.509
+2018,,01,Aguascalientes,8999998740,tt_personas_carencia_alimenticia,189.743
+2016,,01,Aguascalientes,8999998740,tt_personas_carencia_alimenticia,235.182
+2024,,01,Aguascalientes,8999998742,tt_personas_carencia_vivienda,44.128
+2022,,01,Aguascalientes,8999998742,tt_personas_carencia_vivienda,70.201
+2020,,01,Aguascalientes,8999998742,tt_personas_carencia_vivienda,56.704
+2018,,01,Aguascalientes,8999998742,tt_personas_carencia_vivienda,62.879
+2016,,01,Aguascalientes,8999998742,tt_personas_carencia_vivienda,71.878
+2024,,01,Aguascalientes,8999998750,poblacion_vulnerable_por_cs,454.539
+2022,,01,Aguascalientes,8999998750,poblacion_vulnerable_por_cs,443.579
+2020,,01,Aguascalientes,8999998750,poblacion_vulnerable_por_cs,367.179
+2018,,01,Aguascalientes,8999998750,poblacion_vulnerable_por_cs,350.858
+2016,,01,Aguascalientes,8999998750,poblacion_vulnerable_por_cs,330.718
+2024,,01,Aguascalientes,8999998751,poblacion_situacion_pobreza,255.437
+2022,,01,Aguascalientes,8999998751,poblacion_situacion_pobreza,351.997
+2020,,01,Aguascalientes,8999998751,poblacion_situacion_pobreza,396.461
+2018,,01,Aguascalientes,8999998751,poblacion_situacion_pobreza,360.841
+2016,,01,Aguascalientes,8999998751,poblacion_situacion_pobreza,381.38
+2024,,01,Aguascalientes,8999998752,poblacion_sit_pobreza_extre,8.667
+2022,,01,Aguascalientes,8999998752,poblacion_sit_pobreza_extre,26.095
+2020,,01,Aguascalientes,8999998752,poblacion_sit_pobreza_extre,34.684
+2018,,01,Aguascalientes,8999998752,poblacion_sit_pobreza_extre,13.577
+2016,,01,Aguascalientes,8999998752,poblacion_sit_pobreza_extre,29.204
+2026,3,01,Aguascalientes,6200093709,poblacion_ocupada_sect_informal,171309.0
+2025,4,01,Aguascalientes,6200093709,poblacion_ocupada_sect_informal,160564.0
+2024,4,01,Aguascalientes,6200093709,poblacion_ocupada_sect_informal,153072.0
+2023,4,01,Aguascalientes,6200093709,poblacion_ocupada_sect_informal,126344.0
+2022,4,01,Aguascalientes,6200093709,poblacion_ocupada_sect_informal,129566.0
+2026,3,01,Aguascalientes,6200093715,mujeres_ocupadas_sect_informal,61979.0
+2025,4,01,Aguascalientes,6200093715,mujeres_ocupadas_sect_informal,57365.0
+2024,4,01,Aguascalientes,6200093715,mujeres_ocupadas_sect_informal,55414.0
+2023,4,01,Aguascalientes,6200093715,mujeres_ocupadas_sect_informal,41550.0
+2022,4,01,Aguascalientes,6200093715,mujeres_ocupadas_sect_informal,49313.0
+2026,3,01,Aguascalientes,6200093716,hombres_ocupados_sect_informal,109330.0
+2025,4,01,Aguascalientes,6200093716,hombres_ocupados_sect_informal,103199.0
+2024,4,01,Aguascalientes,6200093716,hombres_ocupados_sect_informal,97658.0
+2023,4,01,Aguascalientes,6200093716,hombres_ocupados_sect_informal,84794.0
+2022,4,01,Aguascalientes,6200093716,hombres_ocupados_sect_informal,80253.0
+2026,3,01,Aguascalientes,6200093960,poblacion_econom_activa,732621.0
+2025,4,01,Aguascalientes,6200093960,poblacion_econom_activa,689025.0
+2024,4,01,Aguascalientes,6200093960,poblacion_econom_activa,678487.0
+2023,4,01,Aguascalientes,6200093960,poblacion_econom_activa,662357.0
+2022,4,01,Aguascalientes,6200093960,poblacion_econom_activa,663401.0
+2026,3,01,Aguascalientes,6200032077,poblacion_econom_no_activa,492254.0
+2025,4,01,Aguascalientes,6200032077,poblacion_econom_no_activa,492070.0
+2024,4,01,Aguascalientes,6200032077,poblacion_econom_no_activa,473439.0
+2023,4,01,Aguascalientes,6200032077,poblacion_econom_no_activa,480681.0
+2022,4,01,Aguascalientes,6200032077,poblacion_econom_no_activa,439470.0
+2025,,02,Baja California,1002000001,total_poblacion,4009678.0
+2020,,02,Baja California,1002000001,total_poblacion,3769020.0
+2015,,02,Baja California,1002000001,total_poblacion,3348898.0
+2010,,02,Baja California,1002000001,total_poblacion,3155070.0
+2005,,02,Baja California,1002000001,total_poblacion,2844469.0
+2025,,02,Baja California,1002000002,poblacion_total_hombres,1970328.0
+2020,,02,Baja California,1002000002,poblacion_total_hombres,1900589.0
+2010,,02,Baja California,1002000002,poblacion_total_hombres,1591610.0
+2005,,02,Baja California,1002000002,poblacion_total_hombres,1431789.0
+2000,,02,Baja California,1002000002,poblacion_total_hombres,1252581.0
+2025,,02,Baja California,1002000003,poblacion_total_mujeres,2008265.0
+2020,,02,Baja California,1002000003,poblacion_total_mujeres,1868431.0
+2010,,02,Baja California,1002000003,poblacion_total_mujeres,1563460.0
+2005,,02,Baja California,1002000003,poblacion_total_mujeres,1412680.0
+2000,,02,Baja California,1002000003,poblacion_total_mujeres,1234786.0
+2024,,02,Baja California,8999998738,poblacion_ingresoinf_linea_pobreza,558.297
+2022,,02,Baja California,8999998738,poblacion_ingresoinf_linea_pobreza,717.703
+2020,,02,Baja California,8999998738,poblacion_ingresoinf_linea_pobreza,1151.48
+2018,,02,Baja California,8999998738,poblacion_ingresoinf_linea_pobreza,1213.963
+2016,,02,Baja California,8999998738,poblacion_ingresoinf_linea_pobreza,1099.616
+2024,,02,Baja California,8999998744,tt_personas_sin_servicios_salud,879.944
+2022,,02,Baja California,8999998744,tt_personas_sin_servicios_salud,1085.843
+2020,,02,Baja California,8999998744,tt_personas_sin_servicios_salud,907.201
+2018,,02,Baja California,8999998744,tt_personas_sin_servicios_salud,631.723
+2016,,02,Baja California,8999998744,tt_personas_sin_servicios_salud,626.972
+2024,,02,Baja California,8999998746,tt_personas_tres_carencias_social,304.862
+2022,,02,Baja California,8999998746,tt_personas_tres_carencias_social,410.85
+2020,,02,Baja California,8999998746,tt_personas_tres_carencias_social,409.281
+2018,,02,Baja California,8999998746,tt_personas_tres_carencias_social,376.813
+2016,,02,Baja California,8999998746,tt_personas_tres_carencias_social,346.029
+2024,,02,Baja California,8999998747,tt_personas_una_carencias_social,1810.96
+2022,,02,Baja California,8999998747,tt_personas_una_carencias_social,1965.33
+2020,,02,Baja California,8999998747,tt_personas_una_carencias_social,2151.448
+2018,,02,Baja California,8999998747,tt_personas_una_carencias_social,2154.748
+2016,,02,Baja California,8999998747,tt_personas_una_carencias_social,2036.754
+2024,,02,Baja California,8999998740,tt_personas_carencia_alimenticia,306.651
+2022,,02,Baja California,8999998740,tt_personas_carencia_alimenticia,383.258
+2020,,02,Baja California,8999998740,tt_personas_carencia_alimenticia,505.927
+2018,,02,Baja California,8999998740,tt_personas_carencia_alimenticia,553.132
+2016,,02,Baja California,8999998740,tt_personas_carencia_alimenticia,585.438
+2024,,02,Baja California,8999998742,tt_personas_carencia_vivienda,198.898
+2022,,02,Baja California,8999998742,tt_personas_carencia_vivienda,233.591
+2020,,02,Baja California,8999998742,tt_personas_carencia_vivienda,257.078
+2018,,02,Baja California,8999998742,tt_personas_carencia_vivienda,354.777
+2016,,02,Baja California,8999998742,tt_personas_carencia_vivienda,281.602
+2024,,02,Baja California,8999998750,poblacion_vulnerable_por_cs,1437.554
+2022,,02,Baja California,8999998750,poblacion_vulnerable_por_cs,1454.293
+2020,,02,Baja California,8999998750,poblacion_vulnerable_por_cs,1299.748
+2018,,02,Baja California,8999998750,poblacion_vulnerable_por_cs,1270.559
+2016,,02,Baja California,8999998750,poblacion_vulnerable_por_cs,1217.281
+2024,,02,Baja California,8999998751,poblacion_situacion_pobreza,373.406
+2022,,02,Baja California,8999998751,poblacion_situacion_pobreza,511.037
+2020,,02,Baja California,8999998751,poblacion_situacion_pobreza,851.7
+2018,,02,Baja California,8999998751,poblacion_situacion_pobreza,884.189
+2016,,02,Baja California,8999998751,poblacion_situacion_pobreza,819.473
+2024,,02,Baja California,8999998752,poblacion_sit_pobreza_extre,13.437
+2022,,02,Baja California,8999998752,poblacion_sit_pobreza_extre,49.912
+2020,,02,Baja California,8999998752,poblacion_sit_pobreza_extre,58.008
+2018,,02,Baja California,8999998752,poblacion_sit_pobreza_extre,50.631
+2016,,02,Baja California,8999998752,poblacion_sit_pobreza_extre,34.839
+2026,3,02,Baja California,6200093709,poblacion_ocupada_sect_informal,356480.0
+2025,4,02,Baja California,6200093709,poblacion_ocupada_sect_informal,349027.0
+2024,4,02,Baja California,6200093709,poblacion_ocupada_sect_informal,333045.0
+2023,4,02,Baja California,6200093709,poblacion_ocupada_sect_informal,364927.0
+2022,4,02,Baja California,6200093709,poblacion_ocupada_sect_informal,320168.0
+2026,3,02,Baja California,6200093715,mujeres_ocupadas_sect_informal,132221.0
+2025,4,02,Baja California,6200093715,mujeres_ocupadas_sect_informal,129133.0
+2024,4,02,Baja California,6200093715,mujeres_ocupadas_sect_informal,124952.0
+2023,4,02,Baja California,6200093715,mujeres_ocupadas_sect_informal,134742.0
+2022,4,02,Baja California,6200093715,mujeres_ocupadas_sect_informal,113804.0
+2026,3,02,Baja California,6200093716,hombres_ocupados_sect_informal,224259.0
+2025,4,02,Baja California,6200093716,hombres_ocupados_sect_informal,219894.0
+2024,4,02,Baja California,6200093716,hombres_ocupados_sect_informal,208093.0
+2023,4,02,Baja California,6200093716,hombres_ocupados_sect_informal,230185.0
+2022,4,02,Baja California,6200093716,hombres_ocupados_sect_informal,206364.0
+2026,3,02,Baja California,6200093960,poblacion_econom_activa,1901842.0
+2025,4,02,Baja California,6200093960,poblacion_econom_activa,1798763.0
+2024,4,02,Baja California,6200093960,poblacion_econom_activa,1815785.0
+2023,4,02,Baja California,6200093960,poblacion_econom_activa,1856957.0
+2022,4,02,Baja California,6200093960,poblacion_econom_activa,1848093.0
+2026,3,02,Baja California,6200032077,poblacion_econom_no_activa,1312619.0
+2025,4,02,Baja California,6200032077,poblacion_econom_no_activa,1218752.0
+2024,4,02,Baja California,6200032077,poblacion_econom_no_activa,1208495.0
+2023,4,02,Baja California,6200032077,poblacion_econom_no_activa,1173515.0
+2022,4,02,Baja California,6200032077,poblacion_econom_no_activa,1154210.0
+2025,,03,Baja California Sur,1002000001,total_poblacion,961514.0
+2020,,03,Baja California Sur,1002000001,total_poblacion,798447.0
+2015,,03,Baja California Sur,1002000001,total_poblacion,718384.0
+2010,,03,Baja California Sur,1002000001,total_poblacion,637026.0
+2005,,03,Baja California Sur,1002000001,total_poblacion,512170.0
+2025,,03,Baja California Sur,1002000002,poblacion_total_hombres,479273.0
+2020,,03,Baja California Sur,1002000002,poblacion_total_hombres,405879.0
+2010,,03,Baja California Sur,1002000002,poblacion_total_hombres,325433.0
+2005,,03,Baja California Sur,1002000002,poblacion_total_hombres,261288.0
+2000,,03,Baja California Sur,1002000002,poblacion_total_hombres,216250.0
+2025,,03,Baja California Sur,1002000003,poblacion_total_mujeres,476192.0
+2020,,03,Baja California Sur,1002000003,poblacion_total_mujeres,392568.0
+2010,,03,Baja California Sur,1002000003,poblacion_total_mujeres,311593.0
+2005,,03,Baja California Sur,1002000003,poblacion_total_mujeres,250882.0
+2000,,03,Baja California Sur,1002000003,poblacion_total_mujeres,207791.0
+2024,,03,Baja California Sur,8999998738,poblacion_ingresoinf_linea_pobreza,124.317
+2022,,03,Baja California Sur,8999998738,poblacion_ingresoinf_linea_pobreza,150.552
+2020,,03,Baja California Sur,8999998738,poblacion_ingresoinf_linea_pobreza,290.196
+2018,,03,Baja California Sur,8999998738,poblacion_ingresoinf_linea_pobreza,182.058
+2016,,03,Baja California Sur,8999998738,poblacion_ingresoinf_linea_pobreza,217.87
+2024,,03,Baja California Sur,8999998744,tt_personas_sin_servicios_salud,172.268
+2022,,03,Baja California Sur,8999998744,tt_personas_sin_servicios_salud,145.869
+2020,,03,Baja California Sur,8999998744,tt_personas_sin_servicios_salud,140.818
+2018,,03,Baja California Sur,8999998744,tt_personas_sin_servicios_salud,81.791
+2016,,03,Baja California Sur,8999998744,tt_personas_sin_servicios_salud,89.964
+2024,,03,Baja California Sur,8999998746,tt_personas_tres_carencias_social,98.949
+2022,,03,Baja California Sur,8999998746,tt_personas_tres_carencias_social,91.181
+2020,,03,Baja California Sur,8999998746,tt_personas_tres_carencias_social,104.877
+2018,,03,Baja California Sur,8999998746,tt_personas_tres_carencias_social,82.936
+2016,,03,Baja California Sur,8999998746,tt_personas_tres_carencias_social,91.218
+2024,,03,Baja California Sur,8999998747,tt_personas_una_carencias_social,413.516
+2022,,03,Baja California Sur,8999998747,tt_personas_una_carencias_social,429.437
+2020,,03,Baja California Sur,8999998747,tt_personas_una_carencias_social,465.99
+2018,,03,Baja California Sur,8999998747,tt_personas_una_carencias_social,428.637
+2016,,03,Baja California Sur,8999998747,tt_personas_una_carencias_social,411.56
+2024,,03,Baja California Sur,8999998740,tt_personas_carencia_alimenticia,84.306
+2022,,03,Baja California Sur,8999998740,tt_personas_carencia_alimenticia,122.366
+2020,,03,Baja California Sur,8999998740,tt_personas_carencia_alimenticia,189.097
+2018,,03,Baja California Sur,8999998740,tt_personas_carencia_alimenticia,143.919
+2016,,03,Baja California Sur,8999998740,tt_personas_carencia_alimenticia,144.818
+2024,,03,Baja California Sur,8999998742,tt_personas_carencia_vivienda,95.436
+2022,,03,Baja California Sur,8999998742,tt_personas_carencia_vivienda,72.483
+2020,,03,Baja California Sur,8999998742,tt_personas_carencia_vivienda,92.067
+2018,,03,Baja California Sur,8999998742,tt_personas_carencia_vivienda,107.845
+2016,,03,Baja California Sur,8999998742,tt_personas_carencia_vivienda,94.766
+2024,,03,Baja California Sur,8999998750,poblacion_vulnerable_por_cs,324.248
+2022,,03,Baja California Sur,8999998750,poblacion_vulnerable_por_cs,317.288
+2020,,03,Baja California Sur,8999998750,poblacion_vulnerable_por_cs,242.558
+2018,,03,Baja California Sur,8999998750,poblacion_vulnerable_por_cs,287.272
+2016,,03,Baja California Sur,8999998750,poblacion_vulnerable_por_cs,246.326
+2024,,03,Baja California Sur,8999998751,poblacion_situacion_pobreza,89.268
+2022,,03,Baja California Sur,8999998751,poblacion_situacion_pobreza,112.149
+2020,,03,Baja California Sur,8999998751,poblacion_situacion_pobreza,223.432
+2018,,03,Baja California Sur,8999998751,poblacion_situacion_pobreza,141.365
+2016,,03,Baja California Sur,8999998751,poblacion_situacion_pobreza,165.234
+2024,,03,Baja California Sur,8999998752,poblacion_sit_pobreza_extre,10.704
+2022,,03,Baja California Sur,8999998752,poblacion_sit_pobreza_extre,6.409
+2020,,03,Baja California Sur,8999998752,poblacion_sit_pobreza_extre,23.44
+2018,,03,Baja California Sur,8999998752,poblacion_sit_pobreza_extre,8.887
+2016,,03,Baja California Sur,8999998752,poblacion_sit_pobreza_extre,10.74
+2026,3,03,Baja California Sur,6200093709,poblacion_ocupada_sect_informal,104150.0
+2025,4,03,Baja California Sur,6200093709,poblacion_ocupada_sect_informal,94510.0
+2024,4,03,Baja California Sur,6200093709,poblacion_ocupada_sect_informal,80958.0
+2023,4,03,Baja California Sur,6200093709,poblacion_ocupada_sect_informal,84856.0
+2022,4,03,Baja California Sur,6200093709,poblacion_ocupada_sect_informal,75472.0
+2026,3,03,Baja California Sur,6200093715,mujeres_ocupadas_sect_informal,40198.0
+2025,4,03,Baja California Sur,6200093715,mujeres_ocupadas_sect_informal,39594.0
+2024,4,03,Baja California Sur,6200093715,mujeres_ocupadas_sect_informal,33288.0
+2023,4,03,Baja California Sur,6200093715,mujeres_ocupadas_sect_informal,31318.0
+2022,4,03,Baja California Sur,6200093715,mujeres_ocupadas_sect_informal,29211.0
+2026,3,03,Baja California Sur,6200093716,hombres_ocupados_sect_informal,63952.0
+2025,4,03,Baja California Sur,6200093716,hombres_ocupados_sect_informal,54916.0
+2024,4,03,Baja California Sur,6200093716,hombres_ocupados_sect_informal,47670.0
+2023,4,03,Baja California Sur,6200093716,hombres_ocupados_sect_informal,53538.0
+2022,4,03,Baja California Sur,6200093716,hombres_ocupados_sect_informal,46261.0
+2026,3,03,Baja California Sur,6200093960,poblacion_econom_activa,513254.0
+2025,4,03,Baja California Sur,6200093960,poblacion_econom_activa,484926.0
+2024,4,03,Baja California Sur,6200093960,poblacion_econom_activa,464349.0
+2023,4,03,Baja California Sur,6200093960,poblacion_econom_activa,470146.0
+2022,4,03,Baja California Sur,6200093960,poblacion_econom_activa,444018.0
+2026,3,03,Baja California Sur,6200032077,poblacion_econom_no_activa,260392.0
+2025,4,03,Baja California Sur,6200032077,poblacion_econom_no_activa,236760.0
+2024,4,03,Baja California Sur,6200032077,poblacion_econom_no_activa,215792.0
+2023,4,03,Baja California Sur,6200032077,poblacion_econom_no_activa,206364.0
+2022,4,03,Baja California Sur,6200032077,poblacion_econom_no_activa,197407.0
+2025,,04,Campeche,1002000001,total_poblacion,968673.0
+2020,,04,Campeche,1002000001,total_poblacion,928363.0
+2015,,04,Campeche,1002000001,total_poblacion,902250.0
+2010,,04,Campeche,1002000001,total_poblacion,822441.0
+2005,,04,Campeche,1002000001,total_poblacion,754730.0
+2025,,04,Campeche,1002000002,poblacion_total_hombres,469392.0
+2020,,04,Campeche,1002000002,poblacion_total_hombres,456939.0
+2010,,04,Campeche,1002000002,poblacion_total_hombres,407721.0
+2005,,04,Campeche,1002000002,poblacion_total_hombres,373457.0
+2000,,04,Campeche,1002000002,poblacion_total_hombres,344334.0
+2025,,04,Campeche,1002000003,poblacion_total_mujeres,497706.0
+2020,,04,Campeche,1002000003,poblacion_total_mujeres,471424.0
+2010,,04,Campeche,1002000003,poblacion_total_mujeres,414720.0
+2005,,04,Campeche,1002000003,poblacion_total_mujeres,381273.0
+2000,,04,Campeche,1002000003,poblacion_total_mujeres,346355.0
+2024,,04,Campeche,8999998738,poblacion_ingresoinf_linea_pobreza,417.09
+2022,,04,Campeche,8999998738,poblacion_ingresoinf_linea_pobreza,485.002
+2020,,04,Campeche,8999998738,poblacion_ingresoinf_linea_pobreza,539.365
+2018,,04,Campeche,8999998738,poblacion_ingresoinf_linea_pobreza,483.075
+2016,,04,Campeche,8999998738,poblacion_ingresoinf_linea_pobreza,439.387
+2024,,04,Campeche,8999998744,tt_personas_sin_servicios_salud,269.435
+2022,,04,Campeche,8999998744,tt_personas_sin_servicios_salud,328.594
+2020,,04,Campeche,8999998744,tt_personas_sin_servicios_salud,196.361
+2018,,04,Campeche,8999998744,tt_personas_sin_servicios_salud,102.916
+2016,,04,Campeche,8999998744,tt_personas_sin_servicios_salud,92.133
+2024,,04,Campeche,8999998746,tt_personas_tres_carencias_social,254.383
+2022,,04,Campeche,8999998746,tt_personas_tres_carencias_social,307.026
+2020,,04,Campeche,8999998746,tt_personas_tres_carencias_social,271.787
+2018,,04,Campeche,8999998746,tt_personas_tres_carencias_social,263.956
+2016,,04,Campeche,8999998746,tt_personas_tres_carencias_social,213.095
+2024,,04,Campeche,8999998747,tt_personas_una_carencias_social,643.651
+2022,,04,Campeche,8999998747,tt_personas_una_carencias_social,692.271
+2020,,04,Campeche,8999998747,tt_personas_una_carencias_social,668.863
+2018,,04,Campeche,8999998747,tt_personas_una_carencias_social,669.178
+2016,,04,Campeche,8999998747,tt_personas_una_carencias_social,636.376
+2024,,04,Campeche,8999998740,tt_personas_carencia_alimenticia,159.825
+2022,,04,Campeche,8999998740,tt_personas_carencia_alimenticia,208.658
+2020,,04,Campeche,8999998740,tt_personas_carencia_alimenticia,244.258
+2018,,04,Campeche,8999998740,tt_personas_carencia_alimenticia,261.212
+2016,,04,Campeche,8999998740,tt_personas_carencia_alimenticia,242.83
+2024,,04,Campeche,8999998742,tt_personas_carencia_vivienda,136.037
+2022,,04,Campeche,8999998742,tt_personas_carencia_vivienda,141.748
+2020,,04,Campeche,8999998742,tt_personas_carencia_vivienda,126.326
+2018,,04,Campeche,8999998742,tt_personas_carencia_vivienda,145.483
+2016,,04,Campeche,8999998742,tt_personas_carencia_vivienda,144.753
+2024,,04,Campeche,8999998750,poblacion_vulnerable_por_cs,296.201
+2022,,04,Campeche,8999998750,poblacion_vulnerable_por_cs,263.303
+2020,,04,Campeche,8999998750,poblacion_vulnerable_por_cs,196.415
+2018,,04,Campeche,8999998750,poblacion_vulnerable_por_cs,238.325
+2016,,04,Campeche,8999998750,poblacion_vulnerable_por_cs,244.912
+2024,,04,Campeche,8999998751,poblacion_situacion_pobreza,347.45
+2022,,04,Campeche,8999998751,poblacion_situacion_pobreza,428.968
+2020,,04,Campeche,8999998751,poblacion_situacion_pobreza,472.448
+2018,,04,Campeche,8999998751,poblacion_situacion_pobreza,430.853
+2016,,04,Campeche,8999998751,poblacion_situacion_pobreza,391.464
+2024,,04,Campeche,8999998752,poblacion_sit_pobreza_extre,55.276
+2022,,04,Campeche,8999998752,poblacion_sit_pobreza_extre,91.659
+2020,,04,Campeche,8999998752,poblacion_sit_pobreza_extre,112.578
+2018,,04,Campeche,8999998752,poblacion_sit_pobreza_extre,83.375
+2016,,04,Campeche,8999998752,poblacion_sit_pobreza_extre,56.139
+2026,3,04,Campeche,6200093709,poblacion_ocupada_sect_informal,120676.0
+2025,4,04,Campeche,6200093709,poblacion_ocupada_sect_informal,122074.0
+2024,4,04,Campeche,6200093709,poblacion_ocupada_sect_informal,124696.0
+2023,4,04,Campeche,6200093709,poblacion_ocupada_sect_informal,116863.0
+2022,4,04,Campeche,6200093709,poblacion_ocupada_sect_informal,114461.0
+2026,3,04,Campeche,6200093715,mujeres_ocupadas_sect_informal,56521.0
+2025,4,04,Campeche,6200093715,mujeres_ocupadas_sect_informal,61789.0
+2024,4,04,Campeche,6200093715,mujeres_ocupadas_sect_informal,58868.0
+2023,4,04,Campeche,6200093715,mujeres_ocupadas_sect_informal,56944.0
+2022,4,04,Campeche,6200093715,mujeres_ocupadas_sect_informal,52294.0
+2026,3,04,Campeche,6200093716,hombres_ocupados_sect_informal,64155.0
+2025,4,04,Campeche,6200093716,hombres_ocupados_sect_informal,60285.0
+2024,4,04,Campeche,6200093716,hombres_ocupados_sect_informal,65828.0
+2023,4,04,Campeche,6200093716,hombres_ocupados_sect_informal,59919.0
+2022,4,04,Campeche,6200093716,hombres_ocupados_sect_informal,62167.0
+2026,3,04,Campeche,6200093960,poblacion_econom_activa,452810.0
+2025,4,04,Campeche,6200093960,poblacion_econom_activa,435987.0
+2024,4,04,Campeche,6200093960,poblacion_econom_activa,446342.0
+2023,4,04,Campeche,6200093960,poblacion_econom_activa,449300.0
+2022,4,04,Campeche,6200093960,poblacion_econom_activa,435183.0
+2026,3,04,Campeche,6200032077,poblacion_econom_no_activa,316654.0
+2025,4,04,Campeche,6200032077,poblacion_econom_no_activa,276709.0
+2024,4,04,Campeche,6200032077,poblacion_econom_no_activa,288246.0
+2023,4,04,Campeche,6200032077,poblacion_econom_no_activa,278199.0
+2022,4,04,Campeche,6200032077,poblacion_econom_no_activa,282279.0
+2025,,05,Coahuila,1002000001,total_poblacion,3415128.0
+2020,,05,Coahuila,1002000001,total_poblacion,3146771.0
+2015,,05,Coahuila,1002000001,total_poblacion,2961708.0
+2010,,05,Coahuila,1002000001,total_poblacion,2748391.0
+2005,,05,Coahuila,1002000001,total_poblacion,2495200.0
+2025,,05,Coahuila,1002000002,poblacion_total_hombres,1677826.0
+2020,,05,Coahuila,1002000002,poblacion_total_hombres,1563669.0
+2010,,05,Coahuila,1002000002,poblacion_total_hombres,1364197.0
+2005,,05,Coahuila,1002000002,poblacion_total_hombres,1236880.0
+2000,,05,Coahuila,1002000002,poblacion_total_hombres,1140195.0
+2025,,05,Coahuila,1002000003,poblacion_total_mujeres,1726733.0
+2020,,05,Coahuila,1002000003,poblacion_total_mujeres,1583102.0
+2010,,05,Coahuila,1002000003,poblacion_total_mujeres,1384194.0
+2005,,05,Coahuila,1002000003,poblacion_total_mujeres,1258320.0
+2000,,05,Coahuila,1002000003,poblacion_total_mujeres,1157875.0
+2024,,05,Coahuila,8999998738,poblacion_ingresoinf_linea_pobreza,759.941
+2022,,05,Coahuila,8999998738,poblacion_ingresoinf_linea_pobreza,943.432
+2020,,05,Coahuila,8999998738,poblacion_ingresoinf_linea_pobreza,1273.456
+2018,,05,Coahuila,8999998738,poblacion_ingresoinf_linea_pobreza,1222.609
+2016,,05,Coahuila,8999998738,poblacion_ingresoinf_linea_pobreza,1273.257
+2024,,05,Coahuila,8999998744,tt_personas_sin_servicios_salud,691.533
+2022,,05,Coahuila,8999998744,tt_personas_sin_servicios_salud,644.065
+2020,,05,Coahuila,8999998744,tt_personas_sin_servicios_salud,685.979
+2018,,05,Coahuila,8999998744,tt_personas_sin_servicios_salud,402.687
+2016,,05,Coahuila,8999998744,tt_personas_sin_servicios_salud,378.375
+2024,,05,Coahuila,8999998746,tt_personas_tres_carencias_social,257.57
+2022,,05,Coahuila,8999998746,tt_personas_tres_carencias_social,286.777
+2020,,05,Coahuila,8999998746,tt_personas_tres_carencias_social,298.422
+2018,,05,Coahuila,8999998746,tt_personas_tres_carencias_social,233.335
+2016,,05,Coahuila,8999998746,tt_personas_tres_carencias_social,230.253
+2024,,05,Coahuila,8999998747,tt_personas_una_carencias_social,1311.777
+2022,,05,Coahuila,8999998747,tt_personas_una_carencias_social,1386.618
+2020,,05,Coahuila,8999998747,tt_personas_una_carencias_social,1485.423
+2018,,05,Coahuila,8999998747,tt_personas_una_carencias_social,1450.376
+2016,,05,Coahuila,8999998747,tt_personas_una_carencias_social,1406.509
+2024,,05,Coahuila,8999998740,tt_personas_carencia_alimenticia,305.848
+2022,,05,Coahuila,8999998740,tt_personas_carencia_alimenticia,430.827
+2020,,05,Coahuila,8999998740,tt_personas_carencia_alimenticia,490.942
+2018,,05,Coahuila,8999998740,tt_personas_carencia_alimenticia,566.505
+2016,,05,Coahuila,8999998740,tt_personas_carencia_alimenticia,493.443
+2024,,05,Coahuila,8999998742,tt_personas_carencia_vivienda,84.1
+2022,,05,Coahuila,8999998742,tt_personas_carencia_vivienda,110.779
+2020,,05,Coahuila,8999998742,tt_personas_carencia_vivienda,88.841
+2018,,05,Coahuila,8999998742,tt_personas_carencia_vivienda,135.344
+2016,,05,Coahuila,8999998742,tt_personas_carencia_vivienda,152.891
+2024,,05,Coahuila,8999998750,poblacion_vulnerable_por_cs,889.97
+2022,,05,Coahuila,8999998750,poblacion_vulnerable_por_cs,789.49
+2020,,05,Coahuila,8999998750,poblacion_vulnerable_por_cs,673.278
+2018,,05,Coahuila,8999998750,poblacion_vulnerable_por_cs,672.316
+2016,,05,Coahuila,8999998750,poblacion_vulnerable_por_cs,606.747
+2024,,05,Coahuila,8999998751,poblacion_situacion_pobreza,421.807
+2022,,05,Coahuila,8999998751,poblacion_situacion_pobreza,597.128
+2020,,05,Coahuila,8999998751,poblacion_situacion_pobreza,812.145
+2018,,05,Coahuila,8999998751,poblacion_situacion_pobreza,778.06
+2016,,05,Coahuila,8999998751,poblacion_situacion_pobreza,799.762
+2024,,05,Coahuila,8999998752,poblacion_sit_pobreza_extre,25.572
+2022,,05,Coahuila,8999998752,poblacion_sit_pobreza_extre,58.792
+2020,,05,Coahuila,8999998752,poblacion_sit_pobreza_extre,80.982
+2018,,05,Coahuila,8999998752,poblacion_sit_pobreza_extre,46.67
+2016,,05,Coahuila,8999998752,poblacion_sit_pobreza_extre,56.906
+2026,3,05,Coahuila,6200093709,poblacion_ocupada_sect_informal,333684.0
+2025,4,05,Coahuila,6200093709,poblacion_ocupada_sect_informal,326357.0
+2024,4,05,Coahuila,6200093709,poblacion_ocupada_sect_informal,337780.0
+2023,4,05,Coahuila,6200093709,poblacion_ocupada_sect_informal,345969.0
+2022,4,05,Coahuila,6200093709,poblacion_ocupada_sect_informal,306723.0
+2026,3,05,Coahuila,6200093715,mujeres_ocupadas_sect_informal,128279.0
+2025,4,05,Coahuila,6200093715,mujeres_ocupadas_sect_informal,119881.0
+2024,4,05,Coahuila,6200093715,mujeres_ocupadas_sect_informal,132846.0
+2023,4,05,Coahuila,6200093715,mujeres_ocupadas_sect_informal,137457.0
+2022,4,05,Coahuila,6200093715,mujeres_ocupadas_sect_informal,119526.0
+2026,3,05,Coahuila,6200093716,hombres_ocupados_sect_informal,205405.0
+2025,4,05,Coahuila,6200093716,hombres_ocupados_sect_informal,206476.0
+2024,4,05,Coahuila,6200093716,hombres_ocupados_sect_informal,204934.0
+2023,4,05,Coahuila,6200093716,hombres_ocupados_sect_informal,208512.0
+2022,4,05,Coahuila,6200093716,hombres_ocupados_sect_informal,187197.0
+2026,3,05,Coahuila,6200093960,poblacion_econom_activa,1587152.0
+2025,4,05,Coahuila,6200093960,poblacion_econom_activa,1651928.0
+2024,4,05,Coahuila,6200093960,poblacion_econom_activa,1602524.0
+2023,4,05,Coahuila,6200093960,poblacion_econom_activa,1587538.0
+2022,4,05,Coahuila,6200093960,poblacion_econom_activa,1540535.0
+2026,3,05,Coahuila,6200032077,poblacion_econom_no_activa,1116318.0
+2025,4,05,Coahuila,6200032077,poblacion_econom_no_activa,1116778.0
+2024,4,05,Coahuila,6200032077,poblacion_econom_no_activa,1067640.0
+2023,4,05,Coahuila,6200032077,poblacion_econom_no_activa,974437.0
+2022,4,05,Coahuila,6200032077,poblacion_econom_no_activa,948304.0
+2025,,06,Colima,1002000001,total_poblacion,762212.0
+2020,,06,Colima,1002000001,total_poblacion,731391.0
+2015,,06,Colima,1002000001,total_poblacion,715095.0
+2010,,06,Colima,1002000001,total_poblacion,650555.0
+2005,,06,Colima,1002000001,total_poblacion,567996.0
+2025,,06,Colima,1002000002,poblacion_total_hombres,370780.0
+2020,,06,Colima,1002000002,poblacion_total_hombres,360622.0
+2010,,06,Colima,1002000002,poblacion_total_hombres,322790.0
+2005,,06,Colima,1002000002,poblacion_total_hombres,280005.0
+2000,,06,Colima,1002000002,poblacion_total_hombres,268192.0
+2025,,06,Colima,1002000003,poblacion_total_mujeres,388207.0
+2020,,06,Colima,1002000003,poblacion_total_mujeres,370769.0
+2010,,06,Colima,1002000003,poblacion_total_mujeres,327765.0
+2005,,06,Colima,1002000003,poblacion_total_mujeres,287991.0
+2000,,06,Colima,1002000003,poblacion_total_mujeres,274435.0
+2024,,06,Colima,8999998738,poblacion_ingresoinf_linea_pobreza,141.189
+2022,,06,Colima,8999998738,poblacion_ingresoinf_linea_pobreza,210.736
+2020,,06,Colima,8999998738,poblacion_ingresoinf_linea_pobreza,248.053
+2018,,06,Colima,8999998738,poblacion_ingresoinf_linea_pobreza,264.701
+2016,,06,Colima,8999998738,poblacion_ingresoinf_linea_pobreza,274.631
+2024,,06,Colima,8999998744,tt_personas_sin_servicios_salud,174.507
+2022,,06,Colima,8999998744,tt_personas_sin_servicios_salud,169.115
+2020,,06,Colima,8999998744,tt_personas_sin_servicios_salud,139.374
+2018,,06,Colima,8999998744,tt_personas_sin_servicios_salud,78.316
+2016,,06,Colima,8999998744,tt_personas_sin_servicios_salud,82.991
+2024,,06,Colima,8999998746,tt_personas_tres_carencias_social,80.714
+2022,,06,Colima,8999998746,tt_personas_tres_carencias_social,83.026
+2020,,06,Colima,8999998746,tt_personas_tres_carencias_social,93.285
+2018,,06,Colima,8999998746,tt_personas_tres_carencias_social,95.581
+2016,,06,Colima,8999998746,tt_personas_tres_carencias_social,95.01
+2024,,06,Colima,8999998747,tt_personas_una_carencias_social,371.35
+2022,,06,Colima,8999998747,tt_personas_una_carencias_social,404.032
+2020,,06,Colima,8999998747,tt_personas_una_carencias_social,437.273
+2018,,06,Colima,8999998747,tt_personas_una_carencias_social,454.777
+2016,,06,Colima,8999998747,tt_personas_una_carencias_social,438.292
+2024,,06,Colima,8999998740,tt_personas_carencia_alimenticia,73.538
+2022,,06,Colima,8999998740,tt_personas_carencia_alimenticia,108.241
+2020,,06,Colima,8999998740,tt_personas_carencia_alimenticia,129.836
+2018,,06,Colima,8999998740,tt_personas_carencia_alimenticia,166.474
+2016,,06,Colima,8999998740,tt_personas_carencia_alimenticia,155.124
+2024,,06,Colima,8999998742,tt_personas_carencia_vivienda,43.741
+2022,,06,Colima,8999998742,tt_personas_carencia_vivienda,35.947
+2020,,06,Colima,8999998742,tt_personas_carencia_vivienda,54.525
+2018,,06,Colima,8999998742,tt_personas_carencia_vivienda,67.888
+2016,,06,Colima,8999998742,tt_personas_carencia_vivienda,79.575
+2024,,06,Colima,8999998750,poblacion_vulnerable_por_cs,262.579
+2022,,06,Colima,8999998750,poblacion_vulnerable_por_cs,245.623
+2020,,06,Colima,8999998750,poblacion_vulnerable_por_cs,241.228
+2018,,06,Colima,8999998750,poblacion_vulnerable_por_cs,234.983
+2016,,06,Colima,8999998750,poblacion_vulnerable_por_cs,210.761
+2024,,06,Colima,8999998751,poblacion_situacion_pobreza,108.771
+2022,,06,Colima,8999998751,poblacion_situacion_pobreza,158.409
+2020,,06,Colima,8999998751,poblacion_situacion_pobreza,196.045
+2018,,06,Colima,8999998751,poblacion_situacion_pobreza,219.794
+2016,,06,Colima,8999998751,poblacion_situacion_pobreza,227.531
+2024,,06,Colima,8999998752,poblacion_sit_pobreza_extre,6.916
+2022,,06,Colima,8999998752,poblacion_sit_pobreza_extre,9.341
+2020,,06,Colima,8999998752,poblacion_sit_pobreza_extre,13.652
+2018,,06,Colima,8999998752,poblacion_sit_pobreza_extre,13.853
+2016,,06,Colima,8999998752,poblacion_sit_pobreza_extre,15.05
+2026,3,06,Colima,6200093709,poblacion_ocupada_sect_informal,76257.0
+2025,4,06,Colima,6200093709,poblacion_ocupada_sect_informal,80402.0
+2024,4,06,Colima,6200093709,poblacion_ocupada_sect_informal,64235.0
+2023,4,06,Colima,6200093709,poblacion_ocupada_sect_informal,76440.0
+2022,4,06,Colima,6200093709,poblacion_ocupada_sect_informal,69288.0
+2026,3,06,Colima,6200093715,mujeres_ocupadas_sect_informal,37675.0
+2025,4,06,Colima,6200093715,mujeres_ocupadas_sect_informal,38778.0
+2024,4,06,Colima,6200093715,mujeres_ocupadas_sect_informal,29653.0
+2023,4,06,Colima,6200093715,mujeres_ocupadas_sect_informal,36191.0
+2022,4,06,Colima,6200093715,mujeres_ocupadas_sect_informal,30788.0
+2026,3,06,Colima,6200093716,hombres_ocupados_sect_informal,38582.0
+2025,4,06,Colima,6200093716,hombres_ocupados_sect_informal,41624.0
+2024,4,06,Colima,6200093716,hombres_ocupados_sect_informal,34582.0
+2023,4,06,Colima,6200093716,hombres_ocupados_sect_informal,40249.0
+2022,4,06,Colima,6200093716,hombres_ocupados_sect_informal,38500.0
+2026,3,06,Colima,6200093960,poblacion_econom_activa,412794.0
+2025,4,06,Colima,6200093960,poblacion_econom_activa,398542.0
+2024,4,06,Colima,6200093960,poblacion_econom_activa,368191.0
+2023,4,06,Colima,6200093960,poblacion_econom_activa,381703.0
+2022,4,06,Colima,6200093960,poblacion_econom_activa,385344.0
+2026,3,06,Colima,6200032077,poblacion_econom_no_activa,215945.0
+2025,4,06,Colima,6200032077,poblacion_econom_no_activa,197454.0
+2024,4,06,Colima,6200032077,poblacion_econom_no_activa,194525.0
+2023,4,06,Colima,6200032077,poblacion_econom_no_activa,191101.0
+2022,4,06,Colima,6200032077,poblacion_econom_no_activa,203578.0
+2025,,07,Chiapas,1002000001,total_poblacion,5860728.0
+2020,,07,Chiapas,1002000001,total_poblacion,5543828.0
+2015,,07,Chiapas,1002000001,total_poblacion,5228711.0
+2010,,07,Chiapas,1002000001,total_poblacion,4796580.0
+2005,,07,Chiapas,1002000001,total_poblacion,4293459.0
+2025,,07,Chiapas,1002000002,poblacion_total_hombres,2799058.0
+2020,,07,Chiapas,1002000002,poblacion_total_hombres,2705947.0
+2010,,07,Chiapas,1002000002,poblacion_total_hombres,2352807.0
+2005,,07,Chiapas,1002000002,poblacion_total_hombres,2108830.0
+2000,,07,Chiapas,1002000002,poblacion_total_hombres,1941880.0
+2025,,07,Chiapas,1002000003,poblacion_total_mujeres,3041236.0
+2020,,07,Chiapas,1002000003,poblacion_total_mujeres,2837881.0
+2010,,07,Chiapas,1002000003,poblacion_total_mujeres,2443773.0
+2005,,07,Chiapas,1002000003,poblacion_total_mujeres,2184629.0
+2000,,07,Chiapas,1002000003,poblacion_total_mujeres,1979012.0
+2024,,07,Chiapas,8999998738,poblacion_ingresoinf_linea_pobreza,4104.823
+2022,,07,Chiapas,8999998738,poblacion_ingresoinf_linea_pobreza,3990.766
+2020,,07,Chiapas,8999998738,poblacion_ingresoinf_linea_pobreza,4401.442
+2018,,07,Chiapas,8999998738,poblacion_ingresoinf_linea_pobreza,4324.392
+2016,,07,Chiapas,8999998738,poblacion_ingresoinf_linea_pobreza,4223.705
+2024,,07,Chiapas,8999998744,tt_personas_sin_servicios_salud,3712.093
+2022,,07,Chiapas,8999998744,tt_personas_sin_servicios_salud,3764.369
+2020,,07,Chiapas,8999998744,tt_personas_sin_servicios_salud,2072.578
+2018,,07,Chiapas,8999998744,tt_personas_sin_servicios_salud,939.675
+2016,,07,Chiapas,8999998744,tt_personas_sin_servicios_salud,779.117
+2024,,07,Chiapas,8999998746,tt_personas_tres_carencias_social,3195.121
+2022,,07,Chiapas,8999998746,tt_personas_tres_carencias_social,3218.01
+2020,,07,Chiapas,8999998746,tt_personas_tres_carencias_social,2817.519
+2018,,07,Chiapas,8999998746,tt_personas_tres_carencias_social,2417.467
+2016,,07,Chiapas,8999998746,tt_personas_tres_carencias_social,2252.704
+2024,,07,Chiapas,8999998747,tt_personas_una_carencias_social,5038.639
+2022,,07,Chiapas,8999998747,tt_personas_una_carencias_social,5085.897
+2020,,07,Chiapas,8999998747,tt_personas_una_carencias_social,5006.852
+2018,,07,Chiapas,8999998747,tt_personas_una_carencias_social,4821.14
+2016,,07,Chiapas,8999998747,tt_personas_una_carencias_social,4646.739
+2024,,07,Chiapas,8999998740,tt_personas_carencia_alimenticia,1209.236
+2022,,07,Chiapas,8999998740,tt_personas_carencia_alimenticia,1191.029
+2020,,07,Chiapas,8999998740,tt_personas_carencia_alimenticia,1369.617
+2018,,07,Chiapas,8999998740,tt_personas_carencia_alimenticia,1371.703
+2016,,07,Chiapas,8999998740,tt_personas_carencia_alimenticia,1217.45
+2024,,07,Chiapas,8999998742,tt_personas_carencia_vivienda,1116.142
+2022,,07,Chiapas,8999998742,tt_personas_carencia_vivienda,1261.627
+2020,,07,Chiapas,8999998742,tt_personas_carencia_vivienda,1117.804
+2018,,07,Chiapas,8999998742,tt_personas_carencia_vivienda,1259.818
+2016,,07,Chiapas,8999998742,tt_personas_carencia_vivienda,1270.568
+2024,,07,Chiapas,8999998750,poblacion_vulnerable_por_cs,1172.661
+2022,,07,Chiapas,8999998750,poblacion_vulnerable_por_cs,1247.192
+2020,,07,Chiapas,8999998750,poblacion_vulnerable_por_cs,788.826
+2018,,07,Chiapas,8999998750,poblacion_vulnerable_por_cs,655.164
+2016,,07,Chiapas,8999998750,poblacion_vulnerable_por_cs,610.014
+2024,,07,Chiapas,8999998751,poblacion_situacion_pobreza,3865.978
+2022,,07,Chiapas,8999998751,poblacion_situacion_pobreza,3838.705
+2020,,07,Chiapas,8999998751,poblacion_situacion_pobreza,4218.026
+2018,,07,Chiapas,8999998751,poblacion_situacion_pobreza,4165.976
+2016,,07,Chiapas,8999998751,poblacion_situacion_pobreza,4036.725
+2024,,07,Chiapas,8999998752,poblacion_sit_pobreza_extre,1589.725
+2022,,07,Chiapas,8999998752,poblacion_sit_pobreza_extre,1607.51
+2020,,07,Chiapas,8999998752,poblacion_sit_pobreza_extre,1623.138
+2018,,07,Chiapas,8999998752,poblacion_sit_pobreza_extre,1632.719
+2016,,07,Chiapas,8999998752,poblacion_sit_pobreza_extre,1535.432
+2026,3,07,Chiapas,6200093709,poblacion_ocupada_sect_informal,712191.0
+2025,4,07,Chiapas,6200093709,poblacion_ocupada_sect_informal,654215.0
+2024,4,07,Chiapas,6200093709,poblacion_ocupada_sect_informal,643478.0
+2023,4,07,Chiapas,6200093709,poblacion_ocupada_sect_informal,623905.0
+2022,4,07,Chiapas,6200093709,poblacion_ocupada_sect_informal,547946.0
+2026,3,07,Chiapas,6200093715,mujeres_ocupadas_sect_informal,318479.0
+2025,4,07,Chiapas,6200093715,mujeres_ocupadas_sect_informal,273472.0
+2024,4,07,Chiapas,6200093715,mujeres_ocupadas_sect_informal,274705.0
+2023,4,07,Chiapas,6200093715,mujeres_ocupadas_sect_informal,280298.0
+2022,4,07,Chiapas,6200093715,mujeres_ocupadas_sect_informal,287944.0
+2026,3,07,Chiapas,6200093716,hombres_ocupados_sect_informal,393712.0
+2025,4,07,Chiapas,6200093716,hombres_ocupados_sect_informal,380743.0
+2024,4,07,Chiapas,6200093716,hombres_ocupados_sect_informal,368773.0
+2023,4,07,Chiapas,6200093716,hombres_ocupados_sect_informal,343607.0
+2022,4,07,Chiapas,6200093716,hombres_ocupados_sect_informal,260002.0
+2026,3,07,Chiapas,6200093960,poblacion_econom_activa,2307656.0
+2025,4,07,Chiapas,6200093960,poblacion_econom_activa,2232453.0
+2024,4,07,Chiapas,6200093960,poblacion_econom_activa,2289555.0
+2023,4,07,Chiapas,6200093960,poblacion_econom_activa,2243136.0
+2022,4,07,Chiapas,6200093960,poblacion_econom_activa,2211107.0
+2026,3,07,Chiapas,6200032077,poblacion_econom_no_activa,1907862.0
+2025,4,07,Chiapas,6200032077,poblacion_econom_no_activa,1938751.0
+2024,4,07,Chiapas,6200032077,poblacion_econom_no_activa,1939968.0
+2023,4,07,Chiapas,6200032077,poblacion_econom_no_activa,1713104.0
+2022,4,07,Chiapas,6200032077,poblacion_econom_no_activa,1691271.0
+2025,,08,Chihuahua,1002000001,total_poblacion,3903944.0
+2020,,08,Chihuahua,1002000001,total_poblacion,3741869.0
+2015,,08,Chihuahua,1002000001,total_poblacion,3569479.0
+2010,,08,Chihuahua,1002000001,total_poblacion,3406465.0
+2005,,08,Chihuahua,1002000001,total_poblacion,3241444.0
+2025,,08,Chihuahua,1002000002,poblacion_total_hombres,1898056.0
+2020,,08,Chihuahua,1002000002,poblacion_total_hombres,1853822.0
+2010,,08,Chihuahua,1002000002,poblacion_total_hombres,1692545.0
+2005,,08,Chihuahua,1002000002,poblacion_total_hombres,1610275.0
+2000,,08,Chihuahua,1002000002,poblacion_total_hombres,1519972.0
+2025,,08,Chihuahua,1002000003,poblacion_total_mujeres,1988321.0
+2020,,08,Chihuahua,1002000003,poblacion_total_mujeres,1888047.0
+2010,,08,Chihuahua,1002000003,poblacion_total_mujeres,1713920.0
+2005,,08,Chihuahua,1002000003,poblacion_total_mujeres,1631169.0
+2000,,08,Chihuahua,1002000003,poblacion_total_mujeres,1532935.0
+2024,,08,Chihuahua,8999998738,poblacion_ingresoinf_linea_pobreza,810.562
+2022,,08,Chihuahua,8999998738,poblacion_ingresoinf_linea_pobreza,972.316
+2020,,08,Chihuahua,8999998738,poblacion_ingresoinf_linea_pobreza,1417.091
+2018,,08,Chihuahua,8999998738,poblacion_ingresoinf_linea_pobreza,1413.296
+2016,,08,Chihuahua,8999998738,poblacion_ingresoinf_linea_pobreza,1564.7
+2024,,08,Chihuahua,8999998744,tt_personas_sin_servicios_salud,811.766
+2022,,08,Chihuahua,8999998744,tt_personas_sin_servicios_salud,818.291
+2020,,08,Chihuahua,8999998744,tt_personas_sin_servicios_salud,641.948
+2018,,08,Chihuahua,8999998744,tt_personas_sin_servicios_salud,416.233
+2016,,08,Chihuahua,8999998744,tt_personas_sin_servicios_salud,440.0
+2024,,08,Chihuahua,8999998746,tt_personas_tres_carencias_social,382.399
+2022,,08,Chihuahua,8999998746,tt_personas_tres_carencias_social,382.173
+2020,,08,Chihuahua,8999998746,tt_personas_tres_carencias_social,376.786
+2018,,08,Chihuahua,8999998746,tt_personas_tres_carencias_social,356.557
+2016,,08,Chihuahua,8999998746,tt_personas_tres_carencias_social,364.441
+2024,,08,Chihuahua,8999998747,tt_personas_una_carencias_social,1792.324
+2022,,08,Chihuahua,8999998747,tt_personas_una_carencias_social,1815.971
+2020,,08,Chihuahua,8999998747,tt_personas_una_carencias_social,1872.393
+2018,,08,Chihuahua,8999998747,tt_personas_una_carencias_social,1989.453
+2016,,08,Chihuahua,8999998747,tt_personas_una_carencias_social,1991.593
+2024,,08,Chihuahua,8999998740,tt_personas_carencia_alimenticia,384.853
+2022,,08,Chihuahua,8999998740,tt_personas_carencia_alimenticia,370.647
+2020,,08,Chihuahua,8999998740,tt_personas_carencia_alimenticia,507.007
+2018,,08,Chihuahua,8999998740,tt_personas_carencia_alimenticia,666.896
+2016,,08,Chihuahua,8999998740,tt_personas_carencia_alimenticia,670.636
+2024,,08,Chihuahua,8999998742,tt_personas_carencia_vivienda,200.402
+2022,,08,Chihuahua,8999998742,tt_personas_carencia_vivienda,201.521
+2020,,08,Chihuahua,8999998742,tt_personas_carencia_vivienda,226.364
+2018,,08,Chihuahua,8999998742,tt_personas_carencia_vivienda,256.931
+2016,,08,Chihuahua,8999998742,tt_personas_carencia_vivienda,256.171
+2024,,08,Chihuahua,8999998750,poblacion_vulnerable_por_cs,1205.031
+2022,,08,Chihuahua,8999998750,poblacion_vulnerable_por_cs,1146.906
+2020,,08,Chihuahua,8999998750,poblacion_vulnerable_por_cs,919.909
+2018,,08,Chihuahua,8999998750,poblacion_vulnerable_por_cs,1008.513
+2016,,08,Chihuahua,8999998750,poblacion_vulnerable_por_cs,887.616
+2024,,08,Chihuahua,8999998751,poblacion_situacion_pobreza,587.293
+2022,,08,Chihuahua,8999998751,poblacion_situacion_pobreza,669.065
+2020,,08,Chihuahua,8999998751,poblacion_situacion_pobreza,952.484
+2018,,08,Chihuahua,8999998751,poblacion_situacion_pobreza,980.94
+2016,,08,Chihuahua,8999998751,poblacion_situacion_pobreza,1103.977
+2024,,08,Chihuahua,8999998752,poblacion_sit_pobreza_extre,86.925
+2022,,08,Chihuahua,8999998752,poblacion_sit_pobreza_extre,79.811
+2020,,08,Chihuahua,8999998752,poblacion_sit_pobreza_extre,110.47
+2018,,08,Chihuahua,8999998752,poblacion_sit_pobreza_extre,93.294
+2016,,08,Chihuahua,8999998752,poblacion_sit_pobreza_extre,118.944
+2026,3,08,Chihuahua,6200093709,poblacion_ocupada_sect_informal,312193.0
+2025,4,08,Chihuahua,6200093709,poblacion_ocupada_sect_informal,310646.0
+2024,4,08,Chihuahua,6200093709,poblacion_ocupada_sect_informal,272004.0
+2023,4,08,Chihuahua,6200093709,poblacion_ocupada_sect_informal,277647.0
+2022,4,08,Chihuahua,6200093709,poblacion_ocupada_sect_informal,293641.0
+2026,3,08,Chihuahua,6200093715,mujeres_ocupadas_sect_informal,101317.0
+2025,4,08,Chihuahua,6200093715,mujeres_ocupadas_sect_informal,95957.0
+2024,4,08,Chihuahua,6200093715,mujeres_ocupadas_sect_informal,97210.0
+2023,4,08,Chihuahua,6200093715,mujeres_ocupadas_sect_informal,98976.0
+2022,4,08,Chihuahua,6200093715,mujeres_ocupadas_sect_informal,115262.0
+2026,3,08,Chihuahua,6200093716,hombres_ocupados_sect_informal,210876.0
+2025,4,08,Chihuahua,6200093716,hombres_ocupados_sect_informal,214689.0
+2024,4,08,Chihuahua,6200093716,hombres_ocupados_sect_informal,174794.0
+2023,4,08,Chihuahua,6200093716,hombres_ocupados_sect_informal,178671.0
+2022,4,08,Chihuahua,6200093716,hombres_ocupados_sect_informal,178379.0
+2026,3,08,Chihuahua,6200093960,poblacion_econom_activa,1915562.0
+2025,4,08,Chihuahua,6200093960,poblacion_econom_activa,1898655.0
+2024,4,08,Chihuahua,6200093960,poblacion_econom_activa,1883082.0
+2023,4,08,Chihuahua,6200093960,poblacion_econom_activa,1857992.0
+2022,4,08,Chihuahua,6200093960,poblacion_econom_activa,1855152.0
+2026,3,08,Chihuahua,6200032077,poblacion_econom_no_activa,1252642.0
+2025,4,08,Chihuahua,6200032077,poblacion_econom_no_activa,1252389.0
+2024,4,08,Chihuahua,6200032077,poblacion_econom_no_activa,1156292.0
+2023,4,08,Chihuahua,6200032077,poblacion_econom_no_activa,1130197.0
+2022,4,08,Chihuahua,6200032077,poblacion_econom_no_activa,1107527.0
+2025,,09,Ciudad de México,1002000001,total_poblacion,9216407.0
+2020,,09,Ciudad de México,1002000001,total_poblacion,9209944.0
+2015,,09,Ciudad de México,1002000001,total_poblacion,8985339.0
+2010,,09,Ciudad de México,1002000001,total_poblacion,8851080.0
+2005,,09,Ciudad de México,1002000001,total_poblacion,8720916.0
+2025,,09,Ciudad de México,1002000002,poblacion_total_hombres,4345887.0
+2020,,09,Ciudad de México,1002000002,poblacion_total_hombres,4404927.0
+2010,,09,Ciudad de México,1002000002,poblacion_total_hombres,4233783.0
+2005,,09,Ciudad de México,1002000002,poblacion_total_hombres,4171683.0
+2000,,09,Ciudad de México,1002000002,poblacion_total_hombres,4110485.0
+2025,,09,Ciudad de México,1002000003,poblacion_total_mujeres,4819932.0
+2020,,09,Ciudad de México,1002000003,poblacion_total_mujeres,4805017.0
+2010,,09,Ciudad de México,1002000003,poblacion_total_mujeres,4617297.0
+2005,,09,Ciudad de México,1002000003,poblacion_total_mujeres,4549233.0
+2000,,09,Ciudad de México,1002000003,poblacion_total_mujeres,4494754.0
+2024,,09,Ciudad de México,8999998738,poblacion_ingresoinf_linea_pobreza,2400.479
+2022,,09,Ciudad de México,8999998738,poblacion_ingresoinf_linea_pobreza,2992.986
+2020,,09,Ciudad de México,8999998738,poblacion_ingresoinf_linea_pobreza,4043.853
+2018,,09,Ciudad de México,8999998738,poblacion_ingresoinf_linea_pobreza,3547.505
+2016,,09,Ciudad de México,8999998738,poblacion_ingresoinf_linea_pobreza,3099.918
+2024,,09,Ciudad de México,8999998744,tt_personas_sin_servicios_salud,2036.712
+2022,,09,Ciudad de México,8999998744,tt_personas_sin_servicios_salud,2674.667
+2020,,09,Ciudad de México,8999998744,tt_personas_sin_servicios_salud,2468.221
+2018,,09,Ciudad de México,8999998744,tt_personas_sin_servicios_salud,1844.58
+2016,,09,Ciudad de México,8999998744,tt_personas_sin_servicios_salud,1789.755
+2024,,09,Ciudad de México,8999998746,tt_personas_tres_carencias_social,740.491
+2022,,09,Ciudad de México,8999998746,tt_personas_tres_carencias_social,882.359
+2020,,09,Ciudad de México,8999998746,tt_personas_tres_carencias_social,1080.108
+2018,,09,Ciudad de México,8999998746,tt_personas_tres_carencias_social,782.227
+2016,,09,Ciudad de México,8999998746,tt_personas_tres_carencias_social,705.438
+2024,,09,Ciudad de México,8999998747,tt_personas_una_carencias_social,4403.328
+2022,,09,Ciudad de México,8999998747,tt_personas_una_carencias_social,4718.175
+2020,,09,Ciudad de México,8999998747,tt_personas_una_carencias_social,4979.861
+2018,,09,Ciudad de México,8999998747,tt_personas_una_carencias_social,5070.635
+2016,,09,Ciudad de México,8999998747,tt_personas_una_carencias_social,4949.463
+2024,,09,Ciudad de México,8999998740,tt_personas_carencia_alimenticia,921.968
+2022,,09,Ciudad de México,8999998740,tt_personas_carencia_alimenticia,1060.207
+2020,,09,Ciudad de México,8999998740,tt_personas_carencia_alimenticia,1643.829
+2018,,09,Ciudad de México,8999998740,tt_personas_carencia_alimenticia,1393.494
+2016,,09,Ciudad de México,8999998740,tt_personas_carencia_alimenticia,1250.974
+2024,,09,Ciudad de México,8999998742,tt_personas_carencia_vivienda,378.522
+2022,,09,Ciudad de México,8999998742,tt_personas_carencia_vivienda,375.266
+2020,,09,Ciudad de México,8999998742,tt_personas_carencia_vivienda,467.09
+2018,,09,Ciudad de México,8999998742,tt_personas_carencia_vivienda,466.914
+2016,,09,Ciudad de México,8999998742,tt_personas_carencia_vivienda,538.48
+2024,,09,Ciudad de México,8999998750,poblacion_vulnerable_por_cs,2559.815
+2022,,09,Ciudad de México,8999998750,poblacion_vulnerable_por_cs,2488.107
+2020,,09,Ciudad de México,8999998750,poblacion_vulnerable_por_cs,1970.467
+2018,,09,Ciudad de México,8999998750,poblacion_vulnerable_por_cs,2314.717
+2016,,09,Ciudad de México,8999998750,poblacion_vulnerable_por_cs,2524.803
+2024,,09,Ciudad de México,8999998751,poblacion_situacion_pobreza,1843.513
+2022,,09,Ciudad de México,8999998751,poblacion_situacion_pobreza,2230.068
+2020,,09,Ciudad de México,8999998751,poblacion_situacion_pobreza,3009.394
+2018,,09,Ciudad de México,8999998751,poblacion_situacion_pobreza,2755.918
+2016,,09,Ciudad de México,8999998751,poblacion_situacion_pobreza,2424.66
+2024,,09,Ciudad de México,8999998752,poblacion_sit_pobreza_extre,169.547
+2022,,09,Ciudad de México,8999998752,poblacion_sit_pobreza_extre,159.352
+2020,,09,Ciudad de México,8999998752,poblacion_sit_pobreza_extre,400.408
+2018,,09,Ciudad de México,8999998752,poblacion_sit_pobreza_extre,152.07
+2016,,09,Ciudad de México,8999998752,poblacion_sit_pobreza_extre,155.226
+2026,3,09,Ciudad de México,6200093709,poblacion_ocupada_sect_informal,1377829.0
+2025,4,09,Ciudad de México,6200093709,poblacion_ocupada_sect_informal,1391385.0
+2024,4,09,Ciudad de México,6200093709,poblacion_ocupada_sect_informal,1352472.0
+2023,4,09,Ciudad de México,6200093709,poblacion_ocupada_sect_informal,1326253.0
+2022,4,09,Ciudad de México,6200093709,poblacion_ocupada_sect_informal,1337201.0
+2026,3,09,Ciudad de México,6200093715,mujeres_ocupadas_sect_informal,591142.0
+2025,4,09,Ciudad de México,6200093715,mujeres_ocupadas_sect_informal,607177.0
+2024,4,09,Ciudad de México,6200093715,mujeres_ocupadas_sect_informal,589801.0
+2023,4,09,Ciudad de México,6200093715,mujeres_ocupadas_sect_informal,545617.0
+2022,4,09,Ciudad de México,6200093715,mujeres_ocupadas_sect_informal,566159.0
+2026,3,09,Ciudad de México,6200093716,hombres_ocupados_sect_informal,786687.0
+2025,4,09,Ciudad de México,6200093716,hombres_ocupados_sect_informal,784208.0
+2024,4,09,Ciudad de México,6200093716,hombres_ocupados_sect_informal,762671.0
+2023,4,09,Ciudad de México,6200093716,hombres_ocupados_sect_informal,780636.0
+2022,4,09,Ciudad de México,6200093716,hombres_ocupados_sect_informal,771042.0
+2026,3,09,Ciudad de México,6200093960,poblacion_econom_activa,5190394.0
+2025,4,09,Ciudad de México,6200093960,poblacion_econom_activa,5065892.0
+2024,4,09,Ciudad de México,6200093960,poblacion_econom_activa,5218209.0
+2023,4,09,Ciudad de México,6200093960,poblacion_econom_activa,4847179.0
+2022,4,09,Ciudad de México,6200093960,poblacion_econom_activa,4921131.0
+2026,3,09,Ciudad de México,6200032077,poblacion_econom_no_activa,2928371.0
+2025,4,09,Ciudad de México,6200032077,poblacion_econom_no_activa,2999889.0
+2024,4,09,Ciudad de México,6200032077,poblacion_econom_no_activa,2785304.0
+2023,4,09,Ciudad de México,6200032077,poblacion_econom_no_activa,3088489.0
+2022,4,09,Ciudad de México,6200032077,poblacion_econom_no_activa,2936866.0
+2025,,10,Durango,1002000001,total_poblacion,1943290.0
+2020,,10,Durango,1002000001,total_poblacion,1832650.0
+2015,,10,Durango,1002000001,total_poblacion,1759848.0
+2010,,10,Durango,1002000001,total_poblacion,1632934.0
+2005,,10,Durango,1002000001,total_poblacion,1509117.0
+2025,,10,Durango,1002000002,poblacion_total_hombres,932795.0
+2020,,10,Durango,1002000002,poblacion_total_hombres,904866.0
+2010,,10,Durango,1002000002,poblacion_total_hombres,803890.0
+2005,,10,Durango,1002000002,poblacion_total_hombres,738095.0
+2000,,10,Durango,1002000002,poblacion_total_hombres,709521.0
+2025,,10,Durango,1002000003,poblacion_total_mujeres,998431.0
+2020,,10,Durango,1002000003,poblacion_total_mujeres,927784.0
+2010,,10,Durango,1002000003,poblacion_total_mujeres,829044.0
+2005,,10,Durango,1002000003,poblacion_total_mujeres,771022.0
+2000,,10,Durango,1002000003,poblacion_total_mujeres,739140.0
+2024,,10,Durango,8999998738,poblacion_ingresoinf_linea_pobreza,670.971
+2022,,10,Durango,8999998738,poblacion_ingresoinf_linea_pobreza,812.476
+2020,,10,Durango,8999998738,poblacion_ingresoinf_linea_pobreza,944.437
+2018,,10,Durango,8999998738,poblacion_ingresoinf_linea_pobreza,914.687
+2016,,10,Durango,8999998738,poblacion_ingresoinf_linea_pobreza,840.128
+2024,,10,Durango,8999998744,tt_personas_sin_servicios_salud,577.635
+2022,,10,Durango,8999998744,tt_personas_sin_servicios_salud,563.511
+2020,,10,Durango,8999998744,tt_personas_sin_servicios_salud,423.467
+2018,,10,Durango,8999998744,tt_personas_sin_servicios_salud,233.897
+2016,,10,Durango,8999998744,tt_personas_sin_servicios_salud,246.654
+2024,,10,Durango,8999998746,tt_personas_tres_carencias_social,286.105
+2022,,10,Durango,8999998746,tt_personas_tres_carencias_social,349.386
+2020,,10,Durango,8999998746,tt_personas_tres_carencias_social,250.3
+2018,,10,Durango,8999998746,tt_personas_tres_carencias_social,168.962
+2016,,10,Durango,8999998746,tt_personas_tres_carencias_social,194.451
+2024,,10,Durango,8999998747,tt_personas_una_carencias_social,1102.311
+2022,,10,Durango,8999998747,tt_personas_una_carencias_social,1167.189
+2020,,10,Durango,8999998747,tt_personas_una_carencias_social,1146.304
+2018,,10,Durango,8999998747,tt_personas_una_carencias_social,1109.499
+2016,,10,Durango,8999998747,tt_personas_una_carencias_social,1109.858
+2024,,10,Durango,8999998740,tt_personas_carencia_alimenticia,275.401
+2022,,10,Durango,8999998740,tt_personas_carencia_alimenticia,379.509
+2020,,10,Durango,8999998740,tt_personas_carencia_alimenticia,349.608
+2018,,10,Durango,8999998740,tt_personas_carencia_alimenticia,339.881
+2016,,10,Durango,8999998740,tt_personas_carencia_alimenticia,328.645
+2024,,10,Durango,8999998742,tt_personas_carencia_vivienda,133.499
+2022,,10,Durango,8999998742,tt_personas_carencia_vivienda,154.623
+2020,,10,Durango,8999998742,tt_personas_carencia_vivienda,107.581
+2018,,10,Durango,8999998742,tt_personas_carencia_vivienda,85.569
+2016,,10,Durango,8999998742,tt_personas_carencia_vivienda,122.82
+2024,,10,Durango,8999998750,poblacion_vulnerable_por_cs,573.325
+2022,,10,Durango,8999998750,poblacion_vulnerable_por_cs,526.085
+2020,,10,Durango,8999998750,poblacion_vulnerable_por_cs,430.765
+2018,,10,Durango,8999998750,poblacion_vulnerable_por_cs,414.995
+2016,,10,Durango,8999998750,poblacion_vulnerable_por_cs,458.884
+2024,,10,Durango,8999998751,poblacion_situacion_pobreza,528.986
+2022,,10,Durango,8999998751,poblacion_situacion_pobreza,641.104
+2020,,10,Durango,8999998751,poblacion_situacion_pobreza,715.539
+2018,,10,Durango,8999998751,poblacion_situacion_pobreza,694.504
+2016,,10,Durango,8999998751,poblacion_situacion_pobreza,650.974
+2024,,10,Durango,8999998752,poblacion_sit_pobreza_extre,82.321
+2022,,10,Durango,8999998752,poblacion_sit_pobreza_extre,117.753
+2020,,10,Durango,8999998752,poblacion_sit_pobreza_extre,79.603
+2018,,10,Durango,8999998752,poblacion_sit_pobreza_extre,38.5
+2016,,10,Durango,8999998752,poblacion_sit_pobreza_extre,47.512
+2026,3,10,Durango,6200093709,poblacion_ocupada_sect_informal,239890.0
+2025,4,10,Durango,6200093709,poblacion_ocupada_sect_informal,242105.0
+2024,4,10,Durango,6200093709,poblacion_ocupada_sect_informal,209165.0
+2023,4,10,Durango,6200093709,poblacion_ocupada_sect_informal,195549.0
+2022,4,10,Durango,6200093709,poblacion_ocupada_sect_informal,181607.0
+2026,3,10,Durango,6200093715,mujeres_ocupadas_sect_informal,104256.0
+2025,4,10,Durango,6200093715,mujeres_ocupadas_sect_informal,108627.0
+2024,4,10,Durango,6200093715,mujeres_ocupadas_sect_informal,97695.0
+2023,4,10,Durango,6200093715,mujeres_ocupadas_sect_informal,91707.0
+2022,4,10,Durango,6200093715,mujeres_ocupadas_sect_informal,72948.0
+2026,3,10,Durango,6200093716,hombres_ocupados_sect_informal,135634.0
+2025,4,10,Durango,6200093716,hombres_ocupados_sect_informal,133478.0
+2024,4,10,Durango,6200093716,hombres_ocupados_sect_informal,111470.0
+2023,4,10,Durango,6200093716,hombres_ocupados_sect_informal,103842.0
+2022,4,10,Durango,6200093716,hombres_ocupados_sect_informal,108659.0
+2026,3,10,Durango,6200093960,poblacion_econom_activa,888480.0
+2025,4,10,Durango,6200093960,poblacion_econom_activa,902167.0
+2024,4,10,Durango,6200093960,poblacion_econom_activa,880314.0
+2023,4,10,Durango,6200093960,poblacion_econom_activa,853563.0
+2022,4,10,Durango,6200093960,poblacion_econom_activa,824826.0
+2026,3,10,Durango,6200032077,poblacion_econom_no_activa,586806.0
+2025,4,10,Durango,6200032077,poblacion_econom_no_activa,587668.0
+2024,4,10,Durango,6200032077,poblacion_econom_no_activa,562712.0
+2023,4,10,Durango,6200032077,poblacion_econom_no_activa,548533.0
+2022,4,10,Durango,6200032077,poblacion_econom_no_activa,562936.0
+2025,,11,Guanajuato,1002000001,total_poblacion,6446935.0
+2020,,11,Guanajuato,1002000001,total_poblacion,6166934.0
+2015,,11,Guanajuato,1002000001,total_poblacion,5864777.0
+2010,,11,Guanajuato,1002000001,total_poblacion,5486372.0
+2005,,11,Guanajuato,1002000001,total_poblacion,4893812.0
+2025,,11,Guanajuato,1002000002,poblacion_total_hombres,3059471.0
+2020,,11,Guanajuato,1002000002,poblacion_total_hombres,2996454.0
+2010,,11,Guanajuato,1002000002,poblacion_total_hombres,2639425.0
+2005,,11,Guanajuato,1002000002,poblacion_total_hombres,2329136.0
+2000,,11,Guanajuato,1002000002,poblacion_total_hombres,2233315.0
+2025,,11,Guanajuato,1002000003,poblacion_total_mujeres,3363913.0
+2020,,11,Guanajuato,1002000003,poblacion_total_mujeres,3170480.0
+2010,,11,Guanajuato,1002000003,poblacion_total_mujeres,2846947.0
+2005,,11,Guanajuato,1002000003,poblacion_total_mujeres,2564676.0
+2000,,11,Guanajuato,1002000003,poblacion_total_mujeres,2429717.0
+2024,,11,Guanajuato,8999998738,poblacion_ingresoinf_linea_pobreza,2026.772
+2022,,11,Guanajuato,8999998738,poblacion_ingresoinf_linea_pobreza,2597.993
+2020,,11,Guanajuato,8999998738,poblacion_ingresoinf_linea_pobreza,3169.473
+2018,,11,Guanajuato,8999998738,poblacion_ingresoinf_linea_pobreza,2994.404
+2016,,11,Guanajuato,8999998738,poblacion_ingresoinf_linea_pobreza,2787.903
+2024,,11,Guanajuato,8999998744,tt_personas_sin_servicios_salud,2131.142
+2022,,11,Guanajuato,8999998744,tt_personas_sin_servicios_salud,2081.165
+2020,,11,Guanajuato,8999998744,tt_personas_sin_servicios_salud,1540.402
+2018,,11,Guanajuato,8999998744,tt_personas_sin_servicios_salud,829.593
+2016,,11,Guanajuato,8999998744,tt_personas_sin_servicios_salud,799.196
+2024,,11,Guanajuato,8999998746,tt_personas_tres_carencias_social,1076.429
+2022,,11,Guanajuato,8999998746,tt_personas_tres_carencias_social,1234.787
+2020,,11,Guanajuato,8999998746,tt_personas_tres_carencias_social,1143.553
+2018,,11,Guanajuato,8999998746,tt_personas_tres_carencias_social,962.444
+2016,,11,Guanajuato,8999998746,tt_personas_tres_carencias_social,928.647
+2024,,11,Guanajuato,8999998747,tt_personas_una_carencias_social,4004.316
+2022,,11,Guanajuato,8999998747,tt_personas_una_carencias_social,4212.573
+2020,,11,Guanajuato,8999998747,tt_personas_una_carencias_social,4395.123
+2018,,11,Guanajuato,8999998747,tt_personas_una_carencias_social,4302.731
+2016,,11,Guanajuato,8999998747,tt_personas_una_carencias_social,4202.764
+2024,,11,Guanajuato,8999998740,tt_personas_carencia_alimenticia,1068.014
+2022,,11,Guanajuato,8999998740,tt_personas_carencia_alimenticia,1145.962
+2020,,11,Guanajuato,8999998740,tt_personas_carencia_alimenticia,1527.964
+2018,,11,Guanajuato,8999998740,tt_personas_carencia_alimenticia,1340.596
+2016,,11,Guanajuato,8999998740,tt_personas_carencia_alimenticia,1252.709
+2024,,11,Guanajuato,8999998742,tt_personas_carencia_vivienda,305.765
+2022,,11,Guanajuato,8999998742,tt_personas_carencia_vivienda,387.407
+2020,,11,Guanajuato,8999998742,tt_personas_carencia_vivienda,368.457
+2018,,11,Guanajuato,8999998742,tt_personas_carencia_vivienda,552.012
+2016,,11,Guanajuato,8999998742,tt_personas_carencia_vivienda,459.732
+2024,,11,Guanajuato,8999998750,poblacion_vulnerable_por_cs,2361.464
+2022,,11,Guanajuato,8999998750,poblacion_vulnerable_por_cs,2138.865
+2020,,11,Guanajuato,8999998750,poblacion_vulnerable_por_cs,1745.48
+2018,,11,Guanajuato,8999998750,poblacion_vulnerable_por_cs,1782.986
+2016,,11,Guanajuato,8999998750,poblacion_vulnerable_por_cs,1863.797
+2024,,11,Guanajuato,8999998751,poblacion_situacion_pobreza,1642.852
+2022,,11,Guanajuato,8999998751,poblacion_situacion_pobreza,2073.708
+2020,,11,Guanajuato,8999998751,poblacion_situacion_pobreza,2649.643
+2018,,11,Guanajuato,8999998751,poblacion_situacion_pobreza,2519.745
+2016,,11,Guanajuato,8999998751,poblacion_situacion_pobreza,2338.967
+2024,,11,Guanajuato,8999998752,poblacion_sit_pobreza_extre,109.101
+2022,,11,Guanajuato,8999998752,poblacion_sit_pobreza_extre,203.401
+2020,,11,Guanajuato,8999998752,poblacion_sit_pobreza_extre,281.151
+2018,,11,Guanajuato,8999998752,poblacion_sit_pobreza_extre,216.774
+2016,,11,Guanajuato,8999998752,poblacion_sit_pobreza_extre,218.227
+2026,3,11,Guanajuato,6200093709,poblacion_ocupada_sect_informal,902148.0
+2025,4,11,Guanajuato,6200093709,poblacion_ocupada_sect_informal,784577.0
+2024,4,11,Guanajuato,6200093709,poblacion_ocupada_sect_informal,850273.0
+2023,4,11,Guanajuato,6200093709,poblacion_ocupada_sect_informal,700103.0
+2022,4,11,Guanajuato,6200093709,poblacion_ocupada_sect_informal,734283.0
+2026,3,11,Guanajuato,6200093715,mujeres_ocupadas_sect_informal,395122.0
+2025,4,11,Guanajuato,6200093715,mujeres_ocupadas_sect_informal,321916.0
+2024,4,11,Guanajuato,6200093715,mujeres_ocupadas_sect_informal,365675.0
+2023,4,11,Guanajuato,6200093715,mujeres_ocupadas_sect_informal,282970.0
+2022,4,11,Guanajuato,6200093715,mujeres_ocupadas_sect_informal,271300.0
+2026,3,11,Guanajuato,6200093716,hombres_ocupados_sect_informal,507026.0
+2025,4,11,Guanajuato,6200093716,hombres_ocupados_sect_informal,462661.0
+2024,4,11,Guanajuato,6200093716,hombres_ocupados_sect_informal,484598.0
+2023,4,11,Guanajuato,6200093716,hombres_ocupados_sect_informal,417133.0
+2022,4,11,Guanajuato,6200093716,hombres_ocupados_sect_informal,462983.0
+2026,3,11,Guanajuato,6200093960,poblacion_econom_activa,3107976.0
+2025,4,11,Guanajuato,6200093960,poblacion_econom_activa,2947895.0
+2024,4,11,Guanajuato,6200093960,poblacion_econom_activa,2900806.0
+2023,4,11,Guanajuato,6200093960,poblacion_econom_activa,2891928.0
+2022,4,11,Guanajuato,6200093960,poblacion_econom_activa,2842643.0
+2026,3,11,Guanajuato,6200032077,poblacion_econom_no_activa,1935269.0
+2025,4,11,Guanajuato,6200032077,poblacion_econom_no_activa,2016250.0
+2024,4,11,Guanajuato,6200032077,poblacion_econom_no_activa,1936286.0
+2023,4,11,Guanajuato,6200032077,poblacion_econom_no_activa,1970140.0
+2022,4,11,Guanajuato,6200032077,poblacion_econom_no_activa,1932986.0
+2025,,12,Guerrero,1002000001,total_poblacion,3418902.0
+2020,,12,Guerrero,1002000001,total_poblacion,3540685.0
+2015,,12,Guerrero,1002000001,total_poblacion,3542204.0
+2010,,12,Guerrero,1002000001,total_poblacion,3388768.0
+2005,,12,Guerrero,1002000001,total_poblacion,3115202.0
+2025,,12,Guerrero,1002000002,poblacion_total_hombres,1610730.0
+2020,,12,Guerrero,1002000002,poblacion_total_hombres,1700612.0
+2010,,12,Guerrero,1002000002,poblacion_total_hombres,1645561.0
+2005,,12,Guerrero,1002000002,poblacion_total_hombres,1499453.0
+2000,,12,Guerrero,1002000002,poblacion_total_hombres,1491287.0
+2025,,12,Guerrero,1002000003,poblacion_total_mujeres,1793674.0
+2020,,12,Guerrero,1002000003,poblacion_total_mujeres,1840073.0
+2010,,12,Guerrero,1002000003,poblacion_total_mujeres,1743207.0
+2005,,12,Guerrero,1002000003,poblacion_total_mujeres,1615749.0
+2000,,12,Guerrero,1002000003,poblacion_total_mujeres,1588362.0
+2024,,12,Guerrero,8999998738,poblacion_ingresoinf_linea_pobreza,2190.056
+2022,,12,Guerrero,8999998738,poblacion_ingresoinf_linea_pobreza,2294.583
+2020,,12,Guerrero,8999998738,poblacion_ingresoinf_linea_pobreza,2505.864
+2018,,12,Guerrero,8999998738,poblacion_ingresoinf_linea_pobreza,2519.799
+2016,,12,Guerrero,8999998738,poblacion_ingresoinf_linea_pobreza,2434.634
+2024,,12,Guerrero,8999998744,tt_personas_sin_servicios_salud,1400.524
+2022,,12,Guerrero,8999998744,tt_personas_sin_servicios_salud,1899.095
+2020,,12,Guerrero,8999998744,tt_personas_sin_servicios_salud,1191.391
+2018,,12,Guerrero,8999998744,tt_personas_sin_servicios_salud,482.738
+2016,,12,Guerrero,8999998744,tt_personas_sin_servicios_salud,462.16
+2024,,12,Guerrero,8999998746,tt_personas_tres_carencias_social,1707.721
+2022,,12,Guerrero,8999998746,tt_personas_tres_carencias_social,1989.525
+2020,,12,Guerrero,8999998746,tt_personas_tres_carencias_social,1846.396
+2018,,12,Guerrero,8999998746,tt_personas_tres_carencias_social,1712.234
+2016,,12,Guerrero,8999998746,tt_personas_tres_carencias_social,1521.811
+2024,,12,Guerrero,8999998747,tt_personas_una_carencias_social,3109.769
+2022,,12,Guerrero,8999998747,tt_personas_una_carencias_social,3117.087
+2020,,12,Guerrero,8999998747,tt_personas_una_carencias_social,3134.235
+2018,,12,Guerrero,8999998747,tt_personas_una_carencias_social,3085.849
+2016,,12,Guerrero,8999998747,tt_personas_una_carencias_social,3034.467
+2024,,12,Guerrero,8999998740,tt_personas_carencia_alimenticia,1006.285
+2022,,12,Guerrero,8999998740,tt_personas_carencia_alimenticia,1133.715
+2020,,12,Guerrero,8999998740,tt_personas_carencia_alimenticia,1282.988
+2018,,12,Guerrero,8999998740,tt_personas_carencia_alimenticia,1362.566
+2016,,12,Guerrero,8999998740,tt_personas_carencia_alimenticia,1053.835
+2024,,12,Guerrero,8999998742,tt_personas_carencia_vivienda,940.973
+2022,,12,Guerrero,8999998742,tt_personas_carencia_vivienda,969.842
+2020,,12,Guerrero,8999998742,tt_personas_carencia_vivienda,923.255
+2018,,12,Guerrero,8999998742,tt_personas_carencia_vivienda,1009.935
+2016,,12,Guerrero,8999998742,tt_personas_carencia_vivienda,1097.977
+2024,,12,Guerrero,8999998750,poblacion_vulnerable_por_cs,1017.144
+2022,,12,Guerrero,8999998750,poblacion_vulnerable_por_cs,943.773
+2020,,12,Guerrero,8999998750,poblacion_vulnerable_por_cs,771.047
+2018,,12,Guerrero,8999998750,poblacion_vulnerable_por_cs,707.348
+2016,,12,Guerrero,8999998750,poblacion_vulnerable_por_cs,716.118
+2024,,12,Guerrero,8999998751,poblacion_situacion_pobreza,2092.625
+2022,,12,Guerrero,8999998751,poblacion_situacion_pobreza,2173.314
+2020,,12,Guerrero,8999998751,poblacion_situacion_pobreza,2363.188
+2018,,12,Guerrero,8999998751,poblacion_situacion_pobreza,2378.501
+2016,,12,Guerrero,8999998751,poblacion_situacion_pobreza,2318.349
+2024,,12,Guerrero,8999998752,poblacion_sit_pobreza_extre,768.998
+2022,,12,Guerrero,8999998752,poblacion_sit_pobreza_extre,800.48
+2020,,12,Guerrero,8999998752,poblacion_sit_pobreza_extre,907.629
+2018,,12,Guerrero,8999998752,poblacion_sit_pobreza_extre,943.391
+2016,,12,Guerrero,8999998752,poblacion_sit_pobreza_extre,805.534
+2026,3,12,Guerrero,6200093709,poblacion_ocupada_sect_informal,661781.0
+2025,4,12,Guerrero,6200093709,poblacion_ocupada_sect_informal,634506.0
+2024,4,12,Guerrero,6200093709,poblacion_ocupada_sect_informal,558617.0
+2023,4,12,Guerrero,6200093709,poblacion_ocupada_sect_informal,631313.0
+2022,4,12,Guerrero,6200093709,poblacion_ocupada_sect_informal,512654.0
+2026,3,12,Guerrero,6200093715,mujeres_ocupadas_sect_informal,332311.0
+2025,4,12,Guerrero,6200093715,mujeres_ocupadas_sect_informal,303308.0
+2024,4,12,Guerrero,6200093715,mujeres_ocupadas_sect_informal,285559.0
+2023,4,12,Guerrero,6200093715,mujeres_ocupadas_sect_informal,346723.0
+2022,4,12,Guerrero,6200093715,mujeres_ocupadas_sect_informal,275035.0
+2026,3,12,Guerrero,6200093716,hombres_ocupados_sect_informal,329470.0
+2025,4,12,Guerrero,6200093716,hombres_ocupados_sect_informal,331198.0
+2024,4,12,Guerrero,6200093716,hombres_ocupados_sect_informal,273058.0
+2023,4,12,Guerrero,6200093716,hombres_ocupados_sect_informal,284590.0
+2022,4,12,Guerrero,6200093716,hombres_ocupados_sect_informal,237619.0
+2026,3,12,Guerrero,6200093960,poblacion_econom_activa,1617998.0
+2025,4,12,Guerrero,6200093960,poblacion_econom_activa,1600634.0
+2024,4,12,Guerrero,6200093960,poblacion_econom_activa,1585781.0
+2023,4,12,Guerrero,6200093960,poblacion_econom_activa,1657048.0
+2022,4,12,Guerrero,6200093960,poblacion_econom_activa,1599844.0
+2026,3,12,Guerrero,6200032077,poblacion_econom_no_activa,1027555.0
+2025,4,12,Guerrero,6200032077,poblacion_econom_no_activa,1078337.0
+2024,4,12,Guerrero,6200032077,poblacion_econom_no_activa,1045002.0
+2023,4,12,Guerrero,6200032077,poblacion_econom_no_activa,981634.0
+2022,4,12,Guerrero,6200032077,poblacion_econom_no_activa,986474.0
+2025,,13,Hidalgo,1002000001,total_poblacion,3245595.0
+2020,,13,Hidalgo,1002000001,total_poblacion,3082841.0
+2015,,13,Hidalgo,1002000001,total_poblacion,2862970.0
+2010,,13,Hidalgo,1002000001,total_poblacion,2665018.0
+2005,,13,Hidalgo,1002000001,total_poblacion,2345514.0
+2025,,13,Hidalgo,1002000002,poblacion_total_hombres,1525006.0
+2020,,13,Hidalgo,1002000002,poblacion_total_hombres,1481379.0
+2010,,13,Hidalgo,1002000002,poblacion_total_hombres,1285222.0
+2005,,13,Hidalgo,1002000002,poblacion_total_hombres,1125188.0
+2000,,13,Hidalgo,1002000002,poblacion_total_hombres,1081993.0
+2025,,13,Hidalgo,1002000003,poblacion_total_mujeres,1712521.0
+2020,,13,Hidalgo,1002000003,poblacion_total_mujeres,1601462.0
+2010,,13,Hidalgo,1002000003,poblacion_total_mujeres,1379796.0
+2005,,13,Hidalgo,1002000003,poblacion_total_mujeres,1220326.0
+2000,,13,Hidalgo,1002000003,poblacion_total_mujeres,1153598.0
+2024,,13,Hidalgo,8999998738,poblacion_ingresoinf_linea_pobreza,1328.548
+2022,,13,Hidalgo,8999998738,poblacion_ingresoinf_linea_pobreza,1454.659
+2020,,13,Hidalgo,8999998738,poblacion_ingresoinf_linea_pobreza,1770.489
+2018,,13,Hidalgo,8999998738,poblacion_ingresoinf_linea_pobreza,1679.244
+2016,,13,Hidalgo,8999998738,poblacion_ingresoinf_linea_pobreza,1839.691
+2024,,13,Hidalgo,8999998744,tt_personas_sin_servicios_salud,1405.906
+2022,,13,Hidalgo,8999998744,tt_personas_sin_servicios_salud,1591.495
+2020,,13,Hidalgo,8999998744,tt_personas_sin_servicios_salud,833.295
+2018,,13,Hidalgo,8999998744,tt_personas_sin_servicios_salud,439.105
+2016,,13,Hidalgo,8999998744,tt_personas_sin_servicios_salud,424.588
+2024,,13,Hidalgo,8999998746,tt_personas_tres_carencias_social,822.329
+2022,,13,Hidalgo,8999998746,tt_personas_tres_carencias_social,963.755
+2020,,13,Hidalgo,8999998746,tt_personas_tres_carencias_social,793.312
+2018,,13,Hidalgo,8999998746,tt_personas_tres_carencias_social,722.676
+2016,,13,Hidalgo,8999998746,tt_personas_tres_carencias_social,762.096
+2024,,13,Hidalgo,8999998747,tt_personas_una_carencias_social,2336.49
+2022,,13,Hidalgo,8999998747,tt_personas_una_carencias_social,2461.692
+2020,,13,Hidalgo,8999998747,tt_personas_una_carencias_social,2401.151
+2018,,13,Hidalgo,8999998747,tt_personas_una_carencias_social,2472.18
+2016,,13,Hidalgo,8999998747,tt_personas_una_carencias_social,2381.185
+2024,,13,Hidalgo,8999998740,tt_personas_carencia_alimenticia,529.663
+2022,,13,Hidalgo,8999998740,tt_personas_carencia_alimenticia,602.049
+2020,,13,Hidalgo,8999998740,tt_personas_carencia_alimenticia,882.203
+2018,,13,Hidalgo,8999998740,tt_personas_carencia_alimenticia,830.739
+2016,,13,Hidalgo,8999998740,tt_personas_carencia_alimenticia,813.709
+2024,,13,Hidalgo,8999998742,tt_personas_carencia_vivienda,201.449
+2022,,13,Hidalgo,8999998742,tt_personas_carencia_vivienda,202.923
+2020,,13,Hidalgo,8999998742,tt_personas_carencia_vivienda,243.988
+2018,,13,Hidalgo,8999998742,tt_personas_carencia_vivienda,296.832
+2016,,13,Hidalgo,8999998742,tt_personas_carencia_vivienda,330.198
+2024,,13,Hidalgo,8999998750,poblacion_vulnerable_por_cs,1195.999
+2022,,13,Hidalgo,8999998750,poblacion_vulnerable_por_cs,1167.275
+2020,,13,Hidalgo,8999998750,poblacion_vulnerable_por_cs,830.553
+2018,,13,Hidalgo,8999998750,poblacion_vulnerable_por_cs,954.936
+2016,,13,Hidalgo,8999998750,poblacion_vulnerable_por_cs,707.187
+2024,,13,Hidalgo,8999998751,poblacion_situacion_pobreza,1140.491
+2022,,13,Hidalgo,8999998751,poblacion_situacion_pobreza,1294.417
+2020,,13,Hidalgo,8999998751,poblacion_situacion_pobreza,1570.598
+2018,,13,Hidalgo,8999998751,poblacion_situacion_pobreza,1517.244
+2016,,13,Hidalgo,8999998751,poblacion_situacion_pobreza,1673.998
+2024,,13,Hidalgo,8999998752,poblacion_sit_pobreza_extre,182.586
+2022,,13,Hidalgo,8999998752,poblacion_sit_pobreza_extre,214.018
+2020,,13,Hidalgo,8999998752,poblacion_sit_pobreza_extre,251.994
+2018,,13,Hidalgo,8999998752,poblacion_sit_pobreza_extre,213.859
+2016,,13,Hidalgo,8999998752,poblacion_sit_pobreza_extre,279.836
+2026,3,13,Hidalgo,6200093709,poblacion_ocupada_sect_informal,606723.0
+2025,4,13,Hidalgo,6200093709,poblacion_ocupada_sect_informal,564203.0
+2024,4,13,Hidalgo,6200093709,poblacion_ocupada_sect_informal,522932.0
+2023,4,13,Hidalgo,6200093709,poblacion_ocupada_sect_informal,539644.0
+2022,4,13,Hidalgo,6200093709,poblacion_ocupada_sect_informal,549305.0
+2026,3,13,Hidalgo,6200093715,mujeres_ocupadas_sect_informal,285526.0
+2025,4,13,Hidalgo,6200093715,mujeres_ocupadas_sect_informal,264212.0
+2024,4,13,Hidalgo,6200093715,mujeres_ocupadas_sect_informal,244854.0
+2023,4,13,Hidalgo,6200093715,mujeres_ocupadas_sect_informal,244299.0
+2022,4,13,Hidalgo,6200093715,mujeres_ocupadas_sect_informal,267500.0
+2026,3,13,Hidalgo,6200093716,hombres_ocupados_sect_informal,321197.0
+2025,4,13,Hidalgo,6200093716,hombres_ocupados_sect_informal,299991.0
+2024,4,13,Hidalgo,6200093716,hombres_ocupados_sect_informal,278078.0
+2023,4,13,Hidalgo,6200093716,hombres_ocupados_sect_informal,295345.0
+2022,4,13,Hidalgo,6200093716,hombres_ocupados_sect_informal,281805.0
+2026,3,13,Hidalgo,6200093960,poblacion_econom_activa,1565391.0
+2025,4,13,Hidalgo,6200093960,poblacion_econom_activa,1509056.0
+2024,4,13,Hidalgo,6200093960,poblacion_econom_activa,1494670.0
+2023,4,13,Hidalgo,6200093960,poblacion_econom_activa,1467736.0
+2022,4,13,Hidalgo,6200093960,poblacion_econom_activa,1483290.0
+2026,3,13,Hidalgo,6200032077,poblacion_econom_no_activa,1046783.0
+2025,4,13,Hidalgo,6200032077,poblacion_econom_no_activa,1018215.0
+2024,4,13,Hidalgo,6200032077,poblacion_econom_no_activa,1008909.0
+2023,4,13,Hidalgo,6200032077,poblacion_econom_no_activa,1047480.0
+2022,4,13,Hidalgo,6200032077,poblacion_econom_no_activa,1019242.0
+2025,,14,Jalisco,1002000001,total_poblacion,8679851.0
+2020,,14,Jalisco,1002000001,total_poblacion,8348151.0
+2015,,14,Jalisco,1002000001,total_poblacion,7880539.0
+2010,,14,Jalisco,1002000001,total_poblacion,7350682.0
+2005,,14,Jalisco,1002000001,total_poblacion,6752113.0
+2025,,14,Jalisco,1002000002,poblacion_total_hombres,4189763.0
+2020,,14,Jalisco,1002000002,poblacion_total_hombres,4098455.0
+2010,,14,Jalisco,1002000002,poblacion_total_hombres,3600641.0
+2005,,14,Jalisco,1002000002,poblacion_total_hombres,3278822.0
+2000,,14,Jalisco,1002000002,poblacion_total_hombres,3070241.0
+2025,,14,Jalisco,1002000003,poblacion_total_mujeres,4443998.0
+2020,,14,Jalisco,1002000003,poblacion_total_mujeres,4249696.0
+2010,,14,Jalisco,1002000003,poblacion_total_mujeres,3750041.0
+2005,,14,Jalisco,1002000003,poblacion_total_mujeres,3473291.0
+2000,,14,Jalisco,1002000003,poblacion_total_mujeres,3251761.0
+2024,,14,Jalisco,8999998738,poblacion_ingresoinf_linea_pobreza,2100.884
+2022,,14,Jalisco,8999998738,poblacion_ingresoinf_linea_pobreza,2478.57
+2020,,14,Jalisco,8999998738,poblacion_ingresoinf_linea_pobreza,3451.021
+2018,,14,Jalisco,8999998738,poblacion_ingresoinf_linea_pobreza,2967.401
+2016,,14,Jalisco,8999998738,poblacion_ingresoinf_linea_pobreza,3060.522
+2024,,14,Jalisco,8999998744,tt_personas_sin_servicios_salud,2797.007
+2022,,14,Jalisco,8999998744,tt_personas_sin_servicios_salud,3156.568
+2020,,14,Jalisco,8999998744,tt_personas_sin_servicios_salud,2689.828
+2018,,14,Jalisco,8999998744,tt_personas_sin_servicios_salud,1590.993
+2016,,14,Jalisco,8999998744,tt_personas_sin_servicios_salud,1400.241
+2024,,14,Jalisco,8999998746,tt_personas_tres_carencias_social,1058.684
+2022,,14,Jalisco,8999998746,tt_personas_tres_carencias_social,1381.234
+2020,,14,Jalisco,8999998746,tt_personas_tres_carencias_social,1311.947
+2018,,14,Jalisco,8999998746,tt_personas_tres_carencias_social,1062.537
+2016,,14,Jalisco,8999998746,tt_personas_tres_carencias_social,842.943
+2024,,14,Jalisco,8999998747,tt_personas_una_carencias_social,4749.439
+2022,,14,Jalisco,8999998747,tt_personas_una_carencias_social,5069.792
+2020,,14,Jalisco,8999998747,tt_personas_una_carencias_social,5010.007
+2018,,14,Jalisco,8999998747,tt_personas_una_carencias_social,5079.461
+2016,,14,Jalisco,8999998747,tt_personas_una_carencias_social,4944.637
+2024,,14,Jalisco,8999998740,tt_personas_carencia_alimenticia,695.527
+2022,,14,Jalisco,8999998740,tt_personas_carencia_alimenticia,1176.459
+2020,,14,Jalisco,8999998740,tt_personas_carencia_alimenticia,1242.431
+2018,,14,Jalisco,8999998740,tt_personas_carencia_alimenticia,1307.61
+2016,,14,Jalisco,8999998740,tt_personas_carencia_alimenticia,1270.534
+2024,,14,Jalisco,8999998742,tt_personas_carencia_vivienda,275.879
+2022,,14,Jalisco,8999998742,tt_personas_carencia_vivienda,446.994
+2020,,14,Jalisco,8999998742,tt_personas_carencia_vivienda,527.891
+2018,,14,Jalisco,8999998742,tt_personas_carencia_vivienda,581.821
+2016,,14,Jalisco,8999998742,tt_personas_carencia_vivienda,482.56
+2024,,14,Jalisco,8999998750,poblacion_vulnerable_por_cs,3123.022
+2022,,14,Jalisco,8999998750,poblacion_vulnerable_por_cs,3213.448
+2020,,14,Jalisco,8999998750,poblacion_vulnerable_por_cs,2376.58
+2018,,14,Jalisco,8999998750,poblacion_vulnerable_por_cs,2793.694
+2016,,14,Jalisco,8999998750,poblacion_vulnerable_por_cs,2518.187
+2024,,14,Jalisco,8999998751,poblacion_situacion_pobreza,1626.417
+2022,,14,Jalisco,8999998751,poblacion_situacion_pobreza,1856.344
+2020,,14,Jalisco,8999998751,poblacion_situacion_pobreza,2633.427
+2018,,14,Jalisco,8999998751,poblacion_situacion_pobreza,2285.767
+2016,,14,Jalisco,8999998751,poblacion_situacion_pobreza,2426.45
+2024,,14,Jalisco,8999998752,poblacion_sit_pobreza_extre,114.163
+2022,,14,Jalisco,8999998752,poblacion_sit_pobreza_extre,180.544
+2020,,14,Jalisco,8999998752,poblacion_sit_pobreza_extre,251.831
+2018,,14,Jalisco,8999998752,poblacion_sit_pobreza_extre,189.086
+2016,,14,Jalisco,8999998752,poblacion_sit_pobreza_extre,117.324
+2026,3,14,Jalisco,6200093709,poblacion_ocupada_sect_informal,965943.0
+2025,4,14,Jalisco,6200093709,poblacion_ocupada_sect_informal,1002392.0
+2024,4,14,Jalisco,6200093709,poblacion_ocupada_sect_informal,921209.0
+2023,4,14,Jalisco,6200093709,poblacion_ocupada_sect_informal,931371.0
+2022,4,14,Jalisco,6200093709,poblacion_ocupada_sect_informal,954736.0
+2026,3,14,Jalisco,6200093715,mujeres_ocupadas_sect_informal,367966.0
+2025,4,14,Jalisco,6200093715,mujeres_ocupadas_sect_informal,396638.0
+2024,4,14,Jalisco,6200093715,mujeres_ocupadas_sect_informal,346993.0
+2023,4,14,Jalisco,6200093715,mujeres_ocupadas_sect_informal,362055.0
+2022,4,14,Jalisco,6200093715,mujeres_ocupadas_sect_informal,385132.0
+2026,3,14,Jalisco,6200093716,hombres_ocupados_sect_informal,597977.0
+2025,4,14,Jalisco,6200093716,hombres_ocupados_sect_informal,605754.0
+2024,4,14,Jalisco,6200093716,hombres_ocupados_sect_informal,574216.0
+2023,4,14,Jalisco,6200093716,hombres_ocupados_sect_informal,569316.0
+2022,4,14,Jalisco,6200093716,hombres_ocupados_sect_informal,569604.0
+2026,3,14,Jalisco,6200093960,poblacion_econom_activa,3833791.0
+2025,4,14,Jalisco,6200093960,poblacion_econom_activa,4034012.0
+2024,4,14,Jalisco,6200093960,poblacion_econom_activa,3979581.0
+2023,4,14,Jalisco,6200093960,poblacion_econom_activa,4098344.0
+2022,4,14,Jalisco,6200093960,poblacion_econom_activa,4164627.0
+2026,3,14,Jalisco,6200032077,poblacion_econom_no_activa,3127496.0
+2025,4,14,Jalisco,6200032077,poblacion_econom_no_activa,2921949.0
+2024,4,14,Jalisco,6200032077,poblacion_econom_no_activa,2817871.0
+2023,4,14,Jalisco,6200032077,poblacion_econom_no_activa,2653783.0
+2022,4,14,Jalisco,6200032077,poblacion_econom_no_activa,2477564.0
+2025,,15,Estado de México,1002000001,total_poblacion,17612480.0
+2020,,15,Estado de México,1002000001,total_poblacion,16992418.0
+2015,,15,Estado de México,1002000001,total_poblacion,16225409.0
+2010,,15,Estado de México,1002000001,total_poblacion,15175862.0
+2005,,15,Estado de México,1002000001,total_poblacion,14007495.0
+2025,,15,Estado de México,1002000002,poblacion_total_hombres,8417585.0
+2020,,15,Estado de México,1002000002,poblacion_total_hombres,8251295.0
+2010,,15,Estado de México,1002000002,poblacion_total_hombres,7396986.0
+2005,,15,Estado de México,1002000002,poblacion_total_hombres,6832822.0
+2000,,15,Estado de México,1002000002,poblacion_total_hombres,6407213.0
+2025,,15,Estado de México,1002000003,poblacion_total_mujeres,9144212.0
+2020,,15,Estado de México,1002000003,poblacion_total_mujeres,8741123.0
+2010,,15,Estado de México,1002000003,poblacion_total_mujeres,7778876.0
+2005,,15,Estado de México,1002000003,poblacion_total_mujeres,7174673.0
+2000,,15,Estado de México,1002000003,poblacion_total_mujeres,6689473.0
+2024,,15,Estado de México,8999998738,poblacion_ingresoinf_linea_pobreza,6784.259
+2022,,15,Estado de México,8999998738,poblacion_ingresoinf_linea_pobreza,9172.213
+2020,,15,Estado de México,8999998738,poblacion_ingresoinf_linea_pobreza,10357.257
+2018,,15,Estado de México,8999998738,poblacion_ingresoinf_linea_pobreza,8652.238
+2016,,15,Estado de México,8999998738,poblacion_ingresoinf_linea_pobreza,9350.188
+2024,,15,Estado de México,8999998744,tt_personas_sin_servicios_salud,7132.835
+2022,,15,Estado de México,8999998744,tt_personas_sin_servicios_salud,7648.78
+2020,,15,Estado de México,8999998744,tt_personas_sin_servicios_salud,5845.005
+2018,,15,Estado de México,8999998744,tt_personas_sin_servicios_salud,3327.212
+2016,,15,Estado de México,8999998744,tt_personas_sin_servicios_salud,2560.758
+2024,,15,Estado de México,8999998746,tt_personas_tres_carencias_social,3211.5
+2022,,15,Estado de México,8999998746,tt_personas_tres_carencias_social,3931.586
+2020,,15,Estado de México,8999998746,tt_personas_tres_carencias_social,3474.781
+2018,,15,Estado de México,8999998746,tt_personas_tres_carencias_social,2845.144
+2016,,15,Estado de México,8999998746,tt_personas_tres_carencias_social,2743.797
+2024,,15,Estado de México,8999998747,tt_personas_una_carencias_social,11058.089
+2022,,15,Estado de México,8999998747,tt_personas_una_carencias_social,11489.432
+2020,,15,Estado de México,8999998747,tt_personas_una_carencias_social,11432.545
+2018,,15,Estado de México,8999998747,tt_personas_una_carencias_social,11460.795
+2016,,15,Estado de México,8999998747,tt_personas_una_carencias_social,11134.825
+2024,,15,Estado de México,8999998740,tt_personas_carencia_alimenticia,2589.215
+2022,,15,Estado de México,8999998740,tt_personas_carencia_alimenticia,3514.208
+2020,,15,Estado de México,8999998740,tt_personas_carencia_alimenticia,4131.151
+2018,,15,Estado de México,8999998740,tt_personas_carencia_alimenticia,3943.486
+2016,,15,Estado de México,8999998740,tt_personas_carencia_alimenticia,3989.607
+2024,,15,Estado de México,8999998742,tt_personas_carencia_vivienda,993.15
+2022,,15,Estado de México,8999998742,tt_personas_carencia_vivienda,1146.431
+2020,,15,Estado de México,8999998742,tt_personas_carencia_vivienda,1227.474
+2018,,15,Estado de México,8999998742,tt_personas_carencia_vivienda,1625.124
+2016,,15,Estado de México,8999998742,tt_personas_carencia_vivienda,2086.294
+2024,,15,Estado de México,8999998750,poblacion_vulnerable_por_cs,5527.693
+2022,,15,Estado de México,8999998750,poblacion_vulnerable_por_cs,4062.185
+2020,,15,Estado de México,8999998750,poblacion_vulnerable_por_cs,3090.045
+2018,,15,Estado de México,8999998750,poblacion_vulnerable_por_cs,4424.506
+2016,,15,Estado de México,8999998750,poblacion_vulnerable_por_cs,3439.049
+2024,,15,Estado de México,8999998751,poblacion_situacion_pobreza,5530.396
+2022,,15,Estado de México,8999998751,poblacion_situacion_pobreza,7427.247
+2020,,15,Estado de México,8999998751,poblacion_situacion_pobreza,8342.5
+2018,,15,Estado de México,8999998751,poblacion_situacion_pobreza,7036.289
+2016,,15,Estado de México,8999998751,poblacion_situacion_pobreza,7695.776
+2024,,15,Estado de México,8999998752,poblacion_sit_pobreza_extre,657.137
+2022,,15,Estado de México,8999998752,poblacion_sit_pobreza_extre,1032.442
+2020,,15,Estado de México,8999998752,poblacion_sit_pobreza_extre,1401.911
+2018,,15,Estado de México,8999998752,poblacion_sit_pobreza_extre,783.566
+2016,,15,Estado de México,8999998752,poblacion_sit_pobreza_extre,936.53
+2026,3,15,Estado de México,6200093709,poblacion_ocupada_sect_informal,3093378.0
+2025,4,15,Estado de México,6200093709,poblacion_ocupada_sect_informal,2906929.0
+2024,4,15,Estado de México,6200093709,poblacion_ocupada_sect_informal,2833864.0
+2023,4,15,Estado de México,6200093709,poblacion_ocupada_sect_informal,2750263.0
+2022,4,15,Estado de México,6200093709,poblacion_ocupada_sect_informal,2929167.0
+2026,3,15,Estado de México,6200093715,mujeres_ocupadas_sect_informal,1169926.0
+2025,4,15,Estado de México,6200093715,mujeres_ocupadas_sect_informal,1113840.0
+2024,4,15,Estado de México,6200093715,mujeres_ocupadas_sect_informal,1057827.0
+2023,4,15,Estado de México,6200093715,mujeres_ocupadas_sect_informal,1060531.0
+2022,4,15,Estado de México,6200093715,mujeres_ocupadas_sect_informal,1146239.0
+2026,3,15,Estado de México,6200093716,hombres_ocupados_sect_informal,1923452.0
+2025,4,15,Estado de México,6200093716,hombres_ocupados_sect_informal,1793089.0
+2024,4,15,Estado de México,6200093716,hombres_ocupados_sect_informal,1776037.0
+2023,4,15,Estado de México,6200093716,hombres_ocupados_sect_informal,1689732.0
+2022,4,15,Estado de México,6200093716,hombres_ocupados_sect_informal,1782928.0
+2026,3,15,Estado de México,6200093960,poblacion_econom_activa,8379214.0
+2025,4,15,Estado de México,6200093960,poblacion_econom_activa,8333772.0
+2024,4,15,Estado de México,6200093960,poblacion_econom_activa,8385442.0
+2023,4,15,Estado de México,6200093960,poblacion_econom_activa,8490893.0
+2022,4,15,Estado de México,6200093960,poblacion_econom_activa,8217291.0
+2026,3,15,Estado de México,6200032077,poblacion_econom_no_activa,6241638.0
+2025,4,15,Estado de México,6200032077,poblacion_econom_no_activa,6205082.0
+2024,4,15,Estado de México,6200032077,poblacion_econom_no_activa,5860946.0
+2023,4,15,Estado de México,6200032077,poblacion_econom_no_activa,5567609.0
+2022,4,15,Estado de México,6200032077,poblacion_econom_no_activa,5525369.0
+2025,,16,Michoacán,1002000001,total_poblacion,4889574.0
+2020,,16,Michoacán,1002000001,total_poblacion,4748846.0
+2015,,16,Michoacán,1002000001,total_poblacion,4599104.0
+2010,,16,Michoacán,1002000001,total_poblacion,4351037.0
+2005,,16,Michoacán,1002000001,total_poblacion,3966073.0
+2025,,16,Michoacán,1002000002,poblacion_total_hombres,2320174.0
+2020,,16,Michoacán,1002000002,poblacion_total_hombres,2306341.0
+2010,,16,Michoacán,1002000002,poblacion_total_hombres,2102109.0
+2005,,16,Michoacán,1002000002,poblacion_total_hombres,1892377.0
+2000,,16,Michoacán,1002000002,poblacion_total_hombres,1911078.0
+2025,,16,Michoacán,1002000003,poblacion_total_mujeres,2548100.0
+2020,,16,Michoacán,1002000003,poblacion_total_mujeres,2442505.0
+2010,,16,Michoacán,1002000003,poblacion_total_mujeres,2248928.0
+2005,,16,Michoacán,1002000003,poblacion_total_mujeres,2073696.0
+2000,,16,Michoacán,1002000003,poblacion_total_mujeres,2074589.0
+2024,,16,Michoacán,8999998738,poblacion_ingresoinf_linea_pobreza,1898.389
+2022,,16,Michoacán,8999998738,poblacion_ingresoinf_linea_pobreza,2292.215
+2020,,16,Michoacán,8999998738,poblacion_ingresoinf_linea_pobreza,2389.514
+2018,,16,Michoacán,8999998738,poblacion_ingresoinf_linea_pobreza,2398.145
+2016,,16,Michoacán,8999998738,poblacion_ingresoinf_linea_pobreza,2651.457
+2024,,16,Michoacán,8999998744,tt_personas_sin_servicios_salud,2274.678
+2022,,16,Michoacán,8999998744,tt_personas_sin_servicios_salud,2531.416
+2020,,16,Michoacán,8999998744,tt_personas_sin_servicios_salud,1853.078
+2018,,16,Michoacán,8999998744,tt_personas_sin_servicios_salud,987.534
+2016,,16,Michoacán,8999998744,tt_personas_sin_servicios_salud,1021.567
+2024,,16,Michoacán,8999998746,tt_personas_tres_carencias_social,1487.208
+2022,,16,Michoacán,8999998746,tt_personas_tres_carencias_social,1758.451
+2020,,16,Michoacán,8999998746,tt_personas_tres_carencias_social,1458.675
+2018,,16,Michoacán,8999998746,tt_personas_tres_carencias_social,1140.949
+2016,,16,Michoacán,8999998746,tt_personas_tres_carencias_social,1378.003
+2024,,16,Michoacán,8999998747,tt_personas_una_carencias_social,3699.862
+2022,,16,Michoacán,8999998747,tt_personas_una_carencias_social,3859.132
+2020,,16,Michoacán,8999998747,tt_personas_una_carencias_social,3756.901
+2018,,16,Michoacán,8999998747,tt_personas_una_carencias_social,3687.652
+2016,,16,Michoacán,8999998747,tt_personas_una_carencias_social,3677.141
+2024,,16,Michoacán,8999998740,tt_personas_carencia_alimenticia,1008.621
+2022,,16,Michoacán,8999998740,tt_personas_carencia_alimenticia,1138.631
+2020,,16,Michoacán,8999998740,tt_personas_carencia_alimenticia,1118.592
+2018,,16,Michoacán,8999998740,tt_personas_carencia_alimenticia,1062.918
+2016,,16,Michoacán,8999998740,tt_personas_carencia_alimenticia,1245.557
+2024,,16,Michoacán,8999998742,tt_personas_carencia_vivienda,549.549
+2022,,16,Michoacán,8999998742,tt_personas_carencia_vivienda,509.837
+2020,,16,Michoacán,8999998742,tt_personas_carencia_vivienda,556.458
+2018,,16,Michoacán,8999998742,tt_personas_carencia_vivienda,591.131
+2016,,16,Michoacán,8999998742,tt_personas_carencia_vivienda,664.287
+2024,,16,Michoacán,8999998750,poblacion_vulnerable_por_cs,2005.807
+2022,,16,Michoacán,8999998750,poblacion_vulnerable_por_cs,1796.18
+2020,,16,Michoacán,8999998750,poblacion_vulnerable_por_cs,1623.18
+2018,,16,Michoacán,8999998750,poblacion_vulnerable_por_cs,1534.465
+2016,,16,Michoacán,8999998750,poblacion_vulnerable_por_cs,1247.989
+2024,,16,Michoacán,8999998751,poblacion_situacion_pobreza,1694.055
+2022,,16,Michoacán,8999998751,poblacion_situacion_pobreza,2062.952
+2020,,16,Michoacán,8999998751,poblacion_situacion_pobreza,2133.721
+2018,,16,Michoacán,8999998751,poblacion_situacion_pobreza,2153.187
+2016,,16,Michoacán,8999998751,poblacion_situacion_pobreza,2429.152
+2024,,16,Michoacán,8999998752,poblacion_sit_pobreza_extre,269.023
+2022,,16,Michoacán,8999998752,poblacion_sit_pobreza_extre,372.003
+2020,,16,Michoacán,8999998752,poblacion_sit_pobreza_extre,363.749
+2018,,16,Michoacán,8999998752,poblacion_sit_pobreza_extre,247.683
+2016,,16,Michoacán,8999998752,poblacion_sit_pobreza_extre,372.636
+2026,3,16,Michoacán,6200093709,poblacion_ocupada_sect_informal,781380.0
+2025,4,16,Michoacán,6200093709,poblacion_ocupada_sect_informal,745247.0
+2024,4,16,Michoacán,6200093709,poblacion_ocupada_sect_informal,808537.0
+2023,4,16,Michoacán,6200093709,poblacion_ocupada_sect_informal,672071.0
+2022,4,16,Michoacán,6200093709,poblacion_ocupada_sect_informal,720890.0
+2026,3,16,Michoacán,6200093715,mujeres_ocupadas_sect_informal,362421.0
+2025,4,16,Michoacán,6200093715,mujeres_ocupadas_sect_informal,339460.0
+2024,4,16,Michoacán,6200093715,mujeres_ocupadas_sect_informal,344076.0
+2023,4,16,Michoacán,6200093715,mujeres_ocupadas_sect_informal,291769.0
+2022,4,16,Michoacán,6200093715,mujeres_ocupadas_sect_informal,296574.0
+2026,3,16,Michoacán,6200093716,hombres_ocupados_sect_informal,418959.0
+2025,4,16,Michoacán,6200093716,hombres_ocupados_sect_informal,405787.0
+2024,4,16,Michoacán,6200093716,hombres_ocupados_sect_informal,464461.0
+2023,4,16,Michoacán,6200093716,hombres_ocupados_sect_informal,380302.0
+2022,4,16,Michoacán,6200093716,hombres_ocupados_sect_informal,424316.0
+2026,3,16,Michoacán,6200093960,poblacion_econom_activa,2253544.0
+2025,4,16,Michoacán,6200093960,poblacion_econom_activa,2259793.0
+2024,4,16,Michoacán,6200093960,poblacion_econom_activa,2251965.0
+2023,4,16,Michoacán,6200093960,poblacion_econom_activa,2273025.0
+2022,4,16,Michoacán,6200093960,poblacion_econom_activa,2246319.0
+2026,3,16,Michoacán,6200032077,poblacion_econom_no_activa,1545935.0
+2025,4,16,Michoacán,6200032077,poblacion_econom_no_activa,1493263.0
+2024,4,16,Michoacán,6200032077,poblacion_econom_no_activa,1489041.0
+2023,4,16,Michoacán,6200032077,poblacion_econom_no_activa,1457136.0
+2022,4,16,Michoacán,6200032077,poblacion_econom_no_activa,1405798.0
+2025,,17,Morelos,1002000001,total_poblacion,1997217.0
+2020,,17,Morelos,1002000001,total_poblacion,1971520.0
+2015,,17,Morelos,1002000001,total_poblacion,1912211.0
+2010,,17,Morelos,1002000001,total_poblacion,1777227.0
+2005,,17,Morelos,1002000001,total_poblacion,1612899.0
+2025,,17,Morelos,1002000002,poblacion_total_hombres,945424.0
+2020,,17,Morelos,1002000002,poblacion_total_hombres,950847.0
+2010,,17,Morelos,1002000002,poblacion_total_hombres,858588.0
+2005,,17,Morelos,1002000002,poblacion_total_hombres,775311.0
+2000,,17,Morelos,1002000002,poblacion_total_hombres,750799.0
+2025,,17,Morelos,1002000003,poblacion_total_mujeres,1041823.0
+2020,,17,Morelos,1002000003,poblacion_total_mujeres,1020673.0
+2010,,17,Morelos,1002000003,poblacion_total_mujeres,918639.0
+2005,,17,Morelos,1002000003,poblacion_total_mujeres,837588.0
+2000,,17,Morelos,1002000003,poblacion_total_mujeres,804497.0
+2024,,17,Morelos,8999998738,poblacion_ingresoinf_linea_pobreza,814.407
+2022,,17,Morelos,8999998738,poblacion_ingresoinf_linea_pobreza,960.208
+2020,,17,Morelos,8999998738,poblacion_ingresoinf_linea_pobreza,1186.581
+2018,,17,Morelos,8999998738,poblacion_ingresoinf_linea_pobreza,1068.468
+2016,,17,Morelos,8999998738,poblacion_ingresoinf_linea_pobreza,1029.693
+2024,,17,Morelos,8999998744,tt_personas_sin_servicios_salud,867.584
+2022,,17,Morelos,8999998744,tt_personas_sin_servicios_salud,933.485
+2020,,17,Morelos,8999998744,tt_personas_sin_servicios_salud,627.846
+2018,,17,Morelos,8999998744,tt_personas_sin_servicios_salud,330.022
+2016,,17,Morelos,8999998744,tt_personas_sin_servicios_salud,288.227
+2024,,17,Morelos,8999998746,tt_personas_tres_carencias_social,460.722
+2022,,17,Morelos,8999998746,tt_personas_tres_carencias_social,550.065
+2020,,17,Morelos,8999998746,tt_personas_tres_carencias_social,472.423
+2018,,17,Morelos,8999998746,tt_personas_tres_carencias_social,432.141
+2016,,17,Morelos,8999998746,tt_personas_tres_carencias_social,361.111
+2024,,17,Morelos,8999998747,tt_personas_una_carencias_social,1354.988
+2022,,17,Morelos,8999998747,tt_personas_una_carencias_social,1444.989
+2020,,17,Morelos,8999998747,tt_personas_una_carencias_social,1475.299
+2018,,17,Morelos,8999998747,tt_personas_una_carencias_social,1518.465
+2016,,17,Morelos,8999998747,tt_personas_una_carencias_social,1399.286
+2024,,17,Morelos,8999998740,tt_personas_carencia_alimenticia,332.37
+2022,,17,Morelos,8999998740,tt_personas_carencia_alimenticia,372.406
+2020,,17,Morelos,8999998740,tt_personas_carencia_alimenticia,481.429
+2018,,17,Morelos,8999998740,tt_personas_carencia_alimenticia,503.085
+2016,,17,Morelos,8999998740,tt_personas_carencia_alimenticia,413.125
+2024,,17,Morelos,8999998742,tt_personas_carencia_vivienda,158.013
+2022,,17,Morelos,8999998742,tt_personas_carencia_vivienda,200.837
+2020,,17,Morelos,8999998742,tt_personas_carencia_vivienda,178.963
+2018,,17,Morelos,8999998742,tt_personas_carencia_vivienda,221.703
+2016,,17,Morelos,8999998742,tt_personas_carencia_vivienda,209.12
+2024,,17,Morelos,8999998750,poblacion_vulnerable_por_cs,657.755
+2022,,17,Morelos,8999998750,poblacion_vulnerable_por_cs,619.863
+2020,,17,Morelos,8999998750,poblacion_vulnerable_por_cs,468.573
+2018,,17,Morelos,8999998750,poblacion_vulnerable_por_cs,565.608
+2016,,17,Morelos,8999998750,poblacion_vulnerable_por_cs,504.744
+2024,,17,Morelos,8999998751,poblacion_situacion_pobreza,697.233
+2022,,17,Morelos,8999998751,poblacion_situacion_pobreza,825.126
+2020,,17,Morelos,8999998751,poblacion_situacion_pobreza,1006.726
+2018,,17,Morelos,8999998751,poblacion_situacion_pobreza,952.857
+2016,,17,Morelos,8999998751,poblacion_situacion_pobreza,894.542
+2024,,17,Morelos,8999998752,poblacion_sit_pobreza_extre,96.401
+2022,,17,Morelos,8999998752,poblacion_sit_pobreza_extre,117.48
+2020,,17,Morelos,8999998752,poblacion_sit_pobreza_extre,166.814
+2018,,17,Morelos,8999998752,poblacion_sit_pobreza_extre,121.095
+2016,,17,Morelos,8999998752,poblacion_sit_pobreza_extre,97.678
+2026,3,17,Morelos,6200093709,poblacion_ocupada_sect_informal,305922.0
+2025,4,17,Morelos,6200093709,poblacion_ocupada_sect_informal,303681.0
+2024,4,17,Morelos,6200093709,poblacion_ocupada_sect_informal,292255.0
+2023,4,17,Morelos,6200093709,poblacion_ocupada_sect_informal,310932.0
+2022,4,17,Morelos,6200093709,poblacion_ocupada_sect_informal,278308.0
+2026,3,17,Morelos,6200093715,mujeres_ocupadas_sect_informal,118556.0
+2025,4,17,Morelos,6200093715,mujeres_ocupadas_sect_informal,120375.0
+2024,4,17,Morelos,6200093715,mujeres_ocupadas_sect_informal,112025.0
+2023,4,17,Morelos,6200093715,mujeres_ocupadas_sect_informal,126049.0
+2022,4,17,Morelos,6200093715,mujeres_ocupadas_sect_informal,109771.0
+2026,3,17,Morelos,6200093716,hombres_ocupados_sect_informal,187366.0
+2025,4,17,Morelos,6200093716,hombres_ocupados_sect_informal,183306.0
+2024,4,17,Morelos,6200093716,hombres_ocupados_sect_informal,180230.0
+2023,4,17,Morelos,6200093716,hombres_ocupados_sect_informal,184883.0
+2022,4,17,Morelos,6200093716,hombres_ocupados_sect_informal,168537.0
+2026,3,17,Morelos,6200093960,poblacion_econom_activa,923174.0
+2025,4,17,Morelos,6200093960,poblacion_econom_activa,922769.0
+2024,4,17,Morelos,6200093960,poblacion_econom_activa,878989.0
+2023,4,17,Morelos,6200093960,poblacion_econom_activa,910269.0
+2022,4,17,Morelos,6200093960,poblacion_econom_activa,883075.0
+2026,3,17,Morelos,6200032077,poblacion_econom_no_activa,706714.0
+2025,4,17,Morelos,6200032077,poblacion_econom_no_activa,691001.0
+2024,4,17,Morelos,6200032077,poblacion_econom_no_activa,692540.0
+2023,4,17,Morelos,6200032077,poblacion_econom_no_activa,665740.0
+2022,4,17,Morelos,6200032077,poblacion_econom_no_activa,671795.0
+2025,,18,Nayarit,1002000001,total_poblacion,1299075.0
+2020,,18,Nayarit,1002000001,total_poblacion,1235456.0
+2015,,18,Nayarit,1002000001,total_poblacion,1188671.0
+2010,,18,Nayarit,1002000001,total_poblacion,1084979.0
+2005,,18,Nayarit,1002000001,total_poblacion,949684.0
+2025,,18,Nayarit,1002000002,poblacion_total_hombres,630619.0
+2020,,18,Nayarit,1002000002,poblacion_total_hombres,612278.0
+2010,,18,Nayarit,1002000002,poblacion_total_hombres,541007.0
+2005,,18,Nayarit,1002000002,poblacion_total_hombres,469204.0
+2000,,18,Nayarit,1002000002,poblacion_total_hombres,456105.0
+2025,,18,Nayarit,1002000003,poblacion_total_mujeres,658699.0
+2020,,18,Nayarit,1002000003,poblacion_total_mujeres,623178.0
+2010,,18,Nayarit,1002000003,poblacion_total_mujeres,543972.0
+2005,,18,Nayarit,1002000003,poblacion_total_mujeres,480480.0
+2000,,18,Nayarit,1002000003,poblacion_total_mujeres,464080.0
+2024,,18,Nayarit,8999998738,poblacion_ingresoinf_linea_pobreza,349.795
+2022,,18,Nayarit,8999998738,poblacion_ingresoinf_linea_pobreza,445.546
+2020,,18,Nayarit,8999998738,poblacion_ingresoinf_linea_pobreza,464.001
+2018,,18,Nayarit,8999998738,poblacion_ingresoinf_linea_pobreza,509.351
+2016,,18,Nayarit,8999998738,poblacion_ingresoinf_linea_pobreza,526.007
+2024,,18,Nayarit,8999998744,tt_personas_sin_servicios_salud,319.359
+2022,,18,Nayarit,8999998744,tt_personas_sin_servicios_salud,430.173
+2020,,18,Nayarit,8999998744,tt_personas_sin_servicios_salud,306.261
+2018,,18,Nayarit,8999998744,tt_personas_sin_servicios_salud,166.86
+2016,,18,Nayarit,8999998744,tt_personas_sin_servicios_salud,177.733
+2024,,18,Nayarit,8999998746,tt_personas_tres_carencias_social,191.612
+2022,,18,Nayarit,8999998746,tt_personas_tres_carencias_social,279.07
+2020,,18,Nayarit,8999998746,tt_personas_tres_carencias_social,207.016
+2018,,18,Nayarit,8999998746,tt_personas_tres_carencias_social,214.28
+2016,,18,Nayarit,8999998746,tt_personas_tres_carencias_social,218.329
+2024,,18,Nayarit,8999998747,tt_personas_una_carencias_social,759.112
+2022,,18,Nayarit,8999998747,tt_personas_una_carencias_social,842.216
+2020,,18,Nayarit,8999998747,tt_personas_una_carencias_social,814.694
+2018,,18,Nayarit,8999998747,tt_personas_una_carencias_social,823.627
+2016,,18,Nayarit,8999998747,tt_personas_una_carencias_social,798.844
+2024,,18,Nayarit,8999998740,tt_personas_carencia_alimenticia,160.667
+2022,,18,Nayarit,8999998740,tt_personas_carencia_alimenticia,214.188
+2020,,18,Nayarit,8999998740,tt_personas_carencia_alimenticia,253.073
+2018,,18,Nayarit,8999998740,tt_personas_carencia_alimenticia,240.936
+2016,,18,Nayarit,8999998740,tt_personas_carencia_alimenticia,244.654
+2024,,18,Nayarit,8999998742,tt_personas_carencia_vivienda,95.898
+2022,,18,Nayarit,8999998742,tt_personas_carencia_vivienda,136.877
+2020,,18,Nayarit,8999998742,tt_personas_carencia_vivienda,88.703
+2018,,18,Nayarit,8999998742,tt_personas_carencia_vivienda,144.983
+2016,,18,Nayarit,8999998742,tt_personas_carencia_vivienda,114.172
+2024,,18,Nayarit,8999998750,poblacion_vulnerable_por_cs,467.035
+2022,,18,Nayarit,8999998750,poblacion_vulnerable_por_cs,472.305
+2020,,18,Nayarit,8999998750,poblacion_vulnerable_por_cs,438.122
+2018,,18,Nayarit,8999998750,poblacion_vulnerable_por_cs,387.112
+2016,,18,Nayarit,8999998750,poblacion_vulnerable_por_cs,348.805
+2024,,18,Nayarit,8999998751,poblacion_situacion_pobreza,292.077
+2022,,18,Nayarit,8999998751,poblacion_situacion_pobreza,369.911
+2020,,18,Nayarit,8999998751,poblacion_situacion_pobreza,376.572
+2018,,18,Nayarit,8999998751,poblacion_situacion_pobreza,436.515
+2016,,18,Nayarit,8999998751,poblacion_situacion_pobreza,450.039
+2024,,18,Nayarit,8999998752,poblacion_sit_pobreza_extre,46.196
+2022,,18,Nayarit,8999998752,poblacion_sit_pobreza_extre,81.132
+2020,,18,Nayarit,8999998752,poblacion_sit_pobreza_extre,46.998
+2018,,18,Nayarit,8999998752,poblacion_sit_pobreza_extre,68.142
+2016,,18,Nayarit,8999998752,poblacion_sit_pobreza_extre,91.541
+2026,3,18,Nayarit,6200093709,poblacion_ocupada_sect_informal,198940.0
+2025,4,18,Nayarit,6200093709,poblacion_ocupada_sect_informal,165403.0
+2024,4,18,Nayarit,6200093709,poblacion_ocupada_sect_informal,176179.0
+2023,4,18,Nayarit,6200093709,poblacion_ocupada_sect_informal,169478.0
+2022,4,18,Nayarit,6200093709,poblacion_ocupada_sect_informal,161259.0
+2026,3,18,Nayarit,6200093715,mujeres_ocupadas_sect_informal,101493.0
+2025,4,18,Nayarit,6200093715,mujeres_ocupadas_sect_informal,78463.0
+2024,4,18,Nayarit,6200093715,mujeres_ocupadas_sect_informal,85020.0
+2023,4,18,Nayarit,6200093715,mujeres_ocupadas_sect_informal,77453.0
+2022,4,18,Nayarit,6200093715,mujeres_ocupadas_sect_informal,77203.0
+2026,3,18,Nayarit,6200093716,hombres_ocupados_sect_informal,97447.0
+2025,4,18,Nayarit,6200093716,hombres_ocupados_sect_informal,86940.0
+2024,4,18,Nayarit,6200093716,hombres_ocupados_sect_informal,91159.0
+2023,4,18,Nayarit,6200093716,hombres_ocupados_sect_informal,92025.0
+2022,4,18,Nayarit,6200093716,hombres_ocupados_sect_informal,84056.0
+2026,3,18,Nayarit,6200093960,poblacion_econom_activa,691920.0
+2025,4,18,Nayarit,6200093960,poblacion_econom_activa,657208.0
+2024,4,18,Nayarit,6200093960,poblacion_econom_activa,634062.0
+2023,4,18,Nayarit,6200093960,poblacion_econom_activa,652611.0
+2022,4,18,Nayarit,6200093960,poblacion_econom_activa,622716.0
+2026,3,18,Nayarit,6200032077,poblacion_econom_no_activa,348995.0
+2025,4,18,Nayarit,6200032077,poblacion_econom_no_activa,325399.0
+2024,4,18,Nayarit,6200032077,poblacion_econom_no_activa,323817.0
+2023,4,18,Nayarit,6200032077,poblacion_econom_no_activa,331590.0
+2022,4,18,Nayarit,6200032077,poblacion_econom_no_activa,324478.0
+2025,,19,Nuevo León,1002000001,total_poblacion,6291899.0
+2020,,19,Nuevo León,1002000001,total_poblacion,5784442.0
+2015,,19,Nuevo León,1002000001,total_poblacion,5131938.0
+2010,,19,Nuevo León,1002000001,total_poblacion,4653458.0
+2005,,19,Nuevo León,1002000001,total_poblacion,4199292.0
+2025,,19,Nuevo León,1002000002,poblacion_total_hombres,3105994.0
+2020,,19,Nuevo León,1002000002,poblacion_total_hombres,2890950.0
+2010,,19,Nuevo León,1002000002,poblacion_total_hombres,2320185.0
+2005,,19,Nuevo León,1002000002,poblacion_total_hombres,2090673.0
+2000,,19,Nuevo León,1002000002,poblacion_total_hombres,1907939.0
+2025,,19,Nuevo León,1002000003,poblacion_total_mujeres,3168846.0
+2020,,19,Nuevo León,1002000003,poblacion_total_mujeres,2893492.0
+2010,,19,Nuevo León,1002000003,poblacion_total_mujeres,2333273.0
+2005,,19,Nuevo León,1002000003,poblacion_total_mujeres,2108619.0
+2000,,19,Nuevo León,1002000003,poblacion_total_mujeres,1926202.0
+2024,,19,Nuevo León,8999998738,poblacion_ingresoinf_linea_pobreza,1099.177
+2022,,19,Nuevo León,8999998738,poblacion_ingresoinf_linea_pobreza,1555.549
+2020,,19,Nuevo León,8999998738,poblacion_ingresoinf_linea_pobreza,2087.751
+2018,,19,Nuevo León,8999998738,poblacion_ingresoinf_linea_pobreza,1724.376
+2016,,19,Nuevo León,8999998738,poblacion_ingresoinf_linea_pobreza,1485.981
+2024,,19,Nuevo León,8999998744,tt_personas_sin_servicios_salud,969.787
+2022,,19,Nuevo León,8999998744,tt_personas_sin_servicios_salud,1383.243
+2020,,19,Nuevo León,8999998744,tt_personas_sin_servicios_salud,1260.647
+2018,,19,Nuevo León,8999998744,tt_personas_sin_servicios_salud,713.087
+2016,,19,Nuevo León,8999998744,tt_personas_sin_servicios_salud,705.722
+2024,,19,Nuevo León,8999998746,tt_personas_tres_carencias_social,397.055
+2022,,19,Nuevo León,8999998746,tt_personas_tres_carencias_social,534.277
+2020,,19,Nuevo León,8999998746,tt_personas_tres_carencias_social,542.477
+2018,,19,Nuevo León,8999998746,tt_personas_tres_carencias_social,311.024
+2016,,19,Nuevo León,8999998746,tt_personas_tres_carencias_social,393.688
+2024,,19,Nuevo León,8999998747,tt_personas_una_carencias_social,2401.613
+2022,,19,Nuevo León,8999998747,tt_personas_una_carencias_social,2694.456
+2020,,19,Nuevo León,8999998747,tt_personas_una_carencias_social,2858.221
+2018,,19,Nuevo León,8999998747,tt_personas_una_carencias_social,2461.238
+2016,,19,Nuevo León,8999998747,tt_personas_una_carencias_social,2483.291
+2024,,19,Nuevo León,8999998740,tt_personas_carencia_alimenticia,568.263
+2022,,19,Nuevo León,8999998740,tt_personas_carencia_alimenticia,708.734
+2020,,19,Nuevo León,8999998740,tt_personas_carencia_alimenticia,861.878
+2018,,19,Nuevo León,8999998740,tt_personas_carencia_alimenticia,687.633
+2016,,19,Nuevo León,8999998740,tt_personas_carencia_alimenticia,779.362
+2024,,19,Nuevo León,8999998742,tt_personas_carencia_vivienda,158.392
+2022,,19,Nuevo León,8999998742,tt_personas_carencia_vivienda,191.707
+2020,,19,Nuevo León,8999998742,tt_personas_carencia_vivienda,229.071
+2018,,19,Nuevo León,8999998742,tt_personas_carencia_vivienda,168.23
+2016,,19,Nuevo León,8999998742,tt_personas_carencia_vivienda,264.019
+2024,,19,Nuevo León,8999998750,poblacion_vulnerable_por_cs,1753.156
+2022,,19,Nuevo León,8999998750,poblacion_vulnerable_por_cs,1722.75
+2020,,19,Nuevo León,8999998750,poblacion_vulnerable_por_cs,1433.255
+2018,,19,Nuevo León,8999998750,poblacion_vulnerable_por_cs,1394.719
+2016,,19,Nuevo León,8999998750,poblacion_vulnerable_por_cs,1485.367
+2024,,19,Nuevo León,8999998751,poblacion_situacion_pobreza,648.457
+2022,,19,Nuevo León,8999998751,poblacion_situacion_pobreza,971.706
+2020,,19,Nuevo León,8999998751,poblacion_situacion_pobreza,1424.966
+2018,,19,Nuevo León,8999998751,poblacion_situacion_pobreza,1066.519
+2016,,19,Nuevo León,8999998751,poblacion_situacion_pobreza,997.924
+2024,,19,Nuevo León,8999998752,poblacion_sit_pobreza_extre,29.574
+2022,,19,Nuevo León,8999998752,poblacion_sit_pobreza_extre,64.927
+2020,,19,Nuevo León,8999998752,poblacion_sit_pobreza_extre,123.86
+2018,,19,Nuevo León,8999998752,poblacion_sit_pobreza_extre,40.412
+2016,,19,Nuevo León,8999998752,poblacion_sit_pobreza_extre,66.887
+2026,3,19,Nuevo León,6200093709,poblacion_ocupada_sect_informal,628565.0
+2025,4,19,Nuevo León,6200093709,poblacion_ocupada_sect_informal,619125.0
+2024,4,19,Nuevo León,6200093709,poblacion_ocupada_sect_informal,590806.0
+2023,4,19,Nuevo León,6200093709,poblacion_ocupada_sect_informal,652205.0
+2022,4,19,Nuevo León,6200093709,poblacion_ocupada_sect_informal,576976.0
+2026,3,19,Nuevo León,6200093715,mujeres_ocupadas_sect_informal,239280.0
+2025,4,19,Nuevo León,6200093715,mujeres_ocupadas_sect_informal,242167.0
+2024,4,19,Nuevo León,6200093715,mujeres_ocupadas_sect_informal,228481.0
+2023,4,19,Nuevo León,6200093715,mujeres_ocupadas_sect_informal,257102.0
+2022,4,19,Nuevo León,6200093715,mujeres_ocupadas_sect_informal,230584.0
+2026,3,19,Nuevo León,6200093716,hombres_ocupados_sect_informal,389285.0
+2025,4,19,Nuevo León,6200093716,hombres_ocupados_sect_informal,376958.0
+2024,4,19,Nuevo León,6200093716,hombres_ocupados_sect_informal,362325.0
+2023,4,19,Nuevo León,6200093716,hombres_ocupados_sect_informal,395103.0
+2022,4,19,Nuevo León,6200093716,hombres_ocupados_sect_informal,346392.0
+2026,3,19,Nuevo León,6200093960,poblacion_econom_activa,3107816.0
+2025,4,19,Nuevo León,6200093960,poblacion_econom_activa,3091969.0
+2024,4,19,Nuevo León,6200093960,poblacion_econom_activa,3024159.0
+2023,4,19,Nuevo León,6200093960,poblacion_econom_activa,2965610.0
+2022,4,19,Nuevo León,6200093960,poblacion_econom_activa,2919303.0
+2026,3,19,Nuevo León,6200032077,poblacion_econom_no_activa,1975880.0
+2025,4,19,Nuevo León,6200032077,poblacion_econom_no_activa,1912017.0
+2024,4,19,Nuevo León,6200032077,poblacion_econom_no_activa,1826231.0
+2023,4,19,Nuevo León,6200032077,poblacion_econom_no_activa,1908201.0
+2022,4,19,Nuevo León,6200032077,poblacion_econom_no_activa,1818180.0
+2025,,20,Oaxaca,1002000001,total_poblacion,4169180.0
+2020,,20,Oaxaca,1002000001,total_poblacion,4132148.0
+2015,,20,Oaxaca,1002000001,total_poblacion,3976297.0
+2010,,20,Oaxaca,1002000001,total_poblacion,3801962.0
+2005,,20,Oaxaca,1002000001,total_poblacion,3506821.0
+2025,,20,Oaxaca,1002000002,poblacion_total_hombres,1949181.0
+2020,,20,Oaxaca,1002000002,poblacion_total_hombres,1974843.0
+2010,,20,Oaxaca,1002000002,poblacion_total_hombres,1819008.0
+2005,,20,Oaxaca,1002000002,poblacion_total_hombres,1674855.0
+2000,,20,Oaxaca,1002000002,poblacion_total_hombres,1657406.0
+2025,,20,Oaxaca,1002000003,poblacion_total_mujeres,2201096.0
+2020,,20,Oaxaca,1002000003,poblacion_total_mujeres,2157305.0
+2010,,20,Oaxaca,1002000003,poblacion_total_mujeres,1982954.0
+2005,,20,Oaxaca,1002000003,poblacion_total_mujeres,1831966.0
+2000,,20,Oaxaca,1002000003,poblacion_total_mujeres,1781359.0
+2024,,20,Oaxaca,8999998738,poblacion_ingresoinf_linea_pobreza,2312.089
+2022,,20,Oaxaca,8999998738,poblacion_ingresoinf_linea_pobreza,2610.439
+2020,,20,Oaxaca,8999998738,poblacion_ingresoinf_linea_pobreza,2671.24
+2018,,20,Oaxaca,8999998738,poblacion_ingresoinf_linea_pobreza,2691.907
+2016,,20,Oaxaca,8999998738,poblacion_ingresoinf_linea_pobreza,2740.244
+2024,,20,Oaxaca,8999998744,tt_personas_sin_servicios_salud,1872.049
+2022,,20,Oaxaca,8999998744,tt_personas_sin_servicios_salud,2792.542
+2020,,20,Oaxaca,8999998744,tt_personas_sin_servicios_salud,1538.865
+2018,,20,Oaxaca,8999998744,tt_personas_sin_servicios_salud,650.739
+2016,,20,Oaxaca,8999998744,tt_personas_sin_servicios_salud,621.356
+2024,,20,Oaxaca,8999998746,tt_personas_tres_carencias_social,2003.42
+2022,,20,Oaxaca,8999998746,tt_personas_tres_carencias_social,2462.289
+2020,,20,Oaxaca,8999998746,tt_personas_tres_carencias_social,2115.167
+2018,,20,Oaxaca,8999998746,tt_personas_tres_carencias_social,1945.535
+2016,,20,Oaxaca,8999998746,tt_personas_tres_carencias_social,1978.158
+2024,,20,Oaxaca,8999998747,tt_personas_una_carencias_social,3577.694
+2022,,20,Oaxaca,8999998747,tt_personas_una_carencias_social,3723.675
+2020,,20,Oaxaca,8999998747,tt_personas_una_carencias_social,3622.177
+2018,,20,Oaxaca,8999998747,tt_personas_una_carencias_social,3511.887
+2016,,20,Oaxaca,8999998747,tt_personas_una_carencias_social,3513.337
+2024,,20,Oaxaca,8999998740,tt_personas_carencia_alimenticia,1004.024
+2022,,20,Oaxaca,8999998740,tt_personas_carencia_alimenticia,1215.94
+2020,,20,Oaxaca,8999998740,tt_personas_carencia_alimenticia,1386.193
+2018,,20,Oaxaca,8999998740,tt_personas_carencia_alimenticia,1281.055
+2016,,20,Oaxaca,8999998740,tt_personas_carencia_alimenticia,1368.085
+2024,,20,Oaxaca,8999998742,tt_personas_carencia_vivienda,806.403
+2022,,20,Oaxaca,8999998742,tt_personas_carencia_vivienda,896.878
+2020,,20,Oaxaca,8999998742,tt_personas_carencia_vivienda,946.06
+2018,,20,Oaxaca,8999998742,tt_personas_carencia_vivienda,1005.308
+2016,,20,Oaxaca,8999998742,tt_personas_carencia_vivienda,1028.301
+2024,,20,Oaxaca,8999998750,poblacion_vulnerable_por_cs,1374.21
+2022,,20,Oaxaca,8999998750,poblacion_vulnerable_por_cs,1240.031
+2020,,20,Oaxaca,8999998750,poblacion_vulnerable_por_cs,1052.354
+2018,,20,Oaxaca,8999998750,poblacion_vulnerable_por_cs,936.552
+2016,,20,Oaxaca,8999998750,poblacion_vulnerable_por_cs,852.83
+2024,,20,Oaxaca,8999998751,poblacion_situacion_pobreza,2203.484
+2022,,20,Oaxaca,8999998751,poblacion_situacion_pobreza,2483.644
+2020,,20,Oaxaca,8999998751,poblacion_situacion_pobreza,2569.823
+2018,,20,Oaxaca,8999998751,poblacion_situacion_pobreza,2575.335
+2016,,20,Oaxaca,8999998751,poblacion_situacion_pobreza,2660.507
+2024,,20,Oaxaca,8999998752,poblacion_sit_pobreza_extre,694.565
+2022,,20,Oaxaca,8999998752,poblacion_sit_pobreza_extre,859.854
+2020,,20,Oaxaca,8999998752,poblacion_sit_pobreza_extre,860.464
+2018,,20,Oaxaca,8999998752,poblacion_sit_pobreza_extre,868.258
+2016,,20,Oaxaca,8999998752,poblacion_sit_pobreza_extre,949.344
+2026,3,20,Oaxaca,6200093709,poblacion_ocupada_sect_informal,764348.0
+2025,4,20,Oaxaca,6200093709,poblacion_ocupada_sect_informal,767296.0
+2024,4,20,Oaxaca,6200093709,poblacion_ocupada_sect_informal,690228.0
+2023,4,20,Oaxaca,6200093709,poblacion_ocupada_sect_informal,747667.0
+2022,4,20,Oaxaca,6200093709,poblacion_ocupada_sect_informal,697766.0
+2026,3,20,Oaxaca,6200093715,mujeres_ocupadas_sect_informal,392004.0
+2025,4,20,Oaxaca,6200093715,mujeres_ocupadas_sect_informal,376949.0
+2024,4,20,Oaxaca,6200093715,mujeres_ocupadas_sect_informal,370460.0
+2023,4,20,Oaxaca,6200093715,mujeres_ocupadas_sect_informal,375022.0
+2022,4,20,Oaxaca,6200093715,mujeres_ocupadas_sect_informal,382931.0
+2026,3,20,Oaxaca,6200093716,hombres_ocupados_sect_informal,372344.0
+2025,4,20,Oaxaca,6200093716,hombres_ocupados_sect_informal,390347.0
+2024,4,20,Oaxaca,6200093716,hombres_ocupados_sect_informal,319768.0
+2023,4,20,Oaxaca,6200093716,hombres_ocupados_sect_informal,372645.0
+2022,4,20,Oaxaca,6200093716,hombres_ocupados_sect_informal,314835.0
+2026,3,20,Oaxaca,6200093960,poblacion_econom_activa,1867400.0
+2025,4,20,Oaxaca,6200093960,poblacion_econom_activa,1830532.0
+2024,4,20,Oaxaca,6200093960,poblacion_econom_activa,1793392.0
+2023,4,20,Oaxaca,6200093960,poblacion_econom_activa,1922767.0
+2022,4,20,Oaxaca,6200093960,poblacion_econom_activa,1930924.0
+2026,3,20,Oaxaca,6200032077,poblacion_econom_no_activa,1342527.0
+2025,4,20,Oaxaca,6200032077,poblacion_econom_no_activa,1339903.0
+2024,4,20,Oaxaca,6200032077,poblacion_econom_no_activa,1391178.0
+2023,4,20,Oaxaca,6200032077,poblacion_econom_no_activa,1250003.0
+2022,4,20,Oaxaca,6200032077,poblacion_econom_no_activa,1199978.0
+2025,,21,Puebla,1002000001,total_poblacion,6851933.0
+2020,,21,Puebla,1002000001,total_poblacion,6583278.0
+2015,,21,Puebla,1002000001,total_poblacion,6183320.0
+2010,,21,Puebla,1002000001,total_poblacion,5779829.0
+2005,,21,Puebla,1002000001,total_poblacion,5383133.0
+2025,,21,Puebla,1002000002,poblacion_total_hombres,3227991.0
+2020,,21,Puebla,1002000002,poblacion_total_hombres,3160115.0
+2010,,21,Puebla,1002000002,poblacion_total_hombres,2769855.0
+2005,,21,Puebla,1002000002,poblacion_total_hombres,2578664.0
+2000,,21,Puebla,1002000002,poblacion_total_hombres,2448801.0
+2025,,21,Puebla,1002000003,poblacion_total_mujeres,3607348.0
+2020,,21,Puebla,1002000003,poblacion_total_mujeres,3423163.0
+2010,,21,Puebla,1002000003,poblacion_total_mujeres,3009974.0
+2005,,21,Puebla,1002000003,poblacion_total_mujeres,2804469.0
+2000,,21,Puebla,1002000003,poblacion_total_mujeres,2627885.0
+2024,,21,Puebla,8999998738,poblacion_ingresoinf_linea_pobreza,3246.41
+2022,,21,Puebla,8999998738,poblacion_ingresoinf_linea_pobreza,4079.106
+2020,,21,Puebla,8999998738,poblacion_ingresoinf_linea_pobreza,4634.071
+2018,,21,Puebla,8999998738,poblacion_ingresoinf_linea_pobreza,4165.917
+2016,,21,Puebla,8999998738,poblacion_ingresoinf_linea_pobreza,4028.871
+2024,,21,Puebla,8999998744,tt_personas_sin_servicios_salud,3119.73
+2022,,21,Puebla,8999998744,tt_personas_sin_servicios_salud,3241.897
+2020,,21,Puebla,8999998744,tt_personas_sin_servicios_salud,2120.681
+2018,,21,Puebla,8999998744,tt_personas_sin_servicios_salud,1347.098
+2016,,21,Puebla,8999998744,tt_personas_sin_servicios_salud,1098.587
+2024,,21,Puebla,8999998746,tt_personas_tres_carencias_social,2046.915
+2022,,21,Puebla,8999998746,tt_personas_tres_carencias_social,2346.777
+2020,,21,Puebla,8999998746,tt_personas_tres_carencias_social,2160.093
+2018,,21,Puebla,8999998746,tt_personas_tres_carencias_social,1724.76
+2016,,21,Puebla,8999998746,tt_personas_tres_carencias_social,1610.59
+2024,,21,Puebla,8999998747,tt_personas_una_carencias_social,4988.061
+2022,,21,Puebla,8999998747,tt_personas_una_carencias_social,5311.524
+2020,,21,Puebla,8999998747,tt_personas_una_carencias_social,5319.587
+2018,,21,Puebla,8999998747,tt_personas_una_carencias_social,5193.609
+2016,,21,Puebla,8999998747,tt_personas_una_carencias_social,5067.014
+2024,,21,Puebla,8999998740,tt_personas_carencia_alimenticia,1117.936
+2022,,21,Puebla,8999998740,tt_personas_carencia_alimenticia,1488.432
+2020,,21,Puebla,8999998740,tt_personas_carencia_alimenticia,2041.511
+2018,,21,Puebla,8999998740,tt_personas_carencia_alimenticia,1586.607
+2016,,21,Puebla,8999998740,tt_personas_carencia_alimenticia,1497.402
+2024,,21,Puebla,8999998742,tt_personas_carencia_vivienda,708.651
+2022,,21,Puebla,8999998742,tt_personas_carencia_vivienda,763.234
+2020,,21,Puebla,8999998742,tt_personas_carencia_vivienda,685.935
+2018,,21,Puebla,8999998742,tt_personas_carencia_vivienda,754.847
+2016,,21,Puebla,8999998742,tt_personas_carencia_vivienda,914.594
+2024,,21,Puebla,8999998750,poblacion_vulnerable_por_cs,2123.046
+2022,,21,Puebla,8999998750,poblacion_vulnerable_por_cs,1684.619
+2020,,21,Puebla,8999998750,poblacion_vulnerable_por_cs,1183.029
+2018,,21,Puebla,8999998750,poblacion_vulnerable_por_cs,1437.301
+2016,,21,Puebla,8999998750,poblacion_vulnerable_por_cs,1392.482
+2024,,21,Puebla,8999998751,poblacion_situacion_pobreza,2865.015
+2022,,21,Puebla,8999998751,poblacion_situacion_pobreza,3626.905
+2020,,21,Puebla,8999998751,poblacion_situacion_pobreza,4136.558
+2018,,21,Puebla,8999998751,poblacion_situacion_pobreza,3756.308
+2016,,21,Puebla,8999998751,poblacion_situacion_pobreza,3674.532
+2024,,21,Puebla,8999998752,poblacion_sit_pobreza_extre,481.214
+2022,,21,Puebla,8999998752,poblacion_sit_pobreza_extre,765.545
+2020,,21,Puebla,8999998752,poblacion_sit_pobreza_extre,844.322
+2018,,21,Puebla,8999998752,poblacion_sit_pobreza_extre,524.903
+2016,,21,Puebla,8999998752,poblacion_sit_pobreza_extre,503.068
+2026,3,21,Puebla,6200093709,poblacion_ocupada_sect_informal,1145675.0
+2025,4,21,Puebla,6200093709,poblacion_ocupada_sect_informal,1133652.0
+2024,4,21,Puebla,6200093709,poblacion_ocupada_sect_informal,1025180.0
+2023,4,21,Puebla,6200093709,poblacion_ocupada_sect_informal,1044548.0
+2022,4,21,Puebla,6200093709,poblacion_ocupada_sect_informal,976482.0
+2026,3,21,Puebla,6200093715,mujeres_ocupadas_sect_informal,469553.0
+2025,4,21,Puebla,6200093715,mujeres_ocupadas_sect_informal,506760.0
+2024,4,21,Puebla,6200093715,mujeres_ocupadas_sect_informal,467694.0
+2023,4,21,Puebla,6200093715,mujeres_ocupadas_sect_informal,452598.0
+2022,4,21,Puebla,6200093715,mujeres_ocupadas_sect_informal,395702.0
+2026,3,21,Puebla,6200093716,hombres_ocupados_sect_informal,676122.0
+2025,4,21,Puebla,6200093716,hombres_ocupados_sect_informal,626892.0
+2024,4,21,Puebla,6200093716,hombres_ocupados_sect_informal,557486.0
+2023,4,21,Puebla,6200093716,hombres_ocupados_sect_informal,591950.0
+2022,4,21,Puebla,6200093716,hombres_ocupados_sect_informal,580780.0
+2026,3,21,Puebla,6200093960,poblacion_econom_activa,3213199.0
+2025,4,21,Puebla,6200093960,poblacion_econom_activa,3162327.0
+2024,4,21,Puebla,6200093960,poblacion_econom_activa,3090049.0
+2023,4,21,Puebla,6200093960,poblacion_econom_activa,3033484.0
+2022,4,21,Puebla,6200093960,poblacion_econom_activa,3016552.0
+2026,3,21,Puebla,6200032077,poblacion_econom_no_activa,2021007.0
+2025,4,21,Puebla,6200032077,poblacion_econom_no_activa,1924124.0
+2024,4,21,Puebla,6200032077,poblacion_econom_no_activa,1947393.0
+2023,4,21,Puebla,6200032077,poblacion_econom_no_activa,1920264.0
+2022,4,21,Puebla,6200032077,poblacion_econom_no_activa,2042039.0
+2025,,22,Querétaro,1002000001,total_poblacion,2606836.0
+2020,,22,Querétaro,1002000001,total_poblacion,2368467.0
+2015,,22,Querétaro,1002000001,total_poblacion,2043851.0
+2010,,22,Querétaro,1002000001,total_poblacion,1827937.0
+2005,,22,Querétaro,1002000001,total_poblacion,1598139.0
+2025,,22,Querétaro,1002000002,poblacion_total_hombres,1254046.0
+2020,,22,Querétaro,1002000002,poblacion_total_hombres,1156820.0
+2010,,22,Querétaro,1002000002,poblacion_total_hombres,887188.0
+2005,,22,Querétaro,1002000002,poblacion_total_hombres,772759.0
+2000,,22,Querétaro,1002000002,poblacion_total_hombres,680966.0
+2025,,22,Querétaro,1002000003,poblacion_total_mujeres,1345901.0
+2020,,22,Querétaro,1002000003,poblacion_total_mujeres,1211647.0
+2010,,22,Querétaro,1002000003,poblacion_total_mujeres,940749.0
+2005,,22,Querétaro,1002000003,poblacion_total_mujeres,825380.0
+2000,,22,Querétaro,1002000003,poblacion_total_mujeres,723340.0
+2024,,22,Querétaro,8999998738,poblacion_ingresoinf_linea_pobreza,535.168
+2022,,22,Querétaro,8999998738,poblacion_ingresoinf_linea_pobreza,723.245
+2020,,22,Querétaro,8999998738,poblacion_ingresoinf_linea_pobreza,956.127
+2018,,22,Querétaro,8999998738,poblacion_ingresoinf_linea_pobreza,766.722
+2016,,22,Querétaro,8999998738,poblacion_ingresoinf_linea_pobreza,825.471
+2024,,22,Querétaro,8999998744,tt_personas_sin_servicios_salud,612.061
+2022,,22,Querétaro,8999998744,tt_personas_sin_servicios_salud,753.111
+2020,,22,Querétaro,8999998744,tt_personas_sin_servicios_salud,500.217
+2018,,22,Querétaro,8999998744,tt_personas_sin_servicios_salud,271.248
+2016,,22,Querétaro,8999998744,tt_personas_sin_servicios_salud,284.107
+2024,,22,Querétaro,8999998746,tt_personas_tres_carencias_social,282.947
+2022,,22,Querétaro,8999998746,tt_personas_tres_carencias_social,366.152
+2020,,22,Querétaro,8999998746,tt_personas_tres_carencias_social,347.714
+2018,,22,Querétaro,8999998746,tt_personas_tres_carencias_social,280.204
+2016,,22,Querétaro,8999998746,tt_personas_tres_carencias_social,271.916
+2024,,22,Querétaro,8999998747,tt_personas_una_carencias_social,1294.398
+2022,,22,Querétaro,8999998747,tt_personas_una_carencias_social,1436.658
+2020,,22,Querétaro,8999998747,tt_personas_una_carencias_social,1481.382
+2018,,22,Querétaro,8999998747,tt_personas_una_carencias_social,1402.264
+2016,,22,Querétaro,8999998747,tt_personas_una_carencias_social,1314.593
+2024,,22,Querétaro,8999998740,tt_personas_carencia_alimenticia,251.435
+2022,,22,Querétaro,8999998740,tt_personas_carencia_alimenticia,322.344
+2020,,22,Querétaro,8999998740,tt_personas_carencia_alimenticia,436.319
+2018,,22,Querétaro,8999998740,tt_personas_carencia_alimenticia,347.491
+2016,,22,Querétaro,8999998740,tt_personas_carencia_alimenticia,316.86
+2024,,22,Querétaro,8999998742,tt_personas_carencia_vivienda,130.116
+2022,,22,Querétaro,8999998742,tt_personas_carencia_vivienda,123.342
+2020,,22,Querétaro,8999998742,tt_personas_carencia_vivienda,160.912
+2018,,22,Querétaro,8999998742,tt_personas_carencia_vivienda,194.354
+2016,,22,Querétaro,8999998742,tt_personas_carencia_vivienda,209.502
+2024,,22,Querétaro,8999998750,poblacion_vulnerable_por_cs,880.397
+2022,,22,Querétaro,8999998750,poblacion_vulnerable_por_cs,899.861
+2020,,22,Querétaro,8999998750,poblacion_vulnerable_por_cs,730.972
+2018,,22,Querétaro,8999998750,poblacion_vulnerable_por_cs,797.787
+2016,,22,Querétaro,8999998750,poblacion_vulnerable_por_cs,674.4
+2024,,22,Querétaro,8999998751,poblacion_situacion_pobreza,414.001
+2022,,22,Querétaro,8999998751,poblacion_situacion_pobreza,536.797
+2020,,22,Querétaro,8999998751,poblacion_situacion_pobreza,750.41
+2018,,22,Querétaro,8999998751,poblacion_situacion_pobreza,604.477
+2016,,22,Querétaro,8999998751,poblacion_situacion_pobreza,640.193
+2024,,22,Querétaro,8999998752,poblacion_sit_pobreza_extre,28.259
+2022,,22,Querétaro,8999998752,poblacion_sit_pobreza_extre,42.515
+2020,,22,Querétaro,8999998752,poblacion_sit_pobreza_extre,69.729
+2018,,22,Querétaro,8999998752,poblacion_sit_pobreza_extre,38.241
+2016,,22,Querétaro,8999998752,poblacion_sit_pobreza_extre,54.062
+2026,3,22,Querétaro,6200093709,poblacion_ocupada_sect_informal,276006.0
+2025,4,22,Querétaro,6200093709,poblacion_ocupada_sect_informal,267288.0
+2024,4,22,Querétaro,6200093709,poblacion_ocupada_sect_informal,261468.0
+2023,4,22,Querétaro,6200093709,poblacion_ocupada_sect_informal,281884.0
+2022,4,22,Querétaro,6200093709,poblacion_ocupada_sect_informal,234030.0
+2026,3,22,Querétaro,6200093715,mujeres_ocupadas_sect_informal,107904.0
+2025,4,22,Querétaro,6200093715,mujeres_ocupadas_sect_informal,107808.0
+2024,4,22,Querétaro,6200093715,mujeres_ocupadas_sect_informal,103919.0
+2023,4,22,Querétaro,6200093715,mujeres_ocupadas_sect_informal,102221.0
+2022,4,22,Querétaro,6200093715,mujeres_ocupadas_sect_informal,77177.0
+2026,3,22,Querétaro,6200093716,hombres_ocupados_sect_informal,168102.0
+2025,4,22,Querétaro,6200093716,hombres_ocupados_sect_informal,159480.0
+2024,4,22,Querétaro,6200093716,hombres_ocupados_sect_informal,157549.0
+2023,4,22,Querétaro,6200093716,hombres_ocupados_sect_informal,179663.0
+2022,4,22,Querétaro,6200093716,hombres_ocupados_sect_informal,156853.0
+2026,3,22,Querétaro,6200093960,poblacion_econom_activa,1305664.0
+2025,4,22,Querétaro,6200093960,poblacion_econom_activa,1249843.0
+2024,4,22,Querétaro,6200093960,poblacion_econom_activa,1239614.0
+2023,4,22,Querétaro,6200093960,poblacion_econom_activa,1179796.0
+2022,4,22,Querétaro,6200093960,poblacion_econom_activa,1111103.0
+2026,3,22,Querétaro,6200032077,poblacion_econom_no_activa,797016.0
+2025,4,22,Querétaro,6200032077,poblacion_econom_no_activa,737475.0
+2024,4,22,Querétaro,6200032077,poblacion_econom_no_activa,770646.0
+2023,4,22,Querétaro,6200032077,poblacion_econom_no_activa,815926.0
+2022,4,22,Querétaro,6200032077,poblacion_econom_no_activa,830629.0
+2025,,23,Quintana Roo,1002000001,total_poblacion,2100792.0
+2020,,23,Quintana Roo,1002000001,total_poblacion,1857985.0
+2015,,23,Quintana Roo,1002000001,total_poblacion,1505785.0
+2010,,23,Quintana Roo,1002000001,total_poblacion,1325578.0
+2005,,23,Quintana Roo,1002000001,total_poblacion,1135309.0
+2025,,23,Quintana Roo,1002000002,poblacion_total_hombres,1045381.0
+2020,,23,Quintana Roo,1002000002,poblacion_total_hombres,936779.0
+2010,,23,Quintana Roo,1002000002,poblacion_total_hombres,673220.0
+2005,,23,Quintana Roo,1002000002,poblacion_total_hombres,574837.0
+2000,,23,Quintana Roo,1002000002,poblacion_total_hombres,448308.0
+2025,,23,Quintana Roo,1002000003,poblacion_total_mujeres,1049693.0
+2020,,23,Quintana Roo,1002000003,poblacion_total_mujeres,921206.0
+2010,,23,Quintana Roo,1002000003,poblacion_total_mujeres,652358.0
+2005,,23,Quintana Roo,1002000003,poblacion_total_mujeres,560472.0
+2000,,23,Quintana Roo,1002000003,poblacion_total_mujeres,426655.0
+2024,,23,Quintana Roo,8999998738,poblacion_ingresoinf_linea_pobreza,423.374
+2022,,23,Quintana Roo,8999998738,poblacion_ingresoinf_linea_pobreza,631.765
+2020,,23,Quintana Roo,8999998738,poblacion_ingresoinf_linea_pobreza,1071.401
+2018,,23,Quintana Roo,8999998738,poblacion_ingresoinf_linea_pobreza,653.004
+2016,,23,Quintana Roo,8999998738,poblacion_ingresoinf_linea_pobreza,645.613
+2024,,23,Quintana Roo,8999998744,tt_personas_sin_servicios_salud,581.138
+2022,,23,Quintana Roo,8999998744,tt_personas_sin_servicios_salud,620.542
+2020,,23,Quintana Roo,8999998744,tt_personas_sin_servicios_salud,466.739
+2018,,23,Quintana Roo,8999998744,tt_personas_sin_servicios_salud,282.924
+2016,,23,Quintana Roo,8999998744,tt_personas_sin_servicios_salud,299.528
+2024,,23,Quintana Roo,8999998746,tt_personas_tres_carencias_social,345.9
+2022,,23,Quintana Roo,8999998746,tt_personas_tres_carencias_social,439.163
+2020,,23,Quintana Roo,8999998746,tt_personas_tres_carencias_social,477.324
+2018,,23,Quintana Roo,8999998746,tt_personas_tres_carencias_social,382.969
+2016,,23,Quintana Roo,8999998746,tt_personas_tres_carencias_social,337.167
+2024,,23,Quintana Roo,8999998747,tt_personas_una_carencias_social,1076.12
+2022,,23,Quintana Roo,8999998747,tt_personas_una_carencias_social,1200.822
+2020,,23,Quintana Roo,8999998747,tt_personas_una_carencias_social,1297.089
+2018,,23,Quintana Roo,8999998747,tt_personas_una_carencias_social,1176.53
+2016,,23,Quintana Roo,8999998747,tt_personas_una_carencias_social,1103.937
+2024,,23,Quintana Roo,8999998740,tt_personas_carencia_alimenticia,250.505
+2022,,23,Quintana Roo,8999998740,tt_personas_carencia_alimenticia,287.379
+2020,,23,Quintana Roo,8999998740,tt_personas_carencia_alimenticia,553.04
+2018,,23,Quintana Roo,8999998740,tt_personas_carencia_alimenticia,361.058
+2016,,23,Quintana Roo,8999998740,tt_personas_carencia_alimenticia,328.698
+2024,,23,Quintana Roo,8999998742,tt_personas_carencia_vivienda,200.058
+2022,,23,Quintana Roo,8999998742,tt_personas_carencia_vivienda,268.78
+2020,,23,Quintana Roo,8999998742,tt_personas_carencia_vivienda,266.883
+2018,,23,Quintana Roo,8999998742,tt_personas_carencia_vivienda,379.832
+2016,,23,Quintana Roo,8999998742,tt_personas_carencia_vivienda,288.691
+2024,,23,Quintana Roo,8999998750,poblacion_vulnerable_por_cs,736.285
+2022,,23,Quintana Roo,8999998750,poblacion_vulnerable_por_cs,683.887
+2020,,23,Quintana Roo,8999998750,poblacion_vulnerable_por_cs,404.214
+2018,,23,Quintana Roo,8999998750,poblacion_vulnerable_por_cs,630.159
+2016,,23,Quintana Roo,8999998750,poblacion_vulnerable_por_cs,566.055
+2024,,23,Quintana Roo,8999998751,poblacion_situacion_pobreza,339.835
+2022,,23,Quintana Roo,8999998751,poblacion_situacion_pobreza,516.935
+2020,,23,Quintana Roo,8999998751,poblacion_situacion_pobreza,892.875
+2018,,23,Quintana Roo,8999998751,poblacion_situacion_pobreza,546.371
+2016,,23,Quintana Roo,8999998751,poblacion_situacion_pobreza,537.882
+2024,,23,Quintana Roo,8999998752,poblacion_sit_pobreza_extre,50.031
+2022,,23,Quintana Roo,8999998752,poblacion_sit_pobreza_extre,79.583
+2020,,23,Quintana Roo,8999998752,poblacion_sit_pobreza_extre,199.439
+2018,,23,Quintana Roo,8999998752,poblacion_sit_pobreza_extre,69.005
+2016,,23,Quintana Roo,8999998752,poblacion_sit_pobreza_extre,85.461
+2026,3,23,Quintana Roo,6200093709,poblacion_ocupada_sect_informal,243882.0
+2025,4,23,Quintana Roo,6200093709,poblacion_ocupada_sect_informal,219988.0
+2024,4,23,Quintana Roo,6200093709,poblacion_ocupada_sect_informal,223519.0
+2023,4,23,Quintana Roo,6200093709,poblacion_ocupada_sect_informal,215122.0
+2022,4,23,Quintana Roo,6200093709,poblacion_ocupada_sect_informal,209525.0
+2026,3,23,Quintana Roo,6200093715,mujeres_ocupadas_sect_informal,104562.0
+2025,4,23,Quintana Roo,6200093715,mujeres_ocupadas_sect_informal,86998.0
+2024,4,23,Quintana Roo,6200093715,mujeres_ocupadas_sect_informal,86912.0
+2023,4,23,Quintana Roo,6200093715,mujeres_ocupadas_sect_informal,86091.0
+2022,4,23,Quintana Roo,6200093715,mujeres_ocupadas_sect_informal,82365.0
+2026,3,23,Quintana Roo,6200093716,hombres_ocupados_sect_informal,139320.0
+2025,4,23,Quintana Roo,6200093716,hombres_ocupados_sect_informal,132990.0
+2024,4,23,Quintana Roo,6200093716,hombres_ocupados_sect_informal,136607.0
+2023,4,23,Quintana Roo,6200093716,hombres_ocupados_sect_informal,129031.0
+2022,4,23,Quintana Roo,6200093716,hombres_ocupados_sect_informal,127160.0
+2026,3,23,Quintana Roo,6200093960,poblacion_econom_activa,1089308.0
+2025,4,23,Quintana Roo,6200093960,poblacion_econom_activa,1011501.0
+2024,4,23,Quintana Roo,6200093960,poblacion_econom_activa,1002087.0
+2023,4,23,Quintana Roo,6200093960,poblacion_econom_activa,995927.0
+2022,4,23,Quintana Roo,6200093960,poblacion_econom_activa,987173.0
+2026,3,23,Quintana Roo,6200032077,poblacion_econom_no_activa,542492.0
+2025,4,23,Quintana Roo,6200032077,poblacion_econom_no_activa,512722.0
+2024,4,23,Quintana Roo,6200032077,poblacion_econom_no_activa,514058.0
+2023,4,23,Quintana Roo,6200032077,poblacion_econom_no_activa,519443.0
+2022,4,23,Quintana Roo,6200032077,poblacion_econom_no_activa,527830.0
+2025,,24,San Luis Potosí,1002000001,total_poblacion,2889524.0
+2020,,24,San Luis Potosí,1002000001,total_poblacion,2822255.0
+2015,,24,San Luis Potosí,1002000001,total_poblacion,2723772.0
+2010,,24,San Luis Potosí,1002000001,total_poblacion,2585518.0
+2005,,24,San Luis Potosí,1002000001,total_poblacion,2410414.0
+2025,,24,San Luis Potosí,1002000002,poblacion_total_hombres,1378518.0
+2020,,24,San Luis Potosí,1002000002,poblacion_total_hombres,1372451.0
+2010,,24,San Luis Potosí,1002000002,poblacion_total_hombres,1260366.0
+2005,,24,San Luis Potosí,1002000002,poblacion_total_hombres,1167308.0
+2000,,24,San Luis Potosí,1002000002,poblacion_total_hombres,1120837.0
+2025,,24,San Luis Potosí,1002000003,poblacion_total_mujeres,1504015.0
+2020,,24,San Luis Potosí,1002000003,poblacion_total_mujeres,1449804.0
+2010,,24,San Luis Potosí,1002000003,poblacion_total_mujeres,1325152.0
+2005,,24,San Luis Potosí,1002000003,poblacion_total_mujeres,1243106.0
+2000,,24,San Luis Potosí,1002000003,poblacion_total_mujeres,1178523.0
+2024,,24,San Luis Potosí,8999998738,poblacion_ingresoinf_linea_pobreza,1015.71
+2022,,24,San Luis Potosí,8999998738,poblacion_ingresoinf_linea_pobreza,1213.603
+2020,,24,San Luis Potosí,8999998738,poblacion_ingresoinf_linea_pobreza,1459.888
+2018,,24,San Luis Potosí,8999998738,poblacion_ingresoinf_linea_pobreza,1389.37
+2016,,24,San Luis Potosí,8999998738,poblacion_ingresoinf_linea_pobreza,1417.848
+2024,,24,San Luis Potosí,8999998744,tt_personas_sin_servicios_salud,961.928
+2022,,24,San Luis Potosí,8999998744,tt_personas_sin_servicios_salud,992.431
+2020,,24,San Luis Potosí,8999998744,tt_personas_sin_servicios_salud,559.975
+2018,,24,San Luis Potosí,8999998744,tt_personas_sin_servicios_salud,251.154
+2016,,24,San Luis Potosí,8999998744,tt_personas_sin_servicios_salud,250.85
+2024,,24,San Luis Potosí,8999998746,tt_personas_tres_carencias_social,611.144
+2022,,24,San Luis Potosí,8999998746,tt_personas_tres_carencias_social,716.867
+2020,,24,San Luis Potosí,8999998746,tt_personas_tres_carencias_social,612.417
+2018,,24,San Luis Potosí,8999998746,tt_personas_tres_carencias_social,501.156
+2016,,24,San Luis Potosí,8999998746,tt_personas_tres_carencias_social,526.239
+2024,,24,San Luis Potosí,8999998747,tt_personas_una_carencias_social,1851.538
+2022,,24,San Luis Potosí,8999998747,tt_personas_una_carencias_social,1837.674
+2020,,24,San Luis Potosí,8999998747,tt_personas_una_carencias_social,1924.805
+2018,,24,San Luis Potosí,8999998747,tt_personas_una_carencias_social,1913.598
+2016,,24,San Luis Potosí,8999998747,tt_personas_una_carencias_social,1895.186
+2024,,24,San Luis Potosí,8999998740,tt_personas_carencia_alimenticia,336.052
+2022,,24,San Luis Potosí,8999998740,tt_personas_carencia_alimenticia,399.021
+2020,,24,San Luis Potosí,8999998740,tt_personas_carencia_alimenticia,529.38
+2018,,24,San Luis Potosí,8999998740,tt_personas_carencia_alimenticia,500.48
+2016,,24,San Luis Potosí,8999998740,tt_personas_carencia_alimenticia,574.012
+2024,,24,San Luis Potosí,8999998742,tt_personas_carencia_vivienda,205.002
+2022,,24,San Luis Potosí,8999998742,tt_personas_carencia_vivienda,260.826
+2020,,24,San Luis Potosí,8999998742,tt_personas_carencia_vivienda,264.265
+2018,,24,San Luis Potosí,8999998742,tt_personas_carencia_vivienda,240.388
+2016,,24,San Luis Potosí,8999998742,tt_personas_carencia_vivienda,267.599
+2024,,24,San Luis Potosí,8999998750,poblacion_vulnerable_por_cs,976.69
+2022,,24,San Luis Potosí,8999998750,poblacion_vulnerable_por_cs,817.314
+2020,,24,San Luis Potosí,8999998750,poblacion_vulnerable_por_cs,710.848
+2018,,24,San Luis Potosí,8999998750,poblacion_vulnerable_por_cs,734.084
+2016,,24,San Luis Potosí,8999998750,poblacion_vulnerable_por_cs,677.204
+2024,,24,San Luis Potosí,8999998751,poblacion_situacion_pobreza,874.848
+2022,,24,San Luis Potosí,8999998751,poblacion_situacion_pobreza,1020.36
+2020,,24,San Luis Potosí,8999998751,poblacion_situacion_pobreza,1213.957
+2018,,24,San Luis Potosí,8999998751,poblacion_situacion_pobreza,1179.514
+2016,,24,San Luis Potosí,8999998751,poblacion_situacion_pobreza,1217.982
+2024,,24,San Luis Potosí,8999998752,poblacion_sit_pobreza_extre,145.72
+2022,,24,San Luis Potosí,8999998752,poblacion_sit_pobreza_extre,212.923
+2020,,24,San Luis Potosí,8999998752,poblacion_sit_pobreza_extre,250.605
+2018,,24,San Luis Potosí,8999998752,poblacion_sit_pobreza_extre,188.645
+2016,,24,San Luis Potosí,8999998752,poblacion_sit_pobreza_extre,176.894
+2026,3,24,San Luis Potosí,6200093709,poblacion_ocupada_sect_informal,361543.0
+2025,4,24,San Luis Potosí,6200093709,poblacion_ocupada_sect_informal,344306.0
+2024,4,24,San Luis Potosí,6200093709,poblacion_ocupada_sect_informal,345714.0
+2023,4,24,San Luis Potosí,6200093709,poblacion_ocupada_sect_informal,342737.0
+2022,4,24,San Luis Potosí,6200093709,poblacion_ocupada_sect_informal,313083.0
+2026,3,24,San Luis Potosí,6200093715,mujeres_ocupadas_sect_informal,154957.0
+2025,4,24,San Luis Potosí,6200093715,mujeres_ocupadas_sect_informal,155338.0
+2024,4,24,San Luis Potosí,6200093715,mujeres_ocupadas_sect_informal,147561.0
+2023,4,24,San Luis Potosí,6200093715,mujeres_ocupadas_sect_informal,140070.0
+2022,4,24,San Luis Potosí,6200093715,mujeres_ocupadas_sect_informal,131697.0
+2026,3,24,San Luis Potosí,6200093716,hombres_ocupados_sect_informal,206586.0
+2025,4,24,San Luis Potosí,6200093716,hombres_ocupados_sect_informal,188968.0
+2024,4,24,San Luis Potosí,6200093716,hombres_ocupados_sect_informal,198153.0
+2023,4,24,San Luis Potosí,6200093716,hombres_ocupados_sect_informal,202667.0
+2022,4,24,San Luis Potosí,6200093716,hombres_ocupados_sect_informal,181386.0
+2026,3,24,San Luis Potosí,6200093960,poblacion_econom_activa,1383051.0
+2025,4,24,San Luis Potosí,6200093960,poblacion_econom_activa,1299582.0
+2024,4,24,San Luis Potosí,6200093960,poblacion_econom_activa,1318755.0
+2023,4,24,San Luis Potosí,6200093960,poblacion_econom_activa,1351775.0
+2022,4,24,San Luis Potosí,6200093960,poblacion_econom_activa,1306723.0
+2026,3,24,San Luis Potosí,6200032077,poblacion_econom_no_activa,898587.0
+2025,4,24,San Luis Potosí,6200032077,poblacion_econom_no_activa,971572.0
+2024,4,24,San Luis Potosí,6200032077,poblacion_econom_no_activa,892010.0
+2023,4,24,San Luis Potosí,6200032077,poblacion_econom_no_activa,852838.0
+2022,4,24,San Luis Potosí,6200032077,poblacion_econom_no_activa,874665.0
+2025,,25,Sinaloa,1002000001,total_poblacion,3102935.0
+2020,,25,Sinaloa,1002000001,total_poblacion,3026943.0
+2015,,25,Sinaloa,1002000001,total_poblacion,2977104.0
+2010,,25,Sinaloa,1002000001,total_poblacion,2767761.0
+2005,,25,Sinaloa,1002000001,total_poblacion,2608442.0
+2025,,25,Sinaloa,1002000002,poblacion_total_hombres,1484765.0
+2020,,25,Sinaloa,1002000002,poblacion_total_hombres,1494815.0
+2010,,25,Sinaloa,1002000002,poblacion_total_hombres,1376201.0
+2005,,25,Sinaloa,1002000002,poblacion_total_hombres,1294617.0
+2000,,25,Sinaloa,1002000002,poblacion_total_hombres,1264143.0
+2025,,25,Sinaloa,1002000003,poblacion_total_mujeres,1577098.0
+2020,,25,Sinaloa,1002000003,poblacion_total_mujeres,1532128.0
+2010,,25,Sinaloa,1002000003,poblacion_total_mujeres,1391560.0
+2005,,25,Sinaloa,1002000003,poblacion_total_mujeres,1313825.0
+2000,,25,Sinaloa,1002000003,poblacion_total_mujeres,1272701.0
+2024,,25,Sinaloa,8999998738,poblacion_ingresoinf_linea_pobreza,729.834
+2022,,25,Sinaloa,8999998738,poblacion_ingresoinf_linea_pobreza,874.144
+2020,,25,Sinaloa,8999998738,poblacion_ingresoinf_linea_pobreza,1101.814
+2018,,25,Sinaloa,8999998738,poblacion_ingresoinf_linea_pobreza,1136.966
+2016,,25,Sinaloa,8999998738,poblacion_ingresoinf_linea_pobreza,1119.153
+2024,,25,Sinaloa,8999998744,tt_personas_sin_servicios_salud,774.796
+2022,,25,Sinaloa,8999998744,tt_personas_sin_servicios_salud,820.622
+2020,,25,Sinaloa,8999998744,tt_personas_sin_servicios_salud,595.359
+2018,,25,Sinaloa,8999998744,tt_personas_sin_servicios_salud,394.144
+2016,,25,Sinaloa,8999998744,tt_personas_sin_servicios_salud,359.091
+2024,,25,Sinaloa,8999998746,tt_personas_tres_carencias_social,380.738
+2022,,25,Sinaloa,8999998746,tt_personas_tres_carencias_social,467.599
+2020,,25,Sinaloa,8999998746,tt_personas_tres_carencias_social,450.079
+2018,,25,Sinaloa,8999998746,tt_personas_tres_carencias_social,463.941
+2016,,25,Sinaloa,8999998746,tt_personas_tres_carencias_social,429.322
+2024,,25,Sinaloa,8999998747,tt_personas_una_carencias_social,1619.672
+2022,,25,Sinaloa,8999998747,tt_personas_una_carencias_social,1765.221
+2020,,25,Sinaloa,8999998747,tt_personas_una_carencias_social,1828.577
+2018,,25,Sinaloa,8999998747,tt_personas_una_carencias_social,1876.206
+2016,,25,Sinaloa,8999998747,tt_personas_una_carencias_social,1795.627
+2024,,25,Sinaloa,8999998740,tt_personas_carencia_alimenticia,383.55
+2022,,25,Sinaloa,8999998740,tt_personas_carencia_alimenticia,533.946
+2020,,25,Sinaloa,8999998740,tt_personas_carencia_alimenticia,671.064
+2018,,25,Sinaloa,8999998740,tt_personas_carencia_alimenticia,744.147
+2016,,25,Sinaloa,8999998740,tt_personas_carencia_alimenticia,675.741
+2024,,25,Sinaloa,8999998742,tt_personas_carencia_vivienda,185.638
+2022,,25,Sinaloa,8999998742,tt_personas_carencia_vivienda,220.604
+2020,,25,Sinaloa,8999998742,tt_personas_carencia_vivienda,212.091
+2018,,25,Sinaloa,8999998742,tt_personas_carencia_vivienda,254.648
+2016,,25,Sinaloa,8999998742,tt_personas_carencia_vivienda,331.413
+2024,,25,Sinaloa,8999998750,poblacion_vulnerable_por_cs,1086.591
+2022,,25,Sinaloa,8999998750,poblacion_vulnerable_por_cs,1097.029
+2020,,25,Sinaloa,8999998750,poblacion_vulnerable_por_cs,974.726
+2018,,25,Sinaloa,8999998750,poblacion_vulnerable_por_cs,948.248
+2016,,25,Sinaloa,8999998750,poblacion_vulnerable_por_cs,899.891
+2024,,25,Sinaloa,8999998751,poblacion_situacion_pobreza,533.081
+2022,,25,Sinaloa,8999998751,poblacion_situacion_pobreza,668.192
+2020,,25,Sinaloa,8999998751,poblacion_situacion_pobreza,853.851
+2018,,25,Sinaloa,8999998751,poblacion_situacion_pobreza,927.958
+2016,,25,Sinaloa,8999998751,poblacion_situacion_pobreza,895.736
+2024,,25,Sinaloa,8999998752,poblacion_sit_pobreza_extre,45.649
+2022,,25,Sinaloa,8999998752,poblacion_sit_pobreza_extre,55.829
+2020,,25,Sinaloa,8999998752,poblacion_sit_pobreza_extre,73.936
+2018,,25,Sinaloa,8999998752,poblacion_sit_pobreza_extre,65.632
+2016,,25,Sinaloa,8999998752,poblacion_sit_pobreza_extre,75.233
+2026,3,25,Sinaloa,6200093709,poblacion_ocupada_sect_informal,344201.0
+2025,4,25,Sinaloa,6200093709,poblacion_ocupada_sect_informal,333847.0
+2024,4,25,Sinaloa,6200093709,poblacion_ocupada_sect_informal,309560.0
+2023,4,25,Sinaloa,6200093709,poblacion_ocupada_sect_informal,344632.0
+2022,4,25,Sinaloa,6200093709,poblacion_ocupada_sect_informal,305186.0
+2026,3,25,Sinaloa,6200093715,mujeres_ocupadas_sect_informal,145227.0
+2025,4,25,Sinaloa,6200093715,mujeres_ocupadas_sect_informal,134359.0
+2024,4,25,Sinaloa,6200093715,mujeres_ocupadas_sect_informal,136118.0
+2023,4,25,Sinaloa,6200093715,mujeres_ocupadas_sect_informal,148600.0
+2022,4,25,Sinaloa,6200093715,mujeres_ocupadas_sect_informal,119005.0
+2026,3,25,Sinaloa,6200093716,hombres_ocupados_sect_informal,198974.0
+2025,4,25,Sinaloa,6200093716,hombres_ocupados_sect_informal,199488.0
+2024,4,25,Sinaloa,6200093716,hombres_ocupados_sect_informal,173442.0
+2023,4,25,Sinaloa,6200093716,hombres_ocupados_sect_informal,196032.0
+2022,4,25,Sinaloa,6200093716,hombres_ocupados_sect_informal,186181.0
+2026,3,25,Sinaloa,6200093960,poblacion_econom_activa,1416726.0
+2025,4,25,Sinaloa,6200093960,poblacion_econom_activa,1470611.0
+2024,4,25,Sinaloa,6200093960,poblacion_econom_activa,1479725.0
+2023,4,25,Sinaloa,6200093960,poblacion_econom_activa,1499528.0
+2022,4,25,Sinaloa,6200093960,poblacion_econom_activa,1466293.0
+2026,3,25,Sinaloa,6200032077,poblacion_econom_no_activa,1128889.0
+2025,4,25,Sinaloa,6200032077,poblacion_econom_no_activa,1024594.0
+2024,4,25,Sinaloa,6200032077,poblacion_econom_no_activa,1019284.0
+2023,4,25,Sinaloa,6200032077,poblacion_econom_no_activa,922465.0
+2022,4,25,Sinaloa,6200032077,poblacion_econom_no_activa,954653.0
+2025,,26,Sonora,1002000001,total_poblacion,3049889.0
+2020,,26,Sonora,1002000001,total_poblacion,2944840.0
+2015,,26,Sonora,1002000001,total_poblacion,2874391.0
+2010,,26,Sonora,1002000001,total_poblacion,2662480.0
+2005,,26,Sonora,1002000001,total_poblacion,2394861.0
+2025,,26,Sonora,1002000002,poblacion_total_hombres,1486213.0
+2020,,26,Sonora,1002000002,poblacion_total_hombres,1472197.0
+2010,,26,Sonora,1002000002,poblacion_total_hombres,1339612.0
+2005,,26,Sonora,1002000002,poblacion_total_hombres,1198154.0
+2000,,26,Sonora,1002000002,poblacion_total_hombres,1110590.0
+2025,,26,Sonora,1002000003,poblacion_total_mujeres,1542756.0
+2020,,26,Sonora,1002000003,poblacion_total_mujeres,1472643.0
+2010,,26,Sonora,1002000003,poblacion_total_mujeres,1322868.0
+2005,,26,Sonora,1002000003,poblacion_total_mujeres,1196707.0
+2000,,26,Sonora,1002000003,poblacion_total_mujeres,1106379.0
+2024,,26,Sonora,8999998738,poblacion_ingresoinf_linea_pobreza,569.863
+2022,,26,Sonora,8999998738,poblacion_ingresoinf_linea_pobreza,834.861
+2020,,26,Sonora,8999998738,poblacion_ingresoinf_linea_pobreza,1186.291
+2018,,26,Sonora,8999998738,poblacion_ingresoinf_linea_pobreza,1039.193
+2016,,26,Sonora,8999998738,poblacion_ingresoinf_linea_pobreza,1005.998
+2024,,26,Sonora,8999998744,tt_personas_sin_servicios_salud,737.647
+2022,,26,Sonora,8999998744,tt_personas_sin_servicios_salud,732.404
+2020,,26,Sonora,8999998744,tt_personas_sin_servicios_salud,593.599
+2018,,26,Sonora,8999998744,tt_personas_sin_servicios_salud,366.815
+2016,,26,Sonora,8999998744,tt_personas_sin_servicios_salud,417.649
+2024,,26,Sonora,8999998746,tt_personas_tres_carencias_social,365.707
+2022,,26,Sonora,8999998746,tt_personas_tres_carencias_social,414.17
+2020,,26,Sonora,8999998746,tt_personas_tres_carencias_social,428.948
+2018,,26,Sonora,8999998746,tt_personas_tres_carencias_social,368.709
+2016,,26,Sonora,8999998746,tt_personas_tres_carencias_social,350.742
+2024,,26,Sonora,8999998747,tt_personas_una_carencias_social,1525.555
+2022,,26,Sonora,8999998747,tt_personas_una_carencias_social,1630.475
+2020,,26,Sonora,8999998747,tt_personas_una_carencias_social,1656.311
+2018,,26,Sonora,8999998747,tt_personas_una_carencias_social,1614.051
+2016,,26,Sonora,8999998747,tt_personas_una_carencias_social,1615.888
+2024,,26,Sonora,8999998740,tt_personas_carencia_alimenticia,435.226
+2022,,26,Sonora,8999998740,tt_personas_carencia_alimenticia,586.485
+2020,,26,Sonora,8999998740,tt_personas_carencia_alimenticia,660.96
+2018,,26,Sonora,8999998740,tt_personas_carencia_alimenticia,641.774
+2016,,26,Sonora,8999998740,tt_personas_carencia_alimenticia,602.775
+2024,,26,Sonora,8999998742,tt_personas_carencia_vivienda,222.937
+2022,,26,Sonora,8999998742,tt_personas_carencia_vivienda,244.309
+2020,,26,Sonora,8999998742,tt_personas_carencia_vivienda,253.507
+2018,,26,Sonora,8999998742,tt_personas_carencia_vivienda,250.748
+2016,,26,Sonora,8999998742,tt_personas_carencia_vivienda,270.221
+2024,,26,Sonora,8999998750,poblacion_vulnerable_por_cs,1093.887
+2022,,26,Sonora,8999998750,poblacion_vulnerable_por_cs,980.093
+2020,,26,Sonora,8999998750,poblacion_vulnerable_por_cs,771.282
+2018,,26,Sonora,8999998750,poblacion_vulnerable_por_cs,839.842
+2016,,26,Sonora,8999998750,poblacion_vulnerable_por_cs,847.874
+2024,,26,Sonora,8999998751,poblacion_situacion_pobreza,431.668
+2022,,26,Sonora,8999998751,poblacion_situacion_pobreza,650.382
+2020,,26,Sonora,8999998751,poblacion_situacion_pobreza,885.029
+2018,,26,Sonora,8999998751,poblacion_situacion_pobreza,774.209
+2016,,26,Sonora,8999998751,poblacion_situacion_pobreza,768.014
+2024,,26,Sonora,8999998752,poblacion_sit_pobreza_extre,45.178
+2022,,26,Sonora,8999998752,poblacion_sit_pobreza_extre,51.183
+2020,,26,Sonora,8999998752,poblacion_sit_pobreza_extre,104.93
+2018,,26,Sonora,8999998752,poblacion_sit_pobreza_extre,64.677
+2016,,26,Sonora,8999998752,poblacion_sit_pobreza_extre,59.947
+2026,3,26,Sonora,6200093709,poblacion_ocupada_sect_informal,314547.0
+2025,4,26,Sonora,6200093709,poblacion_ocupada_sect_informal,353100.0
+2024,4,26,Sonora,6200093709,poblacion_ocupada_sect_informal,291552.0
+2023,4,26,Sonora,6200093709,poblacion_ocupada_sect_informal,286524.0
+2022,4,26,Sonora,6200093709,poblacion_ocupada_sect_informal,305089.0
+2026,3,26,Sonora,6200093715,mujeres_ocupadas_sect_informal,136893.0
+2025,4,26,Sonora,6200093715,mujeres_ocupadas_sect_informal,152904.0
+2024,4,26,Sonora,6200093715,mujeres_ocupadas_sect_informal,118999.0
+2023,4,26,Sonora,6200093715,mujeres_ocupadas_sect_informal,109882.0
+2022,4,26,Sonora,6200093715,mujeres_ocupadas_sect_informal,129323.0
+2026,3,26,Sonora,6200093716,hombres_ocupados_sect_informal,177654.0
+2025,4,26,Sonora,6200093716,hombres_ocupados_sect_informal,200196.0
+2024,4,26,Sonora,6200093716,hombres_ocupados_sect_informal,172553.0
+2023,4,26,Sonora,6200093716,hombres_ocupados_sect_informal,176642.0
+2022,4,26,Sonora,6200093716,hombres_ocupados_sect_informal,175766.0
+2026,3,26,Sonora,6200093960,poblacion_econom_activa,1492783.0
+2025,4,26,Sonora,6200093960,poblacion_econom_activa,1523915.0
+2024,4,26,Sonora,6200093960,poblacion_econom_activa,1448172.0
+2023,4,26,Sonora,6200093960,poblacion_econom_activa,1471449.0
+2022,4,26,Sonora,6200093960,poblacion_econom_activa,1445570.0
+2026,3,26,Sonora,6200032077,poblacion_econom_no_activa,951135.0
+2025,4,26,Sonora,6200032077,poblacion_econom_no_activa,876788.0
+2024,4,26,Sonora,6200032077,poblacion_econom_no_activa,927335.0
+2023,4,26,Sonora,6200032077,poblacion_econom_no_activa,885471.0
+2022,4,26,Sonora,6200032077,poblacion_econom_no_activa,884438.0
+2025,,27,Tabasco,1002000001,total_poblacion,2527009.0
+2020,,27,Tabasco,1002000001,total_poblacion,2402598.0
+2015,,27,Tabasco,1002000001,total_poblacion,2400967.0
+2010,,27,Tabasco,1002000001,total_poblacion,2238603.0
+2005,,27,Tabasco,1002000001,total_poblacion,1989969.0
+2025,,27,Tabasco,1002000002,poblacion_total_hombres,1212622.0
+2020,,27,Tabasco,1002000002,poblacion_total_hombres,1173671.0
+2010,,27,Tabasco,1002000002,poblacion_total_hombres,1100758.0
+2005,,27,Tabasco,1002000002,poblacion_total_hombres,977785.0
+2000,,27,Tabasco,1002000002,poblacion_total_hombres,934515.0
+2025,,27,Tabasco,1002000003,poblacion_total_mujeres,1308615.0
+2020,,27,Tabasco,1002000003,poblacion_total_mujeres,1228927.0
+2010,,27,Tabasco,1002000003,poblacion_total_mujeres,1137845.0
+2005,,27,Tabasco,1002000003,poblacion_total_mujeres,1012184.0
+2000,,27,Tabasco,1002000003,poblacion_total_mujeres,957314.0
+2024,,27,Tabasco,8999998738,poblacion_ingresoinf_linea_pobreza,994.907
+2022,,27,Tabasco,8999998738,poblacion_ingresoinf_linea_pobreza,1222.421
+2020,,27,Tabasco,8999998738,poblacion_ingresoinf_linea_pobreza,1441.04
+2018,,27,Tabasco,8999998738,poblacion_ingresoinf_linea_pobreza,1411.425
+2016,,27,Tabasco,8999998738,poblacion_ingresoinf_linea_pobreza,1328.905
+2024,,27,Tabasco,8999998744,tt_personas_sin_servicios_salud,888.384
+2022,,27,Tabasco,8999998744,tt_personas_sin_servicios_salud,1094.136
+2020,,27,Tabasco,8999998744,tt_personas_sin_servicios_salud,652.137
+2018,,27,Tabasco,8999998744,tt_personas_sin_servicios_salud,299.22
+2016,,27,Tabasco,8999998744,tt_personas_sin_servicios_salud,312.771
+2024,,27,Tabasco,8999998746,tt_personas_tres_carencias_social,842.452
+2022,,27,Tabasco,8999998746,tt_personas_tres_carencias_social,1045.273
+2020,,27,Tabasco,8999998746,tt_personas_tres_carencias_social,898.542
+2018,,27,Tabasco,8999998746,tt_personas_tres_carencias_social,893.708
+2016,,27,Tabasco,8999998746,tt_personas_tres_carencias_social,871.754
+2024,,27,Tabasco,8999998747,tt_personas_una_carencias_social,1878.976
+2022,,27,Tabasco,8999998747,tt_personas_una_carencias_social,1956.473
+2020,,27,Tabasco,8999998747,tt_personas_una_carencias_social,1940.872
+2018,,27,Tabasco,8999998747,tt_personas_una_carencias_social,1993.471
+2016,,27,Tabasco,8999998747,tt_personas_una_carencias_social,1962.796
+2024,,27,Tabasco,8999998740,tt_personas_carencia_alimenticia,827.144
+2022,,27,Tabasco,8999998740,tt_personas_carencia_alimenticia,949.965
+2020,,27,Tabasco,8999998740,tt_personas_carencia_alimenticia,1047.154
+2018,,27,Tabasco,8999998740,tt_personas_carencia_alimenticia,1183.52
+2016,,27,Tabasco,8999998740,tt_personas_carencia_alimenticia,1121.174
+2024,,27,Tabasco,8999998742,tt_personas_carencia_vivienda,248.258
+2022,,27,Tabasco,8999998742,tt_personas_carencia_vivienda,301.332
+2020,,27,Tabasco,8999998742,tt_personas_carencia_vivienda,230.246
+2018,,27,Tabasco,8999998742,tt_personas_carencia_vivienda,290.581
+2016,,27,Tabasco,8999998742,tt_personas_carencia_vivienda,287.607
+2024,,27,Tabasco,8999998750,poblacion_vulnerable_por_cs,997.459
+2022,,27,Tabasco,8999998750,poblacion_vulnerable_por_cs,821.452
+2020,,27,Tabasco,8999998750,poblacion_vulnerable_por_cs,624.778
+2018,,27,Tabasco,8999998750,poblacion_vulnerable_por_cs,660.289
+2016,,27,Tabasco,8999998750,poblacion_vulnerable_por_cs,706.821
+2024,,27,Tabasco,8999998751,poblacion_situacion_pobreza,881.517
+2022,,27,Tabasco,8999998751,poblacion_situacion_pobreza,1135.021
+2020,,27,Tabasco,8999998751,poblacion_situacion_pobreza,1316.094
+2018,,27,Tabasco,8999998751,poblacion_situacion_pobreza,1333.182
+2016,,27,Tabasco,8999998751,poblacion_situacion_pobreza,1255.975
+2024,,27,Tabasco,8999998752,poblacion_sit_pobreza_extre,164.169
+2022,,27,Tabasco,8999998752,poblacion_sit_pobreza_extre,272.474
+2020,,27,Tabasco,8999998752,poblacion_sit_pobreza_extre,330.804
+2018,,27,Tabasco,8999998752,poblacion_sit_pobreza_extre,285.483
+2016,,27,Tabasco,8999998752,poblacion_sit_pobreza_extre,268.151
+2026,3,27,Tabasco,6200093709,poblacion_ocupada_sect_informal,404928.0
+2025,4,27,Tabasco,6200093709,poblacion_ocupada_sect_informal,408129.0
+2024,4,27,Tabasco,6200093709,poblacion_ocupada_sect_informal,406813.0
+2023,4,27,Tabasco,6200093709,poblacion_ocupada_sect_informal,345954.0
+2022,4,27,Tabasco,6200093709,poblacion_ocupada_sect_informal,334502.0
+2026,3,27,Tabasco,6200093715,mujeres_ocupadas_sect_informal,167879.0
+2025,4,27,Tabasco,6200093715,mujeres_ocupadas_sect_informal,162057.0
+2024,4,27,Tabasco,6200093715,mujeres_ocupadas_sect_informal,166658.0
+2023,4,27,Tabasco,6200093715,mujeres_ocupadas_sect_informal,146930.0
+2022,4,27,Tabasco,6200093715,mujeres_ocupadas_sect_informal,153045.0
+2026,3,27,Tabasco,6200093716,hombres_ocupados_sect_informal,237049.0
+2025,4,27,Tabasco,6200093716,hombres_ocupados_sect_informal,246072.0
+2024,4,27,Tabasco,6200093716,hombres_ocupados_sect_informal,240155.0
+2023,4,27,Tabasco,6200093716,hombres_ocupados_sect_informal,199024.0
+2022,4,27,Tabasco,6200093716,hombres_ocupados_sect_informal,181457.0
+2026,3,27,Tabasco,6200093960,poblacion_econom_activa,1138880.0
+2025,4,27,Tabasco,6200093960,poblacion_econom_activa,1146218.0
+2024,4,27,Tabasco,6200093960,poblacion_econom_activa,1150791.0
+2023,4,27,Tabasco,6200093960,poblacion_econom_activa,1126918.0
+2022,4,27,Tabasco,6200093960,poblacion_econom_activa,1089415.0
+2026,3,27,Tabasco,6200032077,poblacion_econom_no_activa,828696.0
+2025,4,27,Tabasco,6200032077,poblacion_econom_no_activa,834939.0
+2024,4,27,Tabasco,6200032077,poblacion_econom_no_activa,805239.0
+2023,4,27,Tabasco,6200032077,poblacion_econom_no_activa,758220.0
+2022,4,27,Tabasco,6200032077,poblacion_econom_no_activa,762428.0
+2025,,28,Tamaulipas,1002000001,total_poblacion,3620715.0
+2020,,28,Tamaulipas,1002000001,total_poblacion,3527735.0
+2015,,28,Tamaulipas,1002000001,total_poblacion,3453525.0
+2010,,28,Tamaulipas,1002000001,total_poblacion,3268554.0
+2005,,28,Tamaulipas,1002000001,total_poblacion,3024238.0
+2025,,28,Tamaulipas,1002000002,poblacion_total_hombres,1758214.0
+2020,,28,Tamaulipas,1002000002,poblacion_total_hombres,1736140.0
+2010,,28,Tamaulipas,1002000002,poblacion_total_hombres,1616201.0
+2005,,28,Tamaulipas,1002000002,poblacion_total_hombres,1493573.0
+2000,,28,Tamaulipas,1002000002,poblacion_total_hombres,1359874.0
+2025,,28,Tamaulipas,1002000003,poblacion_total_mujeres,1853011.0
+2020,,28,Tamaulipas,1002000003,poblacion_total_mujeres,1791595.0
+2010,,28,Tamaulipas,1002000003,poblacion_total_mujeres,1652353.0
+2005,,28,Tamaulipas,1002000003,poblacion_total_mujeres,1530665.0
+2000,,28,Tamaulipas,1002000003,poblacion_total_mujeres,1393348.0
+2024,,28,Tamaulipas,8999998738,poblacion_ingresoinf_linea_pobreza,962.211
+2022,,28,Tamaulipas,8999998738,poblacion_ingresoinf_linea_pobreza,1346.548
+2020,,28,Tamaulipas,8999998738,poblacion_ingresoinf_linea_pobreza,1705.943
+2018,,28,Tamaulipas,8999998738,poblacion_ingresoinf_linea_pobreza,1689.418
+2016,,28,Tamaulipas,8999998738,poblacion_ingresoinf_linea_pobreza,1457.788
+2024,,28,Tamaulipas,8999998744,tt_personas_sin_servicios_salud,898.124
+2022,,28,Tamaulipas,8999998744,tt_personas_sin_servicios_salud,1002.941
+2020,,28,Tamaulipas,8999998744,tt_personas_sin_servicios_salud,690.477
+2018,,28,Tamaulipas,8999998744,tt_personas_sin_servicios_salud,418.053
+2016,,28,Tamaulipas,8999998744,tt_personas_sin_servicios_salud,436.799
+2024,,28,Tamaulipas,8999998746,tt_personas_tres_carencias_social,360.342
+2022,,28,Tamaulipas,8999998746,tt_personas_tres_carencias_social,489.832
+2020,,28,Tamaulipas,8999998746,tt_personas_tres_carencias_social,395.204
+2018,,28,Tamaulipas,8999998746,tt_personas_tres_carencias_social,365.052
+2016,,28,Tamaulipas,8999998746,tt_personas_tres_carencias_social,379.919
+2024,,28,Tamaulipas,8999998747,tt_personas_una_carencias_social,1866.041
+2022,,28,Tamaulipas,8999998747,tt_personas_una_carencias_social,1958.511
+2020,,28,Tamaulipas,8999998747,tt_personas_una_carencias_social,1974.769
+2018,,28,Tamaulipas,8999998747,tt_personas_una_carencias_social,2014.09
+2016,,28,Tamaulipas,8999998747,tt_personas_una_carencias_social,2028.615
+2024,,28,Tamaulipas,8999998740,tt_personas_carencia_alimenticia,348.397
+2022,,28,Tamaulipas,8999998740,tt_personas_carencia_alimenticia,446.466
+2020,,28,Tamaulipas,8999998740,tt_personas_carencia_alimenticia,498.258
+2018,,28,Tamaulipas,8999998740,tt_personas_carencia_alimenticia,605.58
+2016,,28,Tamaulipas,8999998740,tt_personas_carencia_alimenticia,672.179
+2024,,28,Tamaulipas,8999998742,tt_personas_carencia_vivienda,153.59
+2022,,28,Tamaulipas,8999998742,tt_personas_carencia_vivienda,219.43
+2020,,28,Tamaulipas,8999998742,tt_personas_carencia_vivienda,197.556
+2018,,28,Tamaulipas,8999998742,tt_personas_carencia_vivienda,268.473
+2016,,28,Tamaulipas,8999998742,tt_personas_carencia_vivienda,220.062
+2024,,28,Tamaulipas,8999998750,poblacion_vulnerable_por_cs,1145.596
+2022,,28,Tamaulipas,8999998750,poblacion_vulnerable_por_cs,995.941
+2020,,28,Tamaulipas,8999998750,poblacion_vulnerable_por_cs,740.826
+2018,,28,Tamaulipas,8999998750,poblacion_vulnerable_por_cs,808.71
+2016,,28,Tamaulipas,8999998750,poblacion_vulnerable_por_cs,931.256
+2024,,28,Tamaulipas,8999998751,poblacion_situacion_pobreza,720.445
+2022,,28,Tamaulipas,8999998751,poblacion_situacion_pobreza,962.57
+2020,,28,Tamaulipas,8999998751,poblacion_situacion_pobreza,1233.943
+2018,,28,Tamaulipas,8999998751,poblacion_situacion_pobreza,1205.38
+2016,,28,Tamaulipas,8999998751,poblacion_situacion_pobreza,1097.359
+2024,,28,Tamaulipas,8999998752,poblacion_sit_pobreza_extre,52.364
+2022,,28,Tamaulipas,8999998752,poblacion_sit_pobreza_extre,102.628
+2020,,28,Tamaulipas,8999998752,poblacion_sit_pobreza_extre,135.494
+2018,,28,Tamaulipas,8999998752,poblacion_sit_pobreza_extre,104.421
+2016,,28,Tamaulipas,8999998752,poblacion_sit_pobreza_extre,93.115
+2026,3,28,Tamaulipas,6200093709,poblacion_ocupada_sect_informal,386440.0
+2025,4,28,Tamaulipas,6200093709,poblacion_ocupada_sect_informal,417127.0
+2024,4,28,Tamaulipas,6200093709,poblacion_ocupada_sect_informal,389271.0
+2023,4,28,Tamaulipas,6200093709,poblacion_ocupada_sect_informal,358987.0
+2022,4,28,Tamaulipas,6200093709,poblacion_ocupada_sect_informal,406229.0
+2026,3,28,Tamaulipas,6200093715,mujeres_ocupadas_sect_informal,144189.0
+2025,4,28,Tamaulipas,6200093715,mujeres_ocupadas_sect_informal,159478.0
+2024,4,28,Tamaulipas,6200093715,mujeres_ocupadas_sect_informal,156546.0
+2023,4,28,Tamaulipas,6200093715,mujeres_ocupadas_sect_informal,153092.0
+2022,4,28,Tamaulipas,6200093715,mujeres_ocupadas_sect_informal,177144.0
+2026,3,28,Tamaulipas,6200093716,hombres_ocupados_sect_informal,242251.0
+2025,4,28,Tamaulipas,6200093716,hombres_ocupados_sect_informal,257649.0
+2024,4,28,Tamaulipas,6200093716,hombres_ocupados_sect_informal,232725.0
+2023,4,28,Tamaulipas,6200093716,hombres_ocupados_sect_informal,205895.0
+2022,4,28,Tamaulipas,6200093716,hombres_ocupados_sect_informal,229085.0
+2026,3,28,Tamaulipas,6200093960,poblacion_econom_activa,1654487.0
+2025,4,28,Tamaulipas,6200093960,poblacion_econom_activa,1714829.0
+2024,4,28,Tamaulipas,6200093960,poblacion_econom_activa,1678988.0
+2023,4,28,Tamaulipas,6200093960,poblacion_econom_activa,1712418.0
+2022,4,28,Tamaulipas,6200093960,poblacion_econom_activa,1672565.0
+2026,3,28,Tamaulipas,6200032077,poblacion_econom_no_activa,1282090.0
+2025,4,28,Tamaulipas,6200032077,poblacion_econom_no_activa,1177325.0
+2024,4,28,Tamaulipas,6200032077,poblacion_econom_no_activa,1147756.0
+2023,4,28,Tamaulipas,6200032077,poblacion_econom_no_activa,1089537.0
+2022,4,28,Tamaulipas,6200032077,poblacion_econom_no_activa,1090426.0
+2025,,29,Tlaxcala,1002000001,total_poblacion,1419482.0
+2020,,29,Tlaxcala,1002000001,total_poblacion,1342977.0
+2015,,29,Tlaxcala,1002000001,total_poblacion,1274227.0
+2010,,29,Tlaxcala,1002000001,total_poblacion,1169936.0
+2005,,29,Tlaxcala,1002000001,total_poblacion,1068207.0
+2025,,29,Tlaxcala,1002000002,poblacion_total_hombres,676055.0
+2020,,29,Tlaxcala,1002000002,poblacion_total_hombres,649894.0
+2010,,29,Tlaxcala,1002000002,poblacion_total_hombres,565775.0
+2005,,29,Tlaxcala,1002000002,poblacion_total_hombres,517477.0
+2000,,29,Tlaxcala,1002000002,poblacion_total_hombres,469948.0
+2025,,29,Tlaxcala,1002000003,poblacion_total_mujeres,741185.0
+2020,,29,Tlaxcala,1002000003,poblacion_total_mujeres,693083.0
+2010,,29,Tlaxcala,1002000003,poblacion_total_mujeres,604161.0
+2005,,29,Tlaxcala,1002000003,poblacion_total_mujeres,550730.0
+2000,,29,Tlaxcala,1002000003,poblacion_total_mujeres,492698.0
+2024,,29,Tlaxcala,8999998738,poblacion_ingresoinf_linea_pobreza,739.767
+2022,,29,Tlaxcala,8999998738,poblacion_ingresoinf_linea_pobreza,862.755
+2020,,29,Tlaxcala,8999998738,poblacion_ingresoinf_linea_pobreza,927.646
+2018,,29,Tlaxcala,8999998738,poblacion_ingresoinf_linea_pobreza,788.11
+2016,,29,Tlaxcala,8999998738,poblacion_ingresoinf_linea_pobreza,826.805
+2024,,29,Tlaxcala,8999998744,tt_personas_sin_servicios_salud,576.163
+2022,,29,Tlaxcala,8999998744,tt_personas_sin_servicios_salud,619.919
+2020,,29,Tlaxcala,8999998744,tt_personas_sin_servicios_salud,372.102
+2018,,29,Tlaxcala,8999998744,tt_personas_sin_servicios_salud,179.193
+2016,,29,Tlaxcala,8999998744,tt_personas_sin_servicios_salud,159.271
+2024,,29,Tlaxcala,8999998746,tt_personas_tres_carencias_social,284.319
+2022,,29,Tlaxcala,8999998746,tt_personas_tres_carencias_social,323.131
+2020,,29,Tlaxcala,8999998746,tt_personas_tres_carencias_social,290.498
+2018,,29,Tlaxcala,8999998746,tt_personas_tres_carencias_social,202.426
+2016,,29,Tlaxcala,8999998746,tt_personas_tres_carencias_social,190.411
+2024,,29,Tlaxcala,8999998747,tt_personas_una_carencias_social,1023.662
+2022,,29,Tlaxcala,8999998747,tt_personas_una_carencias_social,1007.035
+2020,,29,Tlaxcala,8999998747,tt_personas_una_carencias_social,1046.672
+2018,,29,Tlaxcala,8999998747,tt_personas_una_carencias_social,974.101
+2016,,29,Tlaxcala,8999998747,tt_personas_una_carencias_social,986.553
+2024,,29,Tlaxcala,8999998740,tt_personas_carencia_alimenticia,305.395
+2022,,29,Tlaxcala,8999998740,tt_personas_carencia_alimenticia,311.611
+2020,,29,Tlaxcala,8999998740,tt_personas_carencia_alimenticia,444.83
+2018,,29,Tlaxcala,8999998740,tt_personas_carencia_alimenticia,317.148
+2016,,29,Tlaxcala,8999998740,tt_personas_carencia_alimenticia,317.237
+2024,,29,Tlaxcala,8999998742,tt_personas_carencia_vivienda,85.226
+2022,,29,Tlaxcala,8999998742,tt_personas_carencia_vivienda,111.902
+2020,,29,Tlaxcala,8999998742,tt_personas_carencia_vivienda,110.261
+2018,,29,Tlaxcala,8999998742,tt_personas_carencia_vivienda,113.656
+2016,,29,Tlaxcala,8999998742,tt_personas_carencia_vivienda,130.164
+2024,,29,Tlaxcala,8999998750,poblacion_vulnerable_por_cs,424.978
+2022,,29,Tlaxcala,8999998750,poblacion_vulnerable_por_cs,287.214
+2020,,29,Tlaxcala,8999998750,poblacion_vulnerable_por_cs,246.262
+2018,,29,Tlaxcala,8999998750,poblacion_vulnerable_por_cs,309.269
+2016,,29,Tlaxcala,8999998750,poblacion_vulnerable_por_cs,275.267
+2024,,29,Tlaxcala,8999998751,poblacion_situacion_pobreza,598.684
+2022,,29,Tlaxcala,8999998751,poblacion_situacion_pobreza,719.821
+2020,,29,Tlaxcala,8999998751,poblacion_situacion_pobreza,800.41
+2018,,29,Tlaxcala,8999998751,poblacion_situacion_pobreza,664.832
+2016,,29,Tlaxcala,8999998751,poblacion_situacion_pobreza,711.286
+2024,,29,Tlaxcala,8999998752,poblacion_sit_pobreza_extre,63.888
+2022,,29,Tlaxcala,8999998752,poblacion_sit_pobreza_extre,92.563
+2020,,29,Tlaxcala,8999998752,poblacion_sit_pobreza_extre,132.893
+2018,,29,Tlaxcala,8999998752,poblacion_sit_pobreza_extre,42.671
+2016,,29,Tlaxcala,8999998752,poblacion_sit_pobreza_extre,74.478
+2026,3,29,Tlaxcala,6200093709,poblacion_ocupada_sect_informal,273767.0
+2025,4,29,Tlaxcala,6200093709,poblacion_ocupada_sect_informal,287475.0
+2024,4,29,Tlaxcala,6200093709,poblacion_ocupada_sect_informal,283016.0
+2023,4,29,Tlaxcala,6200093709,poblacion_ocupada_sect_informal,266685.0
+2022,4,29,Tlaxcala,6200093709,poblacion_ocupada_sect_informal,259834.0
+2026,3,29,Tlaxcala,6200093715,mujeres_ocupadas_sect_informal,112988.0
+2025,4,29,Tlaxcala,6200093715,mujeres_ocupadas_sect_informal,123790.0
+2024,4,29,Tlaxcala,6200093715,mujeres_ocupadas_sect_informal,121300.0
+2023,4,29,Tlaxcala,6200093715,mujeres_ocupadas_sect_informal,114921.0
+2022,4,29,Tlaxcala,6200093715,mujeres_ocupadas_sect_informal,108991.0
+2026,3,29,Tlaxcala,6200093716,hombres_ocupados_sect_informal,160779.0
+2025,4,29,Tlaxcala,6200093716,hombres_ocupados_sect_informal,163685.0
+2024,4,29,Tlaxcala,6200093716,hombres_ocupados_sect_informal,161716.0
+2023,4,29,Tlaxcala,6200093716,hombres_ocupados_sect_informal,151764.0
+2022,4,29,Tlaxcala,6200093716,hombres_ocupados_sect_informal,150843.0
+2026,3,29,Tlaxcala,6200093960,poblacion_econom_activa,687719.0
+2025,4,29,Tlaxcala,6200093960,poblacion_econom_activa,699152.0
+2024,4,29,Tlaxcala,6200093960,poblacion_econom_activa,688851.0
+2023,4,29,Tlaxcala,6200093960,poblacion_econom_activa,669190.0
+2022,4,29,Tlaxcala,6200093960,poblacion_econom_activa,648539.0
+2026,3,29,Tlaxcala,6200032077,poblacion_econom_no_activa,452262.0
+2025,4,29,Tlaxcala,6200032077,poblacion_econom_no_activa,422746.0
+2024,4,29,Tlaxcala,6200032077,poblacion_econom_no_activa,443599.0
+2023,4,29,Tlaxcala,6200032077,poblacion_econom_no_activa,412877.0
+2022,4,29,Tlaxcala,6200032077,poblacion_econom_no_activa,411490.0
+2025,,30,Veracruz,1002000001,total_poblacion,7917876.0
+2020,,30,Veracruz,1002000001,total_poblacion,8062579.0
+2015,,30,Veracruz,1002000001,total_poblacion,8127832.0
+2010,,30,Veracruz,1002000001,total_poblacion,7643194.0
+2005,,30,Veracruz,1002000001,total_poblacion,7110214.0
+2025,,30,Veracruz,1002000002,poblacion_total_hombres,3738411.0
+2020,,30,Veracruz,1002000002,poblacion_total_hombres,3871774.0
+2010,,30,Veracruz,1002000002,poblacion_total_hombres,3695679.0
+2005,,30,Veracruz,1002000002,poblacion_total_hombres,3423379.0
+2000,,30,Veracruz,1002000002,poblacion_total_hombres,3355164.0
+2025,,30,Veracruz,1002000003,poblacion_total_mujeres,4164094.0
+2020,,30,Veracruz,1002000003,poblacion_total_mujeres,4190805.0
+2010,,30,Veracruz,1002000003,poblacion_total_mujeres,3947515.0
+2005,,30,Veracruz,1002000003,poblacion_total_mujeres,3686835.0
+2000,,30,Veracruz,1002000003,poblacion_total_mujeres,3553811.0
+2024,,30,Veracruz,8999998738,poblacion_ingresoinf_linea_pobreza,4062.492
+2022,,30,Veracruz,8999998738,poblacion_ingresoinf_linea_pobreza,4732.925
+2020,,30,Veracruz,8999998738,poblacion_ingresoinf_linea_pobreza,5230.625
+2018,,30,Veracruz,8999998738,poblacion_ingresoinf_linea_pobreza,5328.993
+2016,,30,Veracruz,8999998738,poblacion_ingresoinf_linea_pobreza,5111.944
+2024,,30,Veracruz,8999998744,tt_personas_sin_servicios_salud,3296.201
+2022,,30,Veracruz,8999998744,tt_personas_sin_servicios_salud,4038.438
+2020,,30,Veracruz,8999998744,tt_personas_sin_servicios_salud,2508.904
+2018,,30,Veracruz,8999998744,tt_personas_sin_servicios_salud,1329.661
+2016,,30,Veracruz,8999998744,tt_personas_sin_servicios_salud,1523.766
+2024,,30,Veracruz,8999998746,tt_personas_tres_carencias_social,2599.185
+2022,,30,Veracruz,8999998746,tt_personas_tres_carencias_social,3210.934
+2020,,30,Veracruz,8999998746,tt_personas_tres_carencias_social,2983.158
+2018,,30,Veracruz,8999998746,tt_personas_tres_carencias_social,2781.381
+2016,,30,Veracruz,8999998746,tt_personas_tres_carencias_social,2703.372
+2024,,30,Veracruz,8999998747,tt_personas_una_carencias_social,5991.47
+2022,,30,Veracruz,8999998747,tt_personas_una_carencias_social,6438.584
+2020,,30,Veracruz,8999998747,tt_personas_una_carencias_social,6512.289
+2018,,30,Veracruz,8999998747,tt_personas_una_carencias_social,6421.044
+2016,,30,Veracruz,8999998747,tt_personas_una_carencias_social,6316.269
+2024,,30,Veracruz,8999998740,tt_personas_carencia_alimenticia,1145.478
+2022,,30,Veracruz,8999998740,tt_personas_carencia_alimenticia,1769.575
+2020,,30,Veracruz,8999998740,tt_personas_carencia_alimenticia,1976.771
+2018,,30,Veracruz,8999998740,tt_personas_carencia_alimenticia,2262.403
+2016,,30,Veracruz,8999998740,tt_personas_carencia_alimenticia,1866.165
+2024,,30,Veracruz,8999998742,tt_personas_carencia_vivienda,950.725
+2022,,30,Veracruz,8999998742,tt_personas_carencia_vivienda,1030.38
+2020,,30,Veracruz,8999998742,tt_personas_carencia_vivienda,1212.038
+2018,,30,Veracruz,8999998742,tt_personas_carencia_vivienda,1339.437
+2016,,30,Veracruz,8999998742,tt_personas_carencia_vivienda,1373.09
+2024,,30,Veracruz,8999998750,poblacion_vulnerable_por_cs,2389.562
+2022,,30,Veracruz,8999998750,poblacion_vulnerable_por_cs,2193.924
+2020,,30,Veracruz,8999998750,poblacion_vulnerable_por_cs,1762.644
+2018,,30,Veracruz,8999998750,poblacion_vulnerable_por_cs,1644.389
+2016,,30,Veracruz,8999998750,poblacion_vulnerable_por_cs,1571.977
+2024,,30,Veracruz,8999998751,poblacion_situacion_pobreza,3601.908
+2022,,30,Veracruz,8999998751,poblacion_situacion_pobreza,4244.66
+2020,,30,Veracruz,8999998751,poblacion_situacion_pobreza,4749.645
+2018,,30,Veracruz,8999998751,poblacion_situacion_pobreza,4776.655
+2016,,30,Veracruz,8999998751,poblacion_situacion_pobreza,4744.292
+2024,,30,Veracruz,8999998752,poblacion_sit_pobreza_extre,713.945
+2022,,30,Veracruz,8999998752,poblacion_sit_pobreza_extre,1078.237
+2020,,30,Veracruz,8999998752,poblacion_sit_pobreza_extre,1129.752
+2018,,30,Veracruz,8999998752,poblacion_sit_pobreza_extre,1281.238
+2016,,30,Veracruz,8999998752,poblacion_sit_pobreza_extre,1157.692
+2026,3,30,Veracruz,6200093709,poblacion_ocupada_sect_informal,1172100.0
+2025,4,30,Veracruz,6200093709,poblacion_ocupada_sect_informal,1053784.0
+2024,4,30,Veracruz,6200093709,poblacion_ocupada_sect_informal,1111975.0
+2023,4,30,Veracruz,6200093709,poblacion_ocupada_sect_informal,1094585.0
+2022,4,30,Veracruz,6200093709,poblacion_ocupada_sect_informal,1005897.0
+2026,3,30,Veracruz,6200093715,mujeres_ocupadas_sect_informal,524986.0
+2025,4,30,Veracruz,6200093715,mujeres_ocupadas_sect_informal,486729.0
+2024,4,30,Veracruz,6200093715,mujeres_ocupadas_sect_informal,513304.0
+2023,4,30,Veracruz,6200093715,mujeres_ocupadas_sect_informal,486647.0
+2022,4,30,Veracruz,6200093715,mujeres_ocupadas_sect_informal,445473.0
+2026,3,30,Veracruz,6200093716,hombres_ocupados_sect_informal,647114.0
+2025,4,30,Veracruz,6200093716,hombres_ocupados_sect_informal,567055.0
+2024,4,30,Veracruz,6200093716,hombres_ocupados_sect_informal,598671.0
+2023,4,30,Veracruz,6200093716,hombres_ocupados_sect_informal,607938.0
+2022,4,30,Veracruz,6200093716,hombres_ocupados_sect_informal,560424.0
+2026,3,30,Veracruz,6200093960,poblacion_econom_activa,3327999.0
+2025,4,30,Veracruz,6200093960,poblacion_econom_activa,3335728.0
+2024,4,30,Veracruz,6200093960,poblacion_econom_activa,3472818.0
+2023,4,30,Veracruz,6200093960,poblacion_econom_activa,3554283.0
+2022,4,30,Veracruz,6200093960,poblacion_econom_activa,3428792.0
+2026,3,30,Veracruz,6200032077,poblacion_econom_no_activa,3076757.0
+2025,4,30,Veracruz,6200032077,poblacion_econom_no_activa,3072017.0
+2024,4,30,Veracruz,6200032077,poblacion_econom_no_activa,2894579.0
+2023,4,30,Veracruz,6200032077,poblacion_econom_no_activa,2805508.0
+2022,4,30,Veracruz,6200032077,poblacion_econom_no_activa,2962072.0
+2025,,31,Yucatán,1002000001,total_poblacion,2506448.0
+2020,,31,Yucatán,1002000001,total_poblacion,2320898.0
+2015,,31,Yucatán,1002000001,total_poblacion,2102259.0
+2010,,31,Yucatán,1002000001,total_poblacion,1955577.0
+2005,,31,Yucatán,1002000001,total_poblacion,1818948.0
+2025,,31,Yucatán,1002000002,poblacion_total_hombres,1216027.0
+2020,,31,Yucatán,1002000002,poblacion_total_hombres,1140279.0
+2010,,31,Yucatán,1002000002,poblacion_total_hombres,963333.0
+2005,,31,Yucatán,1002000002,poblacion_total_hombres,896562.0
+2000,,31,Yucatán,1002000002,poblacion_total_hombres,818205.0
+2025,,31,Yucatán,1002000003,poblacion_total_mujeres,1286299.0
+2020,,31,Yucatán,1002000003,poblacion_total_mujeres,1180619.0
+2010,,31,Yucatán,1002000003,poblacion_total_mujeres,992244.0
+2005,,31,Yucatán,1002000003,poblacion_total_mujeres,922386.0
+2000,,31,Yucatán,1002000003,poblacion_total_mujeres,840005.0
+2024,,31,Yucatán,8999998738,poblacion_ingresoinf_linea_pobreza,760.022
+2022,,31,Yucatán,8999998738,poblacion_ingresoinf_linea_pobreza,1084.94
+2020,,31,Yucatán,8999998738,poblacion_ingresoinf_linea_pobreza,1368.882
+2018,,31,Yucatán,8999998738,poblacion_ingresoinf_linea_pobreza,1157.624
+2016,,31,Yucatán,8999998738,poblacion_ingresoinf_linea_pobreza,1143.313
+2024,,31,Yucatán,8999998744,tt_personas_sin_servicios_salud,619.747
+2022,,31,Yucatán,8999998744,tt_personas_sin_servicios_salud,833.673
+2020,,31,Yucatán,8999998744,tt_personas_sin_servicios_salud,578.464
+2018,,31,Yucatán,8999998744,tt_personas_sin_servicios_salud,316.931
+2016,,31,Yucatán,8999998744,tt_personas_sin_servicios_salud,313.694
+2024,,31,Yucatán,8999998746,tt_personas_tres_carencias_social,543.901
+2022,,31,Yucatán,8999998746,tt_personas_tres_carencias_social,667.163
+2020,,31,Yucatán,8999998746,tt_personas_tres_carencias_social,658.046
+2018,,31,Yucatán,8999998746,tt_personas_tres_carencias_social,576.612
+2016,,31,Yucatán,8999998746,tt_personas_tres_carencias_social,555.314
+2024,,31,Yucatán,8999998747,tt_personas_una_carencias_social,1503.161
+2022,,31,Yucatán,8999998747,tt_personas_una_carencias_social,1637.749
+2020,,31,Yucatán,8999998747,tt_personas_una_carencias_social,1673.68
+2018,,31,Yucatán,8999998747,tt_personas_una_carencias_social,1598.968
+2016,,31,Yucatán,8999998747,tt_personas_una_carencias_social,1582.886
+2024,,31,Yucatán,8999998740,tt_personas_carencia_alimenticia,348.52
+2022,,31,Yucatán,8999998740,tt_personas_carencia_alimenticia,366.64
+2020,,31,Yucatán,8999998740,tt_personas_carencia_alimenticia,575.373
+2018,,31,Yucatán,8999998740,tt_personas_carencia_alimenticia,481.344
+2016,,31,Yucatán,8999998740,tt_personas_carencia_alimenticia,478.82
+2024,,31,Yucatán,8999998742,tt_personas_carencia_vivienda,250.961
+2022,,31,Yucatán,8999998742,tt_personas_carencia_vivienda,298.338
+2020,,31,Yucatán,8999998742,tt_personas_carencia_vivienda,280.075
+2018,,31,Yucatán,8999998742,tt_personas_carencia_vivienda,305.936
+2016,,31,Yucatán,8999998742,tt_personas_carencia_vivienda,343.269
+2024,,31,Yucatán,8999998750,poblacion_vulnerable_por_cs,869.517
+2022,,31,Yucatán,8999998750,poblacion_vulnerable_por_cs,717.561
+2020,,31,Yucatán,8999998750,poblacion_vulnerable_por_cs,516.808
+2018,,31,Yucatán,8999998750,poblacion_vulnerable_por_cs,606.709
+2016,,31,Yucatán,8999998750,poblacion_vulnerable_por_cs,592.323
+2024,,31,Yucatán,8999998751,poblacion_situacion_pobreza,633.644
+2022,,31,Yucatán,8999998751,poblacion_situacion_pobreza,920.188
+2020,,31,Yucatán,8999998751,poblacion_situacion_pobreza,1156.872
+2018,,31,Yucatán,8999998751,poblacion_situacion_pobreza,992.259
+2016,,31,Yucatán,8999998751,poblacion_situacion_pobreza,990.563
+2024,,31,Yucatán,8999998752,poblacion_sit_pobreza_extre,85.298
+2022,,31,Yucatán,8999998752,poblacion_sit_pobreza_extre,133.0
+2020,,31,Yucatán,8999998752,poblacion_sit_pobreza_extre,263.685
+2018,,31,Yucatán,8999998752,poblacion_sit_pobreza_extre,147.583
+2016,,31,Yucatán,8999998752,poblacion_sit_pobreza_extre,141.487
+2026,3,31,Yucatán,6200093709,poblacion_ocupada_sect_informal,395990.0
+2025,4,31,Yucatán,6200093709,poblacion_ocupada_sect_informal,410765.0
+2024,4,31,Yucatán,6200093709,poblacion_ocupada_sect_informal,405950.0
+2023,4,31,Yucatán,6200093709,poblacion_ocupada_sect_informal,405748.0
+2022,4,31,Yucatán,6200093709,poblacion_ocupada_sect_informal,400841.0
+2026,3,31,Yucatán,6200093715,mujeres_ocupadas_sect_informal,182429.0
+2025,4,31,Yucatán,6200093715,mujeres_ocupadas_sect_informal,178592.0
+2024,4,31,Yucatán,6200093715,mujeres_ocupadas_sect_informal,180056.0
+2023,4,31,Yucatán,6200093715,mujeres_ocupadas_sect_informal,180577.0
+2022,4,31,Yucatán,6200093715,mujeres_ocupadas_sect_informal,179810.0
+2026,3,31,Yucatán,6200093716,hombres_ocupados_sect_informal,213561.0
+2025,4,31,Yucatán,6200093716,hombres_ocupados_sect_informal,232173.0
+2024,4,31,Yucatán,6200093716,hombres_ocupados_sect_informal,225894.0
+2023,4,31,Yucatán,6200093716,hombres_ocupados_sect_informal,225171.0
+2022,4,31,Yucatán,6200093716,hombres_ocupados_sect_informal,221031.0
+2026,3,31,Yucatán,6200093960,poblacion_econom_activa,1297680.0
+2025,4,31,Yucatán,6200093960,poblacion_econom_activa,1268673.0
+2024,4,31,Yucatán,6200093960,poblacion_econom_activa,1229207.0
+2023,4,31,Yucatán,6200093960,poblacion_econom_activa,1228880.0
+2022,4,31,Yucatán,6200093960,poblacion_econom_activa,1241444.0
+2026,3,31,Yucatán,6200032077,poblacion_econom_no_activa,731951.0
+2025,4,31,Yucatán,6200032077,poblacion_econom_no_activa,668582.0
+2024,4,31,Yucatán,6200032077,poblacion_econom_no_activa,664110.0
+2023,4,31,Yucatán,6200032077,poblacion_econom_no_activa,639548.0
+2022,4,31,Yucatán,6200032077,poblacion_econom_no_activa,629832.0
+2025,,32,Zacatecas,1002000001,total_poblacion,1686419.0
+2020,,32,Zacatecas,1002000001,total_poblacion,1622138.0
+2015,,32,Zacatecas,1002000001,total_poblacion,1581575.0
+2010,,32,Zacatecas,1002000001,total_poblacion,1490668.0
+2005,,32,Zacatecas,1002000001,total_poblacion,1367692.0
+2025,,32,Zacatecas,1002000002,poblacion_total_hombres,802487.0
+2020,,32,Zacatecas,1002000002,poblacion_total_hombres,791058.0
+2010,,32,Zacatecas,1002000002,poblacion_total_hombres,726897.0
+2005,,32,Zacatecas,1002000002,poblacion_total_hombres,659333.0
+2000,,32,Zacatecas,1002000002,poblacion_total_hombres,653583.0
+2025,,32,Zacatecas,1002000003,poblacion_total_mujeres,878981.0
+2020,,32,Zacatecas,1002000003,poblacion_total_mujeres,831080.0
+2010,,32,Zacatecas,1002000003,poblacion_total_mujeres,763771.0
+2005,,32,Zacatecas,1002000003,poblacion_total_mujeres,708359.0
+2000,,32,Zacatecas,1002000003,poblacion_total_mujeres,700027.0
+2024,,32,Zacatecas,8999998738,poblacion_ingresoinf_linea_pobreza,744.86
+2022,,32,Zacatecas,8999998738,poblacion_ingresoinf_linea_pobreza,870.49
+2020,,32,Zacatecas,8999998738,poblacion_ingresoinf_linea_pobreza,884.564
+2018,,32,Zacatecas,8999998738,poblacion_ingresoinf_linea_pobreza,946.53
+2016,,32,Zacatecas,8999998738,poblacion_ingresoinf_linea_pobreza,958.648
+2024,,32,Zacatecas,8999998744,tt_personas_sin_servicios_salud,561.345
+2022,,32,Zacatecas,8999998744,tt_personas_sin_servicios_salud,602.672
+2020,,32,Zacatecas,8999998744,tt_personas_sin_servicios_salud,387.85
+2018,,32,Zacatecas,8999998744,tt_personas_sin_servicios_salud,188.73
+2016,,32,Zacatecas,8999998744,tt_personas_sin_servicios_salud,182.987
+2024,,32,Zacatecas,8999998746,tt_personas_tres_carencias_social,238.597
+2022,,32,Zacatecas,8999998746,tt_personas_tres_carencias_social,305.541
+2020,,32,Zacatecas,8999998746,tt_personas_tres_carencias_social,240.601
+2018,,32,Zacatecas,8999998746,tt_personas_tres_carencias_social,203.059
+2016,,32,Zacatecas,8999998746,tt_personas_tres_carencias_social,191.733
+2024,,32,Zacatecas,8999998747,tt_personas_una_carencias_social,1088.136
+2022,,32,Zacatecas,8999998747,tt_personas_una_carencias_social,1159.408
+2020,,32,Zacatecas,8999998747,tt_personas_una_carencias_social,1161.236
+2018,,32,Zacatecas,8999998747,tt_personas_una_carencias_social,1182.74
+2016,,32,Zacatecas,8999998747,tt_personas_una_carencias_social,1149.197
+2024,,32,Zacatecas,8999998740,tt_personas_carencia_alimenticia,187.438
+2022,,32,Zacatecas,8999998740,tt_personas_carencia_alimenticia,273.122
+2020,,32,Zacatecas,8999998740,tt_personas_carencia_alimenticia,277.064
+2018,,32,Zacatecas,8999998740,tt_personas_carencia_alimenticia,280.548
+2016,,32,Zacatecas,8999998740,tt_personas_carencia_alimenticia,253.518
+2024,,32,Zacatecas,8999998742,tt_personas_carencia_vivienda,51.644
+2022,,32,Zacatecas,8999998742,tt_personas_carencia_vivienda,75.759
+2020,,32,Zacatecas,8999998742,tt_personas_carencia_vivienda,55.23
+2018,,32,Zacatecas,8999998742,tt_personas_carencia_vivienda,87.532
+2016,,32,Zacatecas,8999998742,tt_personas_carencia_vivienda,82.044
+2024,,32,Zacatecas,8999998750,poblacion_vulnerable_por_cs,482.807
+2022,,32,Zacatecas,8999998750,poblacion_vulnerable_por_cs,433.728
+2020,,32,Zacatecas,8999998750,poblacion_vulnerable_por_cs,415.493
+2018,,32,Zacatecas,8999998750,poblacion_vulnerable_por_cs,387.404
+2016,,32,Zacatecas,8999998750,poblacion_vulnerable_por_cs,348.838
+2024,,32,Zacatecas,8999998751,poblacion_situacion_pobreza,605.329
+2022,,32,Zacatecas,8999998751,poblacion_situacion_pobreza,725.68
+2020,,32,Zacatecas,8999998751,poblacion_situacion_pobreza,745.743
+2018,,32,Zacatecas,8999998751,poblacion_situacion_pobreza,795.336
+2016,,32,Zacatecas,8999998751,poblacion_situacion_pobreza,800.359
+2024,,32,Zacatecas,8999998752,poblacion_sit_pobreza_extre,58.554
+2022,,32,Zacatecas,8999998752,poblacion_sit_pobreza_extre,84.118
+2020,,32,Zacatecas,8999998752,poblacion_sit_pobreza_extre,64.034
+2018,,32,Zacatecas,8999998752,poblacion_sit_pobreza_extre,58.067
+2016,,32,Zacatecas,8999998752,poblacion_sit_pobreza_extre,60.139
+2026,3,32,Zacatecas,6200093709,poblacion_ocupada_sect_informal,174986.0
+2025,4,32,Zacatecas,6200093709,poblacion_ocupada_sect_informal,170287.0
+2024,4,32,Zacatecas,6200093709,poblacion_ocupada_sect_informal,150887.0
+2023,4,32,Zacatecas,6200093709,poblacion_ocupada_sect_informal,158692.0
+2022,4,32,Zacatecas,6200093709,poblacion_ocupada_sect_informal,160069.0
+2026,3,32,Zacatecas,6200093715,mujeres_ocupadas_sect_informal,64989.0
+2025,4,32,Zacatecas,6200093715,mujeres_ocupadas_sect_informal,64716.0
+2024,4,32,Zacatecas,6200093715,mujeres_ocupadas_sect_informal,60375.0
+2023,4,32,Zacatecas,6200093715,mujeres_ocupadas_sect_informal,58585.0
+2022,4,32,Zacatecas,6200093715,mujeres_ocupadas_sect_informal,61233.0
+2026,3,32,Zacatecas,6200093716,hombres_ocupados_sect_informal,109997.0
+2025,4,32,Zacatecas,6200093716,hombres_ocupados_sect_informal,105571.0
+2024,4,32,Zacatecas,6200093716,hombres_ocupados_sect_informal,90512.0
+2023,4,32,Zacatecas,6200093716,hombres_ocupados_sect_informal,100107.0
+2022,4,32,Zacatecas,6200093716,hombres_ocupados_sect_informal,98836.0
+2026,3,32,Zacatecas,6200093960,poblacion_econom_activa,704237.0
+2025,4,32,Zacatecas,6200093960,poblacion_econom_activa,719845.0
+2024,4,32,Zacatecas,6200093960,poblacion_econom_activa,680579.0
+2023,4,32,Zacatecas,6200093960,poblacion_econom_activa,679218.0
+2022,4,32,Zacatecas,6200093960,poblacion_econom_activa,692465.0
+2026,3,32,Zacatecas,6200032077,poblacion_econom_no_activa,601967.0
+2025,4,32,Zacatecas,6200032077,poblacion_econom_no_activa,593227.0
+2024,4,32,Zacatecas,6200032077,poblacion_econom_no_activa,570949.0
+2023,4,32,Zacatecas,6200032077,poblacion_econom_no_activa,556742.0
+2022,4,32,Zacatecas,6200032077,poblacion_econom_no_activa,514125.0
