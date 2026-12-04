@@ -83,8 +83,9 @@ class SQLInserts(SQLConnect):
             print(e)
 
 def run():
-    #Lee el archivo .csv generado en la extracción
-    df = pd.read_csv("data/desigualdades_economicas.csv")
+    #Lee los datos desde la base SQL local generada en la extracción
+    from db_local import cargar_desde_sql
+    df = cargar_desde_sql()
 
     #Importa los diccionarios definidos en el archivo de extracción_limpieza
     from extraccion_limpieza import id_estados, ids_indicadores

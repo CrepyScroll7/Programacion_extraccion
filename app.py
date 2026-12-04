@@ -1,26 +1,13 @@
 import pandas as pd
 import streamlit as st
+from db_local import cargar_desde_sql
 
 @st.cache_data
 def cargar_datos():
     try:
-        df = pd.read_csv(
-            "data/desigualdades_economicas.csv",
-            dtype={
-                "id_geo": str,
-                "id_indicador": str,
-                "region_mx": str,
-                "nombre_indicador": str
-            }
-        )
-
-        # Normalizar tipos correctos
-        df["fecha"] = df["fecha"].astype(int)
-        df["trimestre"] = df["trimestre"].astype("Int64")  # permite NaN
-        df["valor"] = pd.to_numeric(df["valor"], errors="coerce")
+        df = cargar_desde_sql()
         # Renombrar columna para mantener consistencia
         df = df.rename(columns={"region_mx": "nombre_region"})
-
 
         return df
     except Exception as e:

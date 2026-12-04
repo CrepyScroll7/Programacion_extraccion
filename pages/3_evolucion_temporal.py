@@ -33,12 +33,10 @@ st.sidebar.page_link("pages/3_evolucion_temporal.py", label="📈 Evolución Tem
 # Función para cargar los datos
 @st.cache_data
 def cargar_datos():
-    df = pd.read_csv("data/desigualdades_economicas.csv")
+    from db_local import cargar_desde_sql
+    df = cargar_desde_sql()
 
-    df["id_geo"] = df["id_geo"].astype(str).str.zfill(2)
     df["id_indicador"] = df["id_indicador"].astype(int)
-    df["fecha"] = df["fecha"].astype(str).str[:4].astype(int)
-    df["valor"] = pd.to_numeric(df["valor"], errors="coerce")
 
     return df
 

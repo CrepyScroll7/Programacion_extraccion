@@ -2,6 +2,7 @@
 import requests
 import pandas as pd
 import time
+from db_local import guardar_en_sql
 
 #Diccionario con nombre del indicador y su ID según la API de INEGI
 ids_indicadores = {
@@ -154,9 +155,9 @@ def construir_df_completo():
     #Une todos los df en uno solo
     df_final = pd.concat(lista_filas, ignore_index=True)
 
-    #Exporta el archivo CSV con los datos finales
-    df_final.to_csv("data/desigualdades_economicas.csv", index=False, encoding="utf-8-sig")
-    print("\nArchivo generado: data/desigualdades_economicas.csv")
+    #Guarda los datos en la base SQLite (.db) y exporta el script (.sql)
+    guardar_en_sql(df_final, id_estados, ids_indicadores)
+    print("\nBase SQL generada: data/desigualdades_economicas.db y data/desigualdades_economicas.sql")
     return df_final
 
 def run():
